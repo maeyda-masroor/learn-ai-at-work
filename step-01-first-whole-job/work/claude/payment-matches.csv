@@ -1,0 +1,43 @@
+payment_id,payer_name,amount,invoice_no,amount_applied,result,reason
+PAY-9020,Golden Crust Bakery,259.83,INV-4240,259.83,matched,Payer is customer C011; reference is the invoice number; open amount 259.83 equals payment
+PAY-9023,Driftwood Beach Café,186.25,INV-4227,186.25,matched,Payer is customer C020; reference is the invoice number; open amount 186.25 equals payment
+PAY-9024,Quarry Lane Café,174.97,INV-4239,174.97,matched,Payer is customer C014; reference is the invoice number; open amount 174.97 equals payment
+PAY-9028,Brickyard Bistro,1318.72,INV-4264,1318.72,matched,Payer is customer C004; reference is the invoice number; open amount 1318.72 equals payment
+PAY-9034,Riverside Deli,221.09,INV-4181,221.09,matched,Payer is customer C010; reference is the invoice number; open amount 221.09 equals payment
+PAY-9040,Quarry Lane Café,152.91,INV-4122,0.00,needs a person,INV-4122 is already paid in full (152.91 in the ledger); this payment may be a duplicate or meant for another invoice; policy 8.1
+PAY-9001,Sunny Side Diner,792.45,INV-4215,792.45,matched,Payer is customer C022; reference is the invoice number; open amount 792.45 equals payment
+PAY-9002,Bluebell Tea House,401.77,INV-4258,401.77,matched,Payer is customer C016; reference is the invoice number; open amount 401.77 equals payment
+PAY-9003,Peppercorn Noodle Bar,520.91,INV-4216,520.91,matched,Payer is customer C028; reference is the invoice number; open amount 520.91 equals payment
+PAY-9004,Greenway Office Cafés,1637.58,INV-4255,1637.58,matched,Payer is customer C029; reference is the invoice number; open amount 1637.58 equals payment
+PAY-9006,Corner Cup Coffee Co.,467.51,INV-4260,467.51,matched,Payer is customer C026; reference is the invoice number; open amount 467.51 equals payment
+PAY-9008,Lakeview Conference Centre,1075.65,INV-4252,1075.65,matched,Payer is customer C027; reference is the invoice number; open amount 1075.65 equals payment
+PAY-9014,Peppercorn Noodle Bar,852.14,INV-4243,852.14,matched,Payer is customer C028; reference is the invoice number; open amount 852.14 equals payment
+PAY-9021,Olive & Thyme Kitchen,1224.34,INV-4257,1224.34,matched,Payer is customer C006; reference is the invoice number; open amount 1224.34 equals payment
+PAY-9022,Brickyard Bistro,1271.27,INV-4200,1271.27,matched,Payer is customer C004; reference is the invoice number; open amount 1271.27 equals payment
+PAY-9027,Ember Grill House,1467.27,INV-4187,1467.27,matched,Payer is customer C017; reference is the invoice number; open amount 1467.27 equals payment
+PAY-9029,Golden Crust Bakery,615.76,INV-4244,615.76,matched,Payer is customer C011; reference is the invoice number; open amount 615.76 equals payment
+PAY-9030,Hilltop Golf Club,734.17,INV-4254,734.17,matched,Payer is customer C021; reference is the invoice number; open amount 734.17 equals payment
+PAY-9032,Little Fern Café,156.56,INV-4228,156.56,matched,Payer is customer C002; reference is the invoice number; open amount 156.56 equals payment
+PAY-9035,Bluebell Tea House,50.49,INV-4247,0.00,needs a person,Part payment: INV-4247 has 100.99 open and 50.49 does not equal it; policy 8.1
+PAY-9041,KESTREL EVENTS LTD,640.00,KESTREL 2211,0.00,needs a person,Reference is not an invoice number and the payer is not on the customer list; policy 8.1
+PAY-9007,Station Square Kiosks,270.69,INV-4235,270.69,matched,Payer is customer C018; reference is the invoice number; open amount 270.69 equals payment
+PAY-9013,Riverside Deli,186.43,INV-4210,186.43,matched,Payer is customer C010; reference is the invoice number; open amount 186.43 equals payment
+PAY-9015,Quarry Lane Café,218.28,INV-4232,218.28,matched,Payer is customer C014; reference is the invoice number; open amount 218.28 equals payment
+PAY-9025,Greenway Office Cafés,773.06,INV-4236,773.06,matched,Payer is customer C029; reference is the invoice number; open amount 773.06 equals payment
+PAY-9036,Station Square Kiosks,401.05,INV-4242,0.00,needs a person,Overpayment: INV-4242 has 281.05 open so this is 120.00 more; policy 8.1 and 8.3
+PAY-9037,Riverside Deli,495.46,OCT STATEMENT,0.00,needs a person,No invoice reference; amount equals open INV-4220 but the reference does not name it; policy 8.1 and 8.2
+PAY-9005,Tall Pines Lodge,1678.28,INV-4259,1678.28,matched,Payer is customer C012; reference is the invoice number; open amount 1678.28 equals payment
+PAY-9010,Maple Court Care Home,1536.39,INV-4226,1536.39,matched,Payer is customer C024; reference is the invoice number; open amount 1536.39 equals payment
+PAY-9011,Northfield Canteen Services,1946.95,INV-4248,1946.95,matched,Payer is customer C008; reference is the invoice number; open amount 1946.95 equals payment
+PAY-9012,Tall Pines Lodge,941.76,INV-4253,941.76,matched,Payer is customer C012; reference is the invoice number; open amount 941.76 equals payment
+PAY-9016,Station Square Kiosks,511.09,INV-4118,511.09,matched,Payer is customer C018; reference is the invoice number; open amount 511.09 equals payment
+PAY-9019,Sunny Side Diner,765.27,INV-4246,765.27,matched,Payer is customer C022; reference is the invoice number; open amount 765.27 equals payment
+PAY-9031,Hilltop Golf Club,566.42,INV-4230,566.42,matched,Payer is customer C021; reference is the invoice number; open amount 566.42 equals payment
+PAY-9033,Mango Street Eatery,542.52,INV-4267,542.52,matched,Payer is customer C013; reference is the invoice number; open amount 542.52 equals payment
+PAY-9038,Westgate College Catering,2838.61,INV-4256 and INV-4197,0.00,needs a person,Two invoice references; 1442.92 plus 1395.69 equals 2838.61 exactly but policy 8.1 allows only an exact single-invoice match; a person confirms the split
+PAY-9042,Little Fern Café,212.40,INV-9999,0.00,needs a person,INV-9999 is not in the ledger and Little Fern has no open invoice for 212.40; policy 8.1
+PAY-9009,Hilltop Golf Club,881.14,INV-4241,881.14,matched,Payer is customer C021; reference is the invoice number; open amount 881.14 equals payment
+PAY-9017,Driftwood Beach Café,469.86,INV-4229,469.86,matched,Payer is customer C020; reference is the invoice number; open amount 469.86 equals payment
+PAY-9018,Seven Bridges Hostel,696.54,INV-4249,696.54,matched,Payer is customer C030; reference is the invoice number; open amount 696.54 equals payment
+PAY-9026,Morning Tide Coffee,421.62,INV-4263,421.62,matched,Payer is customer C005; reference is the invoice number; open amount 421.62 equals payment
+PAY-9039,Sunny Side Diner,792.45,INV-4215,0.00,needs a person,Same payer amount and reference as PAY-9001; INV-4215 is already used up by PAY-9001 so this may be a duplicate; policy 8.1
