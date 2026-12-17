@@ -26,6 +26,12 @@ Hours spent on this step, including reading:
 
 
 
+## What My Cloud Project Can Reach and What It Can't
+
+*Cloud run only. Skip this section on the free route.* Write what your cloud project can reach (your fork, connectors, the internet) and what it can't (your folder on your computer, `main`, sending), using what the project told you when you asked it.
+
+
+
 ## Check Yourself Domain Scores
 
 Record your score in each exam domain from the book's [Check yourself](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/check-yourself/) round, taken on your own without AI help.
