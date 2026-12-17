@@ -1,0 +1,6 @@
+payment_id,invoice_no,amount,confirmed_by,date,note
+PAY-9035,INV-4247,50.49,Rosa,2026-11-02,Part payment as decided in step-02-three-deliverables/start/rosas-decisions.md
+PAY-9036,INV-4242,281.05,Rosa,2026-11-02,Part payment; the extra 120.00 stays unallocated (rosas-decisions.md)
+PAY-9038,INV-4197,1395.69,Rosa,2026-11-02,Split payment (Westgate remittance) (rosas-decisions.md)
+PAY-9038,INV-4256,1442.92,Rosa,2026-11-02,Split payment (Westgate remittance) (rosas-decisions.md)
+PAY-9037,INV-4220,495.46,Ben,2026-11-02,Confirmed by Ben by phone with the customer
