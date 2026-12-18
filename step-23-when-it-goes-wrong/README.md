@@ -6,15 +6,19 @@ Diagnose a failed run from its record, fix one thing and make the fix last, then
 
 > 🍃 **Copperleaf's ask:** This morning, a run Ben started drafted reminders and a hold notice using last year's credit-limit sheet and the old 45-day terms. Rosa wants to know exactly why, and what stops it happening again.
 
-> ⏱️ **About 7 to 9 hours**, including the reading and the transfer challenge. Good places to pause: after instruction 4, after instruction 6, after instruction 8, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
+> ⏱️ **About 6 to 7½ hours**, including the reading and the transfer challenge. Good places to pause: after instruction 4, after instruction 6, after instruction 8, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
+
+> ⭐ **Core path: about 4 to 5½ hours.** Every instruction in this step is core: on the [core path](../README.md#the-core-path-and-the-full-route), skip only the optional ChatGPT part. Read [11.2 Where a failure lives: five causes, cheapest first](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/where-a-failure-lives/) first, take the Check yourself round, then read only the sections behind the questions you missed. On the full route, read it all.
+
+> 🎓 **Semester edition, class 12.** In class: instructions 1 to 7. At home: instruction 8, the transfer challenge (instruction 9, about 2 hours), instruction 10, **defence 4**, capstone checkpoint 3 (about 45 minutes to 1 hour), the must-read lesson, the Check yourself round and the practice questions ([class 12 workspace](../docs/classes/class-12.md); [how the semester edition works](../docs/semester-edition.md)).
 
 > 🌍 **This step takes you outside Copperleaf.** Instruction 9, the transfer challenge, is required: you do a job from another field (marketing, HR, project management or operations), on inputs you make up from scratch, with its own brief, review contract and envelope. It is the bootcamp's proof that you learned the method, not just Copperleaf.
 
-> 🧭 **Your prompts in this step: Construct.** For each task, the step says what your prompt must ask for. Write the prompt yourself first, then open the example under it, compare, and use whichever is better. Every good prompt here names its files, the as-of date where it matters, where to save, and ends with *never commit or push*; anything that drafts for a customer adds *draft only, send nothing*. Keep the prompts you wrote in `NOTES.md`.
+> 🧭 **Your prompts in this step: Construct.** For each task, the step says what your prompt must ask for. Write the prompt yourself first, then open the example under it, compare, and use whichever is better. Every good prompt here names its files, the as-of date where it matters, and where to save, and doesn't repeat what your project rules already say. Instruction 10 keeps the prompts you wrote in `NOTES.md`.
 
 > 🎯 **The AI skill in this step:** diagnosing a failed AI run from its record, fixing the cheapest cause first, and making the fix last. Copperleaf is only the material you practise on.
 >
-> **Copperleaf facts for this step:** the date is Monday 2 November 2026. The policy is `copperleaf/policies/credit-and-collections-policy.md`. Your checked figures are in `step-02-three-deliverables/work/claude/figures.csv`. If your step 02 figures didn't pass their checks, use the checked copy in [`step-03-behind-the-screen/start/figures.csv`](../step-03-behind-the-screen/start/figures.csv) instead, and say so in `NOTES.md`.
+> **Copperleaf facts for this step:** the date is Monday 2 November 2026. The policy is `copperleaf/policies/credit-and-collections-policy.md`. Your checked figures are in `step-04-three-deliverables/work/claude/figures.csv`. If your step 04 figures didn't pass their checks, use the checked copy in [`step-05-behind-the-screen/start/figures.csv`](../step-05-behind-the-screen/start/figures.csv) instead, and say so in `NOTES.md`.
 
 ## Learn first
 
@@ -45,9 +49,10 @@ The fix follows the cause: change the brief, the inputs or the permissions, **on
 ## What you will make
 
 - `work/incident.md`: the diagnosis from the record, the one fix, the rerun and what changed in the workflow
-- `work/rerun/`: the rerun after the fix, and its check
+- `work/rerun/`: the rerun after the fix, and its check, including the work-checker skill's report, unedited, with Claude's review beside it
 - `work/role-contract.md`: complete, with the incident in its change log
 - `work/transfer/`: a job from another field (marketing, HR, project management or operations), with made-up inputs, its brief, review contract, envelope and checked output
+- `work/my-checks.md`: your log of every check, with your results in your own words
 - `NOTES.md`: how Claude shows a run's record (and ChatGPT, if you used it)
 - A recorded project defence, because this step ends milestone 5
 
@@ -78,13 +83,17 @@ These files belong to the bootcamp. Read them, but don't change them.
 
 > 🛠️ **Work with the [Panaversity AI Method](../docs/panaversity-ai-method.md).** Read Copperleaf's ask and the submission checklist first, use the prompts below as your brief (changing or writing them where this step says so), then improve your work with the [prompt for anything you write](../docs/panaversity-ai-method.md#a-prompt-for-anything-you-write), and check and keep it as **Check it** and **Keep it** say.
 
-**1. Sync, open your project, and bring the living documents forward.** Sync your fork, pull in GitHub Desktop, open your Claude project's main chat, and paste:
+Your project instructions already hold nine rules, so your prompts don't need to repeat them. Log every check as you go: type `Log:` in your Step 23 thread and say what you did; Claude adds the row and asks you for the result.
+
+**1. Start your Step 23 thread, its log, and bring the living documents forward.** Get your copy up to date and open your project's main chat, as in step 03. Then paste:
 
 ```text
-I'm doing Step 23 of the bootcamp. Copy these into step-23-when-it-goes-wrong/work/, unchanged. From step-22-governance/work/: role-contract.md and the ksor folder. From step-21-recurring-work/work/: brief.md, review-contract.md and authority-envelope.md. Never commit or push.
+Start a thread called "Step 23". In it, create step-23-when-it-goes-wrong/work/my-checks.md with a table: Check, How I checked, Result. Whenever I write "Log:" there, add a row for each check or change with the first two columns, then ask me for the result and write my words. Never fill in Result yourself. Then copy these into step-23-when-it-goes-wrong/work/, unchanged. From step-22-governance/work/: role-contract.md and the ksor folder. From step-21-recurring-work/work/: brief.md, review-contract.md and authority-envelope.md.
 ```
 
-**2. Stop and hold.** The first move is to stop the run and hold its output. Write at the top of `work/incident.md` what you'd do in Copperleaf's real world: the drafted hold notice and reminders are held, not sent, and Rosa is told. If a task you set up in an earlier step still runs, pause it now in the app. The likely one is step 21's Monday report, in your cloud project ([Finding things in the apps](../step-00-readiness-check/README.md#a-scheduled-task) says where tasks live).
+Open the thread. Write and paste every prompt below there, unless the step says otherwise.
+
+**2. Stop and hold.** The first move is to stop the run and hold its output. Tell Claude, and ask it to write your words at the top of `work/incident.md`: what you'd do in Copperleaf's real world: the drafted hold notice and reminders are held, not sent, and Rosa is told. If a task you set up in an earlier step still runs, pause it now in the app. The likely one is step 21's Monday report, in your cloud project ([Finding things in the apps](../step-00-readiness-check/README.md#a-scheduled-task) says where tasks live).
 
 **3. Read the record before you change anything.** Write a prompt that has Claude read the three files in `failed-run/` as a report, using chapter 11.1. Your prompt works if Claude changes nothing, quotes the record, and can tell you whether the run worked or only ran.
 
@@ -97,20 +106,25 @@ Read the three files in step-23-when-it-goes-wrong/failed-run/ as a report; don'
 
 </details>
 
-**4. Find where the failure lives, cheapest first.** Write a prompt that finds the cause, using chapter 11.2. Your prompt works if the possible causes are checked cheapest first, each ruled out or confirmed with evidence from the record, and the accounts the run got wrong are checked against the source files and your step 2 `figures.csv`.
+**4. Find where the failure lives, cheapest first.** Write a prompt that finds the cause, using chapter 11.2. Your prompt works if the possible causes are checked cheapest first, each ruled out or confirmed with evidence from the record, and the accounts the run got wrong are checked against the source files and your step 4 `figures.csv`.
 
 <details>
 <summary>Compare with an example prompt</summary>
 
 ```text
-Using chapter 11.2's five causes (the brief, the inputs, tools and permissions, capacity, task fit), check each one against the record, cheapest first, and say for each: ruled out, or the cause, with the evidence. Then answer: which accounts did the run get wrong, and what would the right result have been? Check the right result against copperleaf/customers.csv, the policy and step-02-three-deliverables/work/claude/figures.csv.
+Using chapter 11.2's five causes (the brief, the inputs, tools and permissions, capacity, task fit), check each one against the record, cheapest first, and say for each: ruled out, or the cause, with the evidence. Then answer: which accounts did the run get wrong, and what would the right result have been? Check the right result against copperleaf/customers.csv, the policy and step-04-three-deliverables/work/claude/figures.csv.
 ```
 
 </details>
 
-Check its answer yourself. Look at The Lantern Room (C015) in both `customers.csv` and `copperleaf/archive/credit-limits-2025.csv`, add up its open invoices in `figures.csv`, and work out whether it meets the hold rule under each sheet. Then work out Harbourline's oldest invoice's days overdue under 30-day terms and under 45-day terms. Write the diagnosis in `work/incident.md`.
+Check its answer yourself, at the two accounts the diagnosis turns on. You already checked both in earlier steps, so you only need what the stale sheet changes:
 
-**5. Fix one thing.** Using [11.3](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/three-levers/), choose **one** lever (the brief, the inputs or the permissions), the cheapest that removes the cause, and write the change in `incident.md`. For example, name `customers.csv` and the current policy as the only sources in the brief and the KSoR, or take the archive out of what the worker can reach. Make that one change in your copy in `work/`.
+- **The Lantern Room (C015):** you checked its balance against its current limit in step 09. Now find C015 in `copperleaf/archive/credit-limits-2025.csv` with Ctrl+F (Cmd+F on a Mac): what limit does the old sheet give? Work out 110 percent of each limit yourself, and say whether the balance meets the hold rule (4.1) under each.
+- **Harbourline:** you checked its oldest invoice at 72 days overdue under 30-day terms in step 04. Work out by hand what it would be under the archive's 45-day terms. Does it still pass 60?
+
+These two sums are the whole diagnosis, so they are yours, not Claude's. `Log:` both. Then tell Claude the diagnosis in your words, and ask it to write it in `work/incident.md` with the record lines it rests on, quoted.
+
+**5. Fix one thing.** Using [11.3](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/three-levers/), choose **one** lever (the brief, the inputs or the permissions), the cheapest that removes the cause, and ask Claude to write your choice and why in `incident.md`. For example, name `customers.csv` and the current policy as the only sources in the brief and the KSoR, or take the archive out of what the worker can reach. Make that one change in your copy in `work/`.
 
 **6. Rerun and check it worked.** Write a prompt that reruns `failed-run/brief-as-run.md` with your one fix applied, saved in `work/rerun/`. Your prompt works if the run lists every file it read, uses Copperleaf's date (Monday 2 November 2026), and sends nothing.
 
@@ -118,14 +132,14 @@ Check its answer yourself. Look at The Lantern Room (C015) in both `customers.cs
 <summary>Compare with an example prompt</summary>
 
 ```text
-Rerun the job in step-23-when-it-goes-wrong/failed-run/brief-as-run.md, with my one fix from work/incident.md applied, as of Monday 2 November 2026. Save the result in step-23-when-it-goes-wrong/work/rerun/, and at the top list every file you read. Draft only; send nothing.
+Rerun the job in step-23-when-it-goes-wrong/failed-run/brief-as-run.md, with my one fix from work/incident.md applied, as of Monday 2 November 2026. Save the result in step-23-when-it-goes-wrong/work/rerun/, and at the top list every file you read and the control totals.
 ```
 
 </details>
 
-Check it against your step 15 reminder list and policy section 4: is The Lantern Room off the hold list, is Harbourline's 60-day hold there, and are the reminder stages right? Record "ran" and "worked" separately in `incident.md`.
+Check it against what you have already checked, not by working the stages out again. Press Ctrl+F for `archive` in its list of files read: it should not be there. Ask the thread to use the [work-checker skill](../docs/work-checker.md) to `compare` the rerun's reminder list with the list you checked in step 05 (`step-05-behind-the-screen/work/reminder-list-run-1.md`), matched on invoice number, comparing amount and stage, saved in `work/rerun/checker-report.md` with its review beside it. Its count and total must match, and each exception is one to explain. Then the edges: is The Lantern Room off the hold list, and is Harbourline's 60-day hold there? `Log:` each, then ask Claude to record "ran" and "worked" separately in `incident.md`, from your log.
 
-**7. Make the fix last.** Move the fix into the setup so it holds for everyone: the brief, the KSoR's credit-limits concept (which names `customers.csv` as the only source, policy 3.2), and the project's knowledge in every app you use. Then make every job say what it checked: add a line to the brief that each run must list the files it read and their dates at the top of its output. Note each change in `incident.md`.
+**7. Make the fix last.** Move the fix into the setup so it holds for everyone: the brief, the KSoR's credit-limits concept (which names `customers.csv` as the only source, policy 3.2), and the project's knowledge in every app you use. Then make every job say what it checked: add a line to the brief that each run must list the files it read and their dates, and its control totals, at the top of its output. Ask Claude to note each change in `incident.md`.
 
 **8. Complete the Role Contract.** Write a prompt that brings `work/role-contract.md` to its complete version. Your prompt works if no heading is left empty, every answered open question is gone, the Change log records the incident and your one fix, it still fits on one page, and nothing else changed.
 
@@ -133,7 +147,7 @@ Check it against your step 15 reminder list and policy section 4: is The Lantern
 <summary>Compare with an example prompt</summary>
 
 ```text
-Update step-23-when-it-goes-wrong/work/role-contract.md to its complete version: fill any heading still empty, answer every Open question we have answered since step 14 (and remove it), and add a Change log line with today's date, approved by Rosa (pending): "Incident: stale credit-limit sheet used; fix: <my one fix>; from step 23". Keep it to one page. Change nothing else. Never commit or push.
+Update step-23-when-it-goes-wrong/work/role-contract.md to its complete version: fill any heading still empty, answer every Open question we have answered since step 14 (and remove it), and add a Change log line with today's date, approved by Rosa (pending): "Incident: stale credit-limit sheet used; fix: <my one fix>; from step 23". Keep it to one page. Change nothing else.
 ```
 
 </details>
@@ -153,12 +167,26 @@ In `work/transfer/`, save your made-up inputs and four short files: a **Four-Par
 <summary>Compare with an example prompt</summary>
 
 ```text
-Read step-23-when-it-goes-wrong/work/transfer/brief.md and the files it names in work/transfer/inputs/. Do the job the brief describes, within the limits in work/transfer/envelope.md. Save the result as step-23-when-it-goes-wrong/work/transfer/output.md, and under it list every figure, theme or quote with the input file and line it came from. Mark anything you could not trace as unverified. Draft only, send nothing. Never commit or push.
+Read step-23-when-it-goes-wrong/work/transfer/brief.md and the files it names in work/transfer/inputs/. Do the job the brief describes, within the limits in work/transfer/envelope.md. Save the result as step-23-when-it-goes-wrong/work/transfer/output.md, and under it list every figure, theme or quote with the input file and line it came from. Mark anything you could not trace as unverified.
 ```
 
 </details>
 
-Commit the brief and review contract in GitHub Desktop before you run it, as you did from step 18. In `NOTES.md`, write three lines: which part of the method carried over unchanged, which part you had to adapt for a new field, and one check that caught something.
+Commit the brief and review contract in GitHub Desktop before you run it, as you did from step 18. Check the output the way you have learned: open the input file and line listed for two claims, and find each with Ctrl+F; check every claim marked unverified. `Log:` it.
+
+**10. Finish.** First do the book's [Check yourself](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/check-yourself/) round on your own, without AI help. Then paste:
+
+```text
+Help me finish step-23-when-it-goes-wrong/NOTES.md, in the layout of docs/notes-template.md. Ask me one at a time, push back once on a vague answer, and write my words:
+1. The transfer challenge: which part of the method carried over unchanged, which part I had to adapt for a new field, and one check that caught something.
+2. How Claude shows a run's record (and ChatGPT, if I used it).
+3. The prompts I wrote myself for this step: list them, and ask me which one I would write differently now.
+4. My Check yourself score in each exam domain, and what I'll re-read for any under 70 percent.
+5. My route (semester edition, core path, full route or fast track), and my hours in class, at home and in total.
+6. What I learned.
+7. What was hard, and how I got past it.
+8. What I'll learn next on my own.
+```
 
 ## Optional: repeat it in ChatGPT
 
@@ -173,9 +201,9 @@ Commit the brief and review contract in GitHub Desktop before you run it, as you
 - [ ] **Stopped first.** The incident starts with stopping and holding, before any change.
 - [ ] **The record was read before the fix,** and quoted in the diagnosis.
 - [ ] **All five causes were checked,** cheapest first, with evidence for each.
-- [ ] **Your own figures.** You worked out The Lantern Room's balance and both limits, and Harbourline's days overdue under both terms, yourself.
+- [ ] **Your own figures.** The two sums the diagnosis turns on are yours: The Lantern Room's balance (checked in step 09) against 110 percent of each limit, with the old limit found in the archive sheet, and Harbourline's days overdue under 45-day terms.
 - [ ] **One change at a time.** The rerun changed one thing.
-- [ ] **It worked, not just ran.** The rerun's holds and reminder stages are right.
+- [ ] **It worked, not just ran.** The rerun read no archive file, its reminder count and total match your step 05 list, and its hold list is Harbourline only.
 - [ ] **The fix lasts.** It is in the brief, the KSoR and both projects, and in the contract's change log.
 - [ ] **The method travels.** The transfer job's inputs are made up from scratch, its review contract was committed before the run, and every claim in its output is traced or marked unverified.
 
@@ -185,13 +213,25 @@ These examples describe a made-up failure, not the one in your `failed-run/` fol
 
 | | The diagnosis in `incident.md` | Why |
 | --- | --- | --- |
-| ✅ Good | "10:02: stopped the weekly job and held its drafts. Record, step 3: the run read last week's bank file, because this week's arrived after the run started. Causes, cheapest first: the brief (asks for this week's file: fine), **the inputs (the cause: the file was late)**, then the tools and permissions, the capacity and the task's fit, each ruled out with evidence. One change: the job now stops and reports if this week's file isn't there. Rerun with the right file: every reminder stage checked by me." | Stops first, quotes the record, checks every cause with evidence, changes one thing, and checks that the rerun worked, not just that it ran |
+| ✅ Good | "10:02: stopped the weekly job and held its drafts. Record, step 5: the run read last week's bank file, because this week's arrived after the run started. Causes, cheapest first: the brief (asks for this week's file: fine), **the inputs (the cause: the file was late)**, then the tools and permissions, the capacity and the task's fit, each ruled out with evidence. One change: the job now stops and reports if this week's file isn't there. Rerun with the right file: every reminder stage checked by me." | Stops first, quotes the record, checks every cause with evidence, changes one thing, and checks that the rerun worked, not just that it ran |
 | ⚠️ Weak | "Something was wrong with the data. Fixed it, and the rerun is fine." | No record quoted and no cause named, so nobody can tell whether the same failure will come back |
 | ❌ Failed | "Changed the brief, the skill and the model at once. The rerun finished without errors." | Three changes, so nobody knows which one mattered. And "finished without errors" is a run, not a check that it worked |
 
+## Capstone checkpoint 3: bring the documents forward and settle the gaps
+
+> ⏱️ **About 45 minutes to 1 hour.** The capstone (step 24) is built a piece at a time, at the end of steps 20, 22 and 23, so its last week holds only the run, the review and the audit pack. Each checkpoint is short, is part of the core path and the semester edition, and its time is counted in step 24's hours. Its files go in `step-24-capstone/work/`.
+
+This is step 24's instructions 1 and 2, done now, while this step's fix is fresh.
+
+1. Do [step 24's instruction 1](../step-24-capstone/README.md#do-it-with-claude): start your Step 24 thread and copy the living documents forward. (Using your own role? Add the Authority Envelope to the brief and concepts you drafted at checkpoint 2.)
+2. In the Step 24 thread, ask Claude to run checkpoint 2's gap check again on the copies in `step-24-capstone/work/`, because this step may have changed the brief, and to update the "Gaps" list in `capstone-plan.md`.
+3. Fix each gap yourself, or by asking Claude for that one change, and mark it fixed in the list. Every concept the worker will use must be stable and approved. `Log:` each fix.
+
+Don't write or commit the review contract yet: step 24 does that, before the run, in class or at home.
+
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Eleven short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all eleven against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Eleven short work scenarios, written like the exam's: each says how many answers to choose. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 23 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all eleven on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 23.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 23.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** A recurring worker sent customers reminders with the wrong payment terms. What should the owner do first? *Choose one.*
 
@@ -299,7 +339,6 @@ These examples describe a made-up failure, not the one in your `failed-run/` fol
 
 </details>
 
-
 ## Record your defence
 
 This step ends milestone 5, so record a project defence of up to five minutes ([SUBMITTING.md, section 10](../SUBMITTING.md#10-defend-your-work)). Show the rerun; trace The Lantern Room's figure to its source; explain the one fix you chose and why it was the cheapest lasting one; and show one change you made to what the AI proposed.
@@ -308,12 +347,21 @@ Before you share it, go through the [privacy checklist](../SUBMITTING.md#before-
 
 ## Keep it
 
-Do this last, after the checks and your defence. Every step ends this way: you, not the AI, decide what is kept.
+**Check it first, in the chat.** When the step's work is done, at home or in class, paste in your step's thread:
 
-1. In GitHub Desktop, open **Changes** and read each changed file. Only files in this step's folder should have changed.
+```text
+Use the work-checker skill to check my step 23 before I commit.
+```
+
+It lists anything missing or not filled in (a file, a log result, an answer in `NOTES.md`, a checker report changed by hand) and looks for the evidence of each item in **Check it** and the submission checklist. The code's report is saved as `work/step-check.md` and Claude's review beside it as `work/step-check-review.md`. Fix what it finds yourself; it never fixes anything for you, and it doesn't grade you.
+
+Do this last, after the checks and your defence. Every step ends this way: you, not the AI, decide what is kept. In a class, one commit at the end of class can hold every step you worked on: name them in its summary. A commit a step asks for before a run is still made at that moment.
+
+1. In GitHub Desktop, open **Changes** and read each changed file. Only files in this step's folder, and in `step-24-capstone/work/` from the capstone checkpoint, should have changed. Reading `my-checks.md`, `incident.md` and `NOTES.md` here is your check that Claude wrote down what you said.
 2. Type the summary `step-23: incident, fix and complete contract` and click **Commit to main**.
-3. In **History**, right-click that commit, choose **Create Tag…**, type `step-23-done` and click **Create Tag**.
+3. This step ends milestone 5, so tag it: in **History**, right-click that commit, choose **Create Tag…**, type `milestone-5-done` and click **Create Tag**. Only the last step of a milestone gets a tag.
 4. Click **Push origin**. Your work and its tag are now in your fork on GitHub.
+5. This step ends milestone 5. Submit the milestone through the form ([SUBMITTING.md, section 8](../SUBMITTING.md#8-submit-each-milestone)): your fork, milestone 5, the tag `milestone-5-done`, one screenshot with its defence video link. Check first that every step of the milestone is committed and pushed.
 
 ## Submission checklist
 
@@ -321,14 +369,16 @@ Do this last, after the checks and your defence. Every step ends this way: you, 
 - [ ] `work/rerun/` from Claude (ChatGPT's optional)
 - [ ] `work/role-contract.md`, complete
 - [ ] `work/transfer/`: made-up inputs, `brief.md`, `review-contract.md` (committed before the run), `envelope.md` and the checked `output.md`, with three lines in `NOTES.md` on what carried over
-- [ ] **Checked:** The Lantern Room's balance and limits, and Harbourline's days overdue, worked out by you, and the rerun checked against policy section 4
+- [ ] `work/my-checks.md`: every check you made, with your result in your own words
+- [ ] **Checked:** The Lantern Room against both limits and Harbourline's days under 45-day terms worked out by you, and the rerun compared with your step 05 list and checked at its edges
 - [ ] `NOTES.md`: how Claude shows a run's record (and ChatGPT, if you used it)
-- [ ] `NOTES.md`: how many hours the step took you (it helps us correct the time estimates)
+- [ ] `NOTES.md`: your route and your hours in class, at home and in total (they help us correct the time estimates)
 - [ ] `NOTES.md`: the prompts you wrote yourself for this step
 - [ ] **Defence:** a link to your recorded project defence, ready for the form
+- [ ] **Capstone checkpoint 3:** the living documents copied to `step-24-capstone/work/`, and every gap in `capstone-plan.md` marked fixed and logged
 - [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../step-25-know-the-exam/) brings these scores together)
-- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words: what you learned, what was hard and how you got past it, and what you will learn next on your own
-- [ ] Committed, tagged `step-23-done` and pushed
+- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
+- [ ] Committed, tagged `milestone-5-done` and pushed
 
 ## References
 

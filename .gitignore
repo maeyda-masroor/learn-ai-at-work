@@ -9,3 +9,7 @@ Thumbs.db
 # Never commit secrets or account exports
 .env
 .env.*
+
+# Python caches from the skills' scripts
+__pycache__/
+*.pyc

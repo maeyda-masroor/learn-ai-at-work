@@ -6,7 +6,11 @@ The second exam-preparation step. Step 25 measured where you stand; this step ra
 
 > 🍃 **Copperleaf's ask:** Rosa has seen your baseline. Before Amira pays for an exam, she wants to see that the weak spots were worked on, skill by skill, and that the scores moved.
 
-> ⏱️ **About 9 to 12 hours.** Good places to pause: after instruction 2, after each skill in instruction 3, after instruction 5, and between the two parts of instruction 7. Spread this step over at least three days: step 27's next sitting must come at least three days after sitting 1.
+> ⏱️ **About 8½ to 11 hours.** Good places to pause: after instruction 2, after each skill in instruction 3, after instruction 5, and between the two parts of instruction 7. Spread this step over at least three days: step 27's next sitting must come at least three days after sitting 1.
+
+> ⭐ **Core path: about 3½ to 5½ hours.** On the [core path](../README.md#the-core-path-and-the-full-route), skip the optional ChatGPT part and the instructions marked ➕ (4, 5 and 7), and do everything else. Read [The map: the guide's 21 skills](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#the-map-the-guides-21-skills) first, and the step's other lessons when an instruction needs them. On the full route, do and read it all.
+
+> 🎓 **Semester edition, at home between Mock A and Mock B.** Instructions 1 to 3, the pace drill (instruction 6) and instruction 8. Skip the ➕ instructions ([how the semester edition works](../docs/semester-edition.md)).
 
 > 🧭 **Your prompts in this step: On your own.** There are no prompts to copy. Each instruction gives the task and its checks; you write the prompt, run it and verify the result. Keep the prompts you wrote in `work/prompts.md`.
 
@@ -48,6 +52,7 @@ All in this step's `work/` folder:
 - `work/pace-drill.md`: a timed drill of twenty questions, with your time for each block of five
 - `work/feature-drill.md`: six jobs done live with the feature you chose and why, and your layer-by-layer table from the `Layer lab` project
 - `work/prompts.md`: every prompt you wrote for this step
+- `work/my-checks.md`: your log of every check, with your results in your own words
 - `NOTES.md`: what moved, what didn't, and what you will watch for in step 27
 
 ## Key concepts
@@ -69,9 +74,17 @@ All in this step's `work/` folder:
 
 Never copy a sample exam question into an AI chat. You work from book sections, skills and your own words.
 
-**1. Sync and open your project.** Sync your fork, pull in GitHub Desktop, and open your Claude project's main chat for this step.
+Log every check as you go: type `Log:` in your Step 26 thread and say what you did; Claude adds the row and asks you for the result. Answering questions, timed drills and Check yourself rounds are yours alone, with no AI help.
 
-**2. Plan by skill.** Write a prompt that has Claude read `step-25-know-the-exam/work/missed.md` and `baseline.md` and the [Appendix C map](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#the-map-the-guides-21-skills), and group your missed book sections under the guide's skills. Then check every grouping yourself against the map: Claude can match a section to the wrong skill. Write `work/revision-plan.md`: the skills in your two weakest domains, plus any other skill with two or more missed questions, in order of how much they cost you. For each one, the lesson and lab task the map names, and the bootcamp step where you practised it.
+**1. Start your Step 26 thread and its log.** Get your copy up to date and open your project's main chat, as in step 03. Then paste:
+
+```text
+Start a thread called "Step 26". In it, create step-26-revise-weak-domains/work/my-checks.md with a table: Check, How I checked, Result. Whenever I write "Log:" there, add a row for each check or change with the first two columns, then ask me for the result and write my words. Never fill in Result yourself.
+```
+
+Open the thread. Write and paste every prompt below there, unless the step says otherwise.
+
+**2. Plan by skill.** Write a prompt that has Claude read `step-25-know-the-exam/work/missed.md` and `baseline.md` and the [Appendix C map](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#the-map-the-guides-21-skills), and group your missed book sections under the guide's skills, quoting the map's line for each grouping. Then check every grouping yourself: find each quoted line on the map page with Ctrl+F (Cmd+F on a Mac), and check that it names that section. Claude can match a section to the wrong skill. `Log:` any it got wrong. Write `work/revision-plan.md`: the skills in your two weakest domains, plus any other skill with two or more missed questions, in order of how much they cost you. For each one, the lesson and lab task the map names, and the bootcamp step where you practised it.
 
 **3. Revise each skill.** For each skill in your plan, in order:
 
@@ -79,19 +92,19 @@ Never copy a sample exam question into an AI chat. You work from book sections, 
 - do its practice again in Claude: the lab task the map names, or the part of your own bootcamp step that practised it, on fresh work rather than by re-reading your old file;
 - redo that chapter's Check yourself round on your own, without AI help.
 
-In `revision-plan.md`, write what you did for each skill and the Check yourself score before (from your step's `NOTES.md`) and after. If a score did not move, say what you will try next.
+After each skill, tell Claude in your Step 26 thread what you did and your Check yourself score before (from your step's `NOTES.md`) and after, and ask it to write your words in `revision-plan.md`. If a score did not move, say what you will try next.
 
-**4. Explain it to a skeptic.** In a new chat, write a prompt that makes Claude a skeptical examiner: you explain one weak skill in your own words, and it asks you three hard follow-up questions, one at a time, without ever giving you the answer, then tells you which of your answers were weak and which book section to check. Do this for each skill in your plan. Save the questions and your answers in `work/explain-it.md`, and check every point it called weak against the book section yourself.
+**➕ 4. Explain it to a skeptic.** In a new chat, write a prompt that makes Claude a skeptical examiner: you explain one weak skill in your own words, and it asks you three hard follow-up questions, one at a time, without ever giving you the answer, then tells you which of your answers were weak and which book section to check. Do this for each skill in your plan. Save the questions and your answers in `work/explain-it.md`, and check every point it called weak against the book section yourself.
 
-**5. Write practice questions, then argue with the key.** Write a prompt that asks Claude for twelve scenario questions, six on each of your two weakest domains, in the style of the guide's sample questions: a short work scene in a company that is *not* Copperleaf, a question, four choices, and "choose one" or "choose two". Each question must test one skill from the map, name it, and hide its answer key at the end of the file. Save them as `work/practice-questions.md`.
+**➕ 5. Write practice questions, then argue with the key.** Write a prompt that asks Claude for twelve scenario questions, six on each of your two weakest domains, in the style of the guide's sample questions: a short work scene in a company that is *not* Copperleaf, a question, four choices, and "choose one" or "choose two". Each question must test one skill from the map, name it, and hide its answer key at the end of the file, with the book section each key rests on and the sentence from it that decides the answer, quoted. Save them as `work/practice-questions.md`.
 
 Your prompt works if: every question names a real skill from the map; the wrong choices are tempting (each skips a check, trusts the wrong thing or goes too far), not silly; and no answer appears next to its question.
 
-Answer all twelve on paper first, with a timer. Then open the key. Under each question, write in your own words why each wrong choice is wrong, and which of the five patterns the right one follows. Last, check the **key itself** against the book section for that skill: AI-written questions can have a wrong key, and finding one is a point in your favour. Mark any question whose key you disagree with, and why.
+Answer all twelve on paper first, with a timer. Then open the key. Under each question, write in your own words why each wrong choice is wrong, and which of the five patterns the right one follows. Last, check the **key itself**: open the book section and find its quoted sentence with Ctrl+F. Does that sentence really decide the answer? AI-written questions can have a wrong key, or a quote that doesn't say what the key needs, and finding one is a point in your favour. Mark any question whose key you disagree with, and why.
 
-**6. Drill the pace.** Ask Claude, in a fresh chat, for twenty new scenario questions spread across all six domains in their exam weights, with the key hidden in a separate reply that you ask for only when you have finished. Answer all twenty in one go in 35 minutes, noting the time at every fifth question. In `work/pace-drill.md`, record your time for each block of five, your score, and which kind of question slowed you down. Check the key against the book as in instruction 5 before you count your score. If any block took more than 9 minutes, write one change you will make in step 27 (for example: read the question line before the scene, or flag and move on at two minutes).
+**6. Drill the pace.** Ask Claude, in a fresh chat, for twenty new scenario questions spread across all six domains in their exam weights, with the key hidden in a separate reply that you ask for only when you have finished, each with its book section and deciding sentence quoted. Answer all twenty in one go in 35 minutes, noting the time at every fifth question. In `work/pace-drill.md`, record your time for each block of five, your score, and which kind of question slowed you down. Check the key against the book as in instruction 5 before you count your score. If any block took more than 9 minutes, write one change you will make in step 27 (for example: read the question line before the scene, or flag and move on at two minutes).
 
-**7. Prove you can choose and configure Claude's features (everyone, about 2 to 3 hours).** Domains 3 and 5 test what you can do with Claude itself, not only what you know, so everyone does this, whatever their weakest domains.
+**➕ 7. Prove you can choose and configure Claude's features (everyone, about 2 to 3 hours).** Domains 3 and 5 test what you can do with Claude itself, not only what you know, so everyone does this, whatever their weakest domains.
 
 *Part A: choose the capability.* For each of these six jobs, choose how you would do it in Claude: in a project, with a skill, with research, through a connector, as an artifact, with code execution, with memory on or off, or in an incognito chat. Then **do it, live**, and in `work/feature-drill.md` write what you chose and why it beats two of the alternatives.
 
@@ -106,7 +119,17 @@ Answer all twelve on paper first, with a timer. Then open the key. Under each qu
 
 On the free route, do every part your plan allows, mark the rest *simulated*, and write how the feature works in Claude from the book.
 
-**8. Decide what moved.** In `NOTES.md`, compare each weak skill's Check yourself scores before and after, your practice-question score and your drill score, and say which skills you trust now and which you will watch in step 27.
+**8. Decide what moved.** Paste:
+
+```text
+Help me finish step-26-revise-weak-domains/NOTES.md, in the layout of docs/notes-template.md. Show me each weak skill's Check yourself scores before and after from revision-plan.md, and my practice-question and drill scores. Then ask me one at a time, push back once on a vague answer, and write my words:
+1. Which skills I trust now, and why.
+2. Which I will watch in step 27, and what I will do about each.
+3. My route (semester edition, core path, full route or fast track), and my hours in class, at home and in total.
+4. What I learned.
+5. What was hard, and how I got past it.
+6. What I'll learn next on my own.
+```
 
 ## Optional: repeat it in ChatGPT
 
@@ -126,7 +149,7 @@ Give ChatGPT the same prompt you wrote for instruction 5, for six questions on y
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Twelve short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all twelve against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Twelve short work scenarios, written like the exam's: each says how many answers to choose. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 26 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all twelve on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 26.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 26.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** A team's Claude answers drifted after a colleague replaced one knowledge file with an older copy. Instructions and skills are unchanged. Which fix is sized to the problem? *Choose one.*
 
@@ -160,7 +183,7 @@ Give ChatGPT the same prompt you wrote for instruction 5, for six questions on y
 
 - **A.** The output: state the length and format
 - **B.** The context: add more about the readers
-- **C.** The task: narrow what it should cover
+- **C.** The task: narrow what it should cover first
 - **D.** None: trim each answer by hand instead
 
 **6.** A chat with many uploaded files gets slow and starts ignoring early ones. What is the best fix? *Choose one.*
@@ -243,15 +266,21 @@ Give ChatGPT the same prompt you wrote for instruction 5, for six questions on y
 
 </details>
 
-
 ## Keep it
 
-Do this last, after your notes. Every step ends this way: you, not the AI, decide what is kept.
+**Check it first, in the chat.** When the step's work is done, at home or in class, paste in your step's thread:
 
-1. In GitHub Desktop, open **Changes** and read each changed file. Only files in this step's folder should have changed.
+```text
+Use the work-checker skill to check my step 26 before I commit.
+```
+
+It lists anything missing or not filled in (a file, a log result, an answer in `NOTES.md`, a checker report changed by hand) and looks for the evidence of each item in **Check it** and the submission checklist. The code's report is saved as `work/step-check.md` and Claude's review beside it as `work/step-check-review.md`. Fix what it finds yourself; it never fixes anything for you, and it doesn't grade you.
+
+Do this last, after your notes. Every step ends this way: you, not the AI, decide what is kept. In a class, one commit at the end of class can hold every step you worked on: name them in its summary. A commit a step asks for before a run is still made at that moment.
+
+1. In GitHub Desktop, open **Changes** and read each changed file. Only files in this step's folder should have changed. Reading `my-checks.md`, `revision-plan.md` and `NOTES.md` here is your check that Claude wrote down what you said.
 2. Type the summary `step-26: revise weak domains` and click **Commit to main**.
-3. In **History**, right-click that commit, choose **Create Tag…**, type `step-26-done` and click **Create Tag**.
-4. Click **Push origin**. Your work and its tag are now in your fork on GitHub.
+3. Click **Push origin**. Your work is now in your fork on GitHub.
 
 ## Submission checklist
 
@@ -261,11 +290,12 @@ Do this last, after your notes. Every step ends this way: you, not the AI, decid
 - [ ] `work/pace-drill.md`: twenty questions, timed in blocks of five
 - [ ] `work/feature-drill.md`: the six jobs, each with your choice and why, and the layer table
 - [ ] `work/prompts.md`: every prompt you wrote for this step
-- [ ] **Checked:** every grouping in `revision-plan.md` against the Appendix C map, and every answer key you counted against the book section it tests
+- [ ] `work/my-checks.md`: every check you made, with your result in your own words
+- [ ] **Checked:** every grouping's quoted map line found by you, and every answer key you counted checked by finding its deciding sentence in the book section
 - [ ] `NOTES.md`: what moved, what didn't, and what you will watch for in step 27
-- [ ] `NOTES.md`: how many hours the step took you (it helps us correct the time estimates)
-- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words: what you learned, what was hard and how you got past it, and what you will learn next on your own
-- [ ] Committed, tagged `step-26-done` and pushed
+- [ ] `NOTES.md`: your route and your hours in class, at home and in total (they help us correct the time estimates)
+- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
+- [ ] Committed and pushed
 
 ## References
 

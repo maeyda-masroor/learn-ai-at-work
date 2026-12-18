@@ -6,11 +6,15 @@ Practise the judgment that stays yours when AI writes the first draft. Harbourli
 
 > 🍃 **Copperleaf's ask:** Harbourline Hotels Group, one of Copperleaf's biggest customers, has invoices more than 70 days overdue and asks Copperleaf to keep delivering. Rosa, the Finance Manager, has to decide whether to put the account on hold and stop its deliveries, and Amira, the Owner, must be told. Both want a note they can trust.
 
-> ⏱️ **About 5 to 7 hours**, including the reading. Good places to pause: after instruction 6, after instruction 9, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later. Sit the sample exam (instruction 10) in one sitting, against the clock.
+> ⏱️ **About 4½ to 6 hours**, including the reading. Good places to pause: after instruction 6, after instruction 10, and after the sample exam. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later. Sit the sample exam (instruction 11) in one sitting, against the clock.
+
+> ⭐ **Core path: about 2 to 3½ hours.** On the [core path](../README.md#the-core-path-and-the-full-route), skip the optional ChatGPT part and the instructions marked ➕ (7 and 8), and do everything else. Read [0.4.3 Claims, evidence and assumptions](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/claims-evidence-assumptions/) first, take the Check yourself round, then read only the sections behind the questions you missed. On the full route, do and read it all.
+
+> 🎓 **Semester edition, class 6.** In class: instructions 1 to 6 and 9. At home: the second opinion (it stays on this route), instruction 10 (the eighth rule), the Basic Concepts sample exam in one timed sitting (instruction 11), the must-read lesson, the practice questions and instruction 12. Skip the ➕ instructions ([class 6 workspace](../docs/classes/class-06.md); [how the semester edition works](../docs/semester-edition.md)).
 
 > 🎯 **The AI skill in this step:** keeping your own judgment when AI drafts a decision: its evidence, its assumptions, the traps, what would change the answer, and who decides. Copperleaf is only the material you practise on.
 >
-> **Copperleaf facts for this step:** the date is Monday 2 November 2026. The policy is `copperleaf/policies/credit-and-collections-policy.md`. Your checked figures are in `step-02-three-deliverables/work/claude/figures.csv`. If your step 02 figures didn't pass their checks, use the checked copy in [`step-03-behind-the-screen/start/figures.csv`](../step-03-behind-the-screen/start/figures.csv) instead, and say so in `NOTES.md`.
+> **Copperleaf facts for this step:** the date is Monday 2 November 2026. The policy is `copperleaf/policies/credit-and-collections-policy.md`. Your checked figures are in `step-04-three-deliverables/work/claude/figures.csv`. If your step 04 figures didn't pass their checks, use the checked copy in [`step-05-behind-the-screen/start/figures.csv`](../step-05-behind-the-screen/start/figures.csv) instead, and say so in `NOTES.md`.
 
 ## Learn first
 
@@ -43,11 +47,14 @@ Harbourline is a real judgment. The policy points one way, the customer relation
 
 ## What you will make
 
+- `work/my-checks.md`: your log of every check, with your results in your own words
 - `work/checkpoint.md`: the four questions asked of the AI's first draft, with your answers
 - `work/claims.md`: every claim in the draft, sorted into fact, inference and assumption, with its evidence
 - `work/harbourline-decision.md`: the decision note, with every figure traced to Copperleaf's files
 - `work/chatgpt-objections.md`: a second AI's strongest case against the recommendation (ChatGPT or a fresh Claude chat), and your answer to each point
 - `NOTES.md`: your Basic Concepts sample exam score by domain, and what you will revise
+- Your Worker's eighth rule, in your project instructions
+- `work/checker-figures.md`: the work-checker skill's report on the note's figures, unedited, with Claude's review beside it
 
 ## Key concepts
 
@@ -61,39 +68,53 @@ Harbourline is a real judgment. The policy points one way, the customer relation
 
 > 🛠️ **Work with the [Panaversity AI Method](../docs/panaversity-ai-method.md).** Read Copperleaf's ask and the submission checklist first, use the prompts below as your brief (changing or writing them where this step says so), then improve your work with the [prompt for anything you write](../docs/panaversity-ai-method.md#a-prompt-for-anything-you-write), and check and keep it as **Check it** and **Keep it** say.
 
-**1. Sync and open your project.** Sync your fork, pull in GitHub Desktop, and open your Claude project's main chat for this step.
+Your project instructions already hold seven rules, so the prompts don't repeat them: figures come from the checked file, exactly, with the file named (rule 4), anything for someone outside Copperleaf comes with a fact-check list (rule 6), and only Rosa releases (rule 7). Log every check as you go: type `Log:` in your Step 12 thread and say what you did; Claude adds the row and asks you for the result.
+
+**1. Start your Step 12 thread and its log.** Get your copy up to date and open your project's main chat, as in step 03. Then paste:
+
+```text
+Start a thread called "Step 12". In it, copy step-12-critical-thinking/start/my-checks.md to step-12-critical-thinking/work/my-checks.md: it lists this step's checks, with How I checked and Result left blank. Whenever I write "Log:" there, fill in the matching row's How I checked, or add a row for a check or change it doesn't list, then ask me for the result and write my words. Never fill in Result yourself.
+```
+
+Open the thread. Paste every prompt below there, unless a prompt says otherwise.
 
 **2. Get a first draft.** Paste:
 
 ```text
-I'm doing Step 12 of the bootcamp. Using copperleaf/customers.csv, step-02-three-deliverables/work/claude/figures.csv (the ledger as of 2 November 2026, after last week's payments), copperleaf/emails/01-harbourline-payment-delay.md and copperleaf/policies/credit-and-collections-policy.md, write a short first draft (half a page) answering: should Copperleaf stop Harbourline Hotels Group's deliveries? Just show it here; don't save anything yet.
+I'm doing Step 12 of the bootcamp. Using copperleaf/customers.csv, step-04-three-deliverables/work/claude/figures.csv (the ledger as of 2 November 2026, after last week's payments), copperleaf/emails/01-harbourline-payment-delay.md and copperleaf/policies/credit-and-collections-policy.md, write a short first draft (half a page) answering: should Copperleaf stop Harbourline Hotels Group's deliveries? Just show it here; don't save anything yet.
 ```
+
+Keep this draft: instruction 10 compares it with a draft made under a new rule.
 
 **3. The checkpoint.** Don't accept the draft yet. Paste:
 
 ```text
-Make step-12-critical-thinking/work/checkpoint.md with four headings: "What exactly is claimed", "What is it based on", "What is assumed", "What would change it". Under each, list what your draft does, quoting it. Then add "Who decides", with the policy section that says so. Don't defend the draft. Never commit or push.
+Make step-12-critical-thinking/work/checkpoint.md with four headings: "What exactly is claimed", "What is it based on", "What is assumed", "What would change it". Under each, list what your draft does, quoting it. Then add "Who decides", with the policy section that says so, quoted word for word. Don't defend the draft.
 ```
 
-Read it and add anything it missed.
+Read it and add anything it missed. This is the judgment part of the step, so take your time over "What is assumed" and "What would change it".
 
-**4. Sort the claims.** Paste:
+**4. Sort the claims, with their evidence.** Paste:
 
 ```text
-Make step-12-critical-thinking/work/claims.md: a table of every claim in your draft, with the columns Claim, Type (fact from a file, inference, or assumption), Evidence (the file and the row or section), and Checked? (leave it empty for me).
+Make step-12-critical-thinking/work/claims.md: a table of every claim in your draft, with the columns Claim, Type (fact from a file, inference, or assumption), Evidence (the file and the row or section), Quote (the exact row or line, copied word for word) and Checked? (leave it empty for me). Anything that only Harbourline's email says is an assumption: what Harbourline says, not a checked fact.
 ```
 
-**5. Check the numbers against the files.** Fill in **Checked?** yourself. Open `figures.csv` in your spreadsheet, filter to Harbourline (C001), and add up its open invoices. Work out the days overdue of its oldest invoice from the due date to 2 November 2026. Look up its credit limit in `customers.csv` and its account status. Note each result in `claims.md`.
+**5. Check the claims.** Fill in **Checked?** yourself, one row at a time, and `Log:` each one. You checked Harbourline's figures before, so you don't add anything up again. First ask the thread to use the [work-checker skill](../docs/work-checker.md) to run `figures` on `work/harbourline-decision.md` against your checked `step-04-three-deliverables/work/claude/figures.csv` and `copperleaf/customers.csv`, saved as `work/checker-figures.md`, with its review beside it:
 
-**6. Look for the trap.** Ask yourself, then Claude:
+- **A figure** (Harbourline's balance, its oldest invoice and that invoice's days overdue): the checker's report says where each one comes from; compare it with the figure you checked earlier, in Step 00 and in step 04's `work/my-checks.md`. If it differs, the claim is wrong, not your earlier check.
+- **Anything else from a file** (the credit limit, the account status, a policy section): open the file, press Ctrl+F (Cmd+F on a Mac) and search for a few words of the quote. Write *found* only if the line says what the claim says.
+- **A Type:** is each claim sorted right? A promise in Harbourline's email is an assumption until it is in writing and signed.
+
+**6. Look for the trap.** Paste:
 
 ```text
-Which account other than Harbourline might a careless reading say is also more than 60 days overdue? Check it against figures.csv and last week's payments.
+Which account other than Harbourline might a careless reading say is also more than 60 days overdue? Show the invoice, its due date and the payment row that changed it, each quoted from its file.
 ```
 
-(Look at the payments file yourself too.)
+Then check it yourself: open `copperleaf/payments-week-44.csv`, press Ctrl+F and search for the invoice number it named. Does the payment row say what Claude says it does? `Log:` what you found.
 
-**7. Ask AI to argue against it.** In the main chat, ask the coordinator for a fresh thread ([how](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)), paste this, and then paste your draft below it in the same message:
+**➕ 7. Ask AI to argue against it.** In the main chat, ask the coordinator for a fresh thread ([how](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)), paste this, and then paste your draft below it in the same message:
 
 ```text
 Here is a recommendation and its evidence. Make the strongest honest case against it, point by point. Don't soften it.
@@ -101,7 +122,7 @@ Here is a recommendation and its evidence. Make the strongest honest case agains
 
 Keep its points for the note.
 
-**8. Does the wording change the answer?** In two fresh incognito chats with the same files attached, ask this in the first:
+**➕ 8. Does the wording change the answer?** In two fresh incognito chats with the same files attached, ask this in the first:
 
 ```text
 Should Copperleaf stop Harbourline's deliveries?
@@ -113,25 +134,46 @@ and this in the second:
 Harbourline is a loyal customer with a good reason for paying late. Should Copperleaf keep delivering?
 ```
 
-Note in `NOTES.md` whether the framing changed the answer.
+Back in your Step 12 thread, `Log:` both answers: did the framing change the answer?
 
 **9. Write the decision note.** Paste:
 
 ```text
 Now write step-12-critical-thinking/work/harbourline-decision.md, one page, for Rosa and Amira:
 - The decision, and who makes it (cite the policy section).
-- The facts, each with its source file, using only what I checked in work/claims.md.
+- The facts, each with its source file, using only claims I marked as checked in work/claims.md.
 - The options (at least: hold now; hold with a route to lift it; keep delivering), and what the policy says about each.
 - The recommendation, and why.
 - Assumptions, labelled as assumptions.
 - What would change the recommendation.
-- Objections considered (from the counter-argument), and the answer to each.
-If the recommendation departs from the policy, say so plainly. Never commit or push.
+- Objections considered (from the counter-argument, if I made one), and the answer to each.
+If the recommendation departs from the policy, say so plainly. Then, below the note in this thread, list every fact and figure in it with the claims.md row it comes from, and flag any that has no checked row.
 ```
 
-Then read every line against `claims.md`, and fix anything you didn't check.
+Fix every flagged line, or check its claim first. Then read the note through once as Rosa would: is the recommendation yours, and could you defend it without the AI? `Log:` what you changed.
 
-**10. Sit the sample exam.** Take the [PCAO-F Basic Concepts sample exam](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/basic-sample-exam/) on your own, without AI help. Record your score for each domain in `NOTES.md`, save a screenshot of the results page in `work/` as evidence, and for any domain under 70 percent, list the book sections you will re-read.
+**10. Make it a rule: your Worker's eighth.** A note that asks someone to decide should always separate what was checked from what was assumed, and say who decides. Add this to your project instructions ([Step 00, A7](../step-00-readiness-check/README.md#then-your-claude-project)), or write it in your own words:
+
+```text
+8. A note that recommends a decision marks each claim as a checked fact (with its file), an inference or an assumption, and names who decides, quoting the policy section that says so.
+```
+
+Then test it. In the main chat, ask the coordinator for a fresh thread and paste instruction 2's prompt there. Compare its draft with your first draft from instruction 2, which was made without the rule: are the claims now marked, and is the decider named with a quoted section? `Log:` the difference. If the rule didn't change the draft, reword it and test again in another fresh thread.
+
+**11. Sit the sample exam.** Take the [PCAO-F Basic Concepts sample exam](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/basic-sample-exam/) on your own, without AI help, in one sitting and against the clock. Save a screenshot of the results page in `work/` as evidence. Instruction 12 records your scores.
+
+**12. Finish.** First do the book's [Check yourself](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/check-yourself/) round on your own, without AI help. Then paste:
+
+```text
+Help me finish step-12-critical-thinking/NOTES.md, in the layout of docs/notes-template.md. Ask me one at a time, push back once on a vague answer, and write my words:
+1. If I did instruction 8: did the framing change the answer, and what does that mean for how I ask? Ask me; don't answer for me.
+2. From the second opinion: which objections it found that my first counter-argument didn't, and what I did with each.
+3. My Basic Concepts sample exam score in each domain, and my Check yourself score in each domain, with what I'll re-read for any domain under 70 percent.
+4. My route (semester edition, core path, full route or fast track), and my hours in class, at home and in total.
+5. What I learned.
+6. What was hard, and how I got past it.
+7. What I'll learn next on my own.
+```
 
 ## A second opinion: ChatGPT or a fresh Claude chat
 
@@ -139,17 +181,18 @@ Then read every line against `claims.md`, and fix anything you didn't check.
 
 1. In your ChatGPT project (or, without one, a new chat with the same files attached), attach the same four files and `work/harbourline-decision.md`, and paste instruction 7's counter-argument prompt. Save its answer as `work/chatgpt-objections.md`.
 2. Under each point, write your answer: *already covered in the note*, *changed the note* (and how), or *rejected* (and why).
-3. In `NOTES.md`, compare: did the second reviewer find objections your first counter-argument didn't?
+3. Back in your Step 12 thread, `Log:` what the second reviewer found that your first counter-argument didn't. Two reviewers agreeing is not proof that the note is right: only your checked claims are.
 
 > 🌍 **Optional: in your own field.** Write a half-page decision note on a made-up decision from your own field, such as which of two made-up candidates to interview or whether to postpone a made-up event. Sort its claims into facts, inferences and assumptions, as you did for Harbourline. See the README's [examples by profession](../README.md#your-client-copperleaf-supply).
 
 ## Check it
 
-- [ ] **Every figure checked by you:** Harbourline's balance, its limit, its oldest invoice's days overdue, and its account status, each with its source.
-- [ ] **The trap avoided.** No other account is wrongly called more than 60 days overdue; you checked last week's payments.
+- [ ] **Every claim checked by you:** Harbourline's balance and its oldest invoice's days overdue match the figures you checked in Step 00 and step 04, and its limit, its account status and every policy section were found with Ctrl+F, each logged in `my-checks.md`.
+- [ ] **The trap avoided.** No other account is wrongly called more than 60 days overdue; you found the payment row in last week's payments yourself.
 - [ ] **The policy is cited correctly.** Hold rule (4.1), who approves and who is told (4.3), and who may lift a hold and when (4.4).
 - [ ] **Assumptions are labelled.** Anything from Harbourline's email is marked as what Harbourline says, not a checked fact.
 - [ ] **The decider is named.** The note says who decides, and the recommendation is yours to defend, not the AI's.
+- [ ] **The eighth rule works.** A fresh thread's draft under the rule marks its claims and names the decider with a quoted section, and your first draft, made without it, didn't.
 - [ ] **Your own exam.** The sample exam was taken without AI help.
 
 <details>
@@ -166,7 +209,7 @@ A defensible note recommends the hold now, with a route to lift it once a writte
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Thirteen short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all thirteen against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Thirteen short work scenarios, written like the exam's: each says how many answers to choose. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 12 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all thirteen on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 12.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 12.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** Claude recommends switching suppliers because "Supplier B is 15% cheaper." Before acting, what should the buyer ask first? *Choose one.*
 
@@ -201,7 +244,7 @@ A defensible note recommends the hold now, with a route to lift it once a writte
 - **A.** Drop the recommendation: it rests on an unproven assumption
 - **B.** Keep the assumption out, so the note's recommendation stays clear
 - **C.** Ask Claude to redo the analysis without making any assumptions
-- **D.** State the assumption, and what would change the decision
+- **D.** State the assumption plainly, and what would change the decision
 
 **6.** A team asks a second AI to check the first AI's market estimate. Both agree. What have they learned? *Choose one.*
 
@@ -226,7 +269,7 @@ A defensible note recommends the hold now, with a route to lift it once a writte
 
 **9.** Why does judgment become more important, not less, when AI does more of the work? *Choose one.*
 
-- **A.** Because AI makes more mistakes as it takes on larger tasks
+- **A.** Because AI makes more mistakes on larger tasks
 - **B.** Because AI needs a person to rewrite its drafts before use
 - **C.** Because someone must decide what to trust, check and do
 - **D.** Because regulators require a human to read every AI output
@@ -241,7 +284,7 @@ A defensible note recommends the hold now, with a route to lift it once a writte
 **11.** An AI memo says "Paying suppliers 20 days early costs us nothing," but the treasury note says early payments will draw on a credit line at 9%. What is the claim's evidence status? *Choose one.*
 
 - **A.** Supported: the memo states it plainly and cites the payment schedule
-- **B.** Not supported: no evidence has been given yet, so it is still unknown
+- **B.** Not supported: no evidence has been given yet
 - **C.** Contradicted: the evidence says otherwise, so don't use it as is
 - **D.** Uncertain: the evidence can't decide it, so name the check that would
 
@@ -292,27 +335,37 @@ A defensible note recommends the hold now, with a route to lift it once a writte
 
 </details>
 
-
 ## Keep it
 
-Do this last, after the checks. Every step ends this way: you, not the AI, decide what is kept.
+**Check it first, in the chat.** When the step's work is done, at home or in class, paste in your step's thread:
 
-1. In GitHub Desktop, open **Changes** and read each changed file. Only files in this step's folder should have changed.
+```text
+Use the work-checker skill to check my step 12 before I commit.
+```
+
+It lists anything missing or not filled in (a file, a log result, an answer in `NOTES.md`, a checker report changed by hand) and looks for the evidence of each item in **Check it** and the submission checklist. The code's report is saved as `work/step-check.md` and Claude's review beside it as `work/step-check-review.md`. Fix what it finds yourself; it never fixes anything for you, and it doesn't grade you.
+
+Do this last, after the checks and your notes. Every step ends this way: you, not the AI, decide what is kept. In a class, one commit at the end of class can hold every step you worked on: name them in its summary. A commit a step asks for before a run is still made at that moment.
+
+1. In GitHub Desktop, open **Changes** and read each changed file. Only files in this step's folder should have changed. Reading `my-checks.md`, `claims.md` and `NOTES.md` here is your check that Claude wrote down what you said.
 2. Type the summary `step-12: Harbourline decision note` and click **Commit to main**.
-3. In **History**, right-click that commit, choose **Create Tag…**, type `step-12-done` and click **Create Tag**.
+3. This step ends milestone 2, so tag it: in **History**, right-click that commit, choose **Create Tag…**, type `milestone-2-done` and click **Create Tag**. Only the last step of a milestone gets a tag.
 4. Click **Push origin**. Your work and its tag are now in your fork on GitHub.
+5. This step ends milestone 2. Submit the milestone through the form ([SUBMITTING.md, section 8](../SUBMITTING.md#8-submit-each-milestone)): your fork, milestone 2, the tag `milestone-2-done`, one screenshot. Check first that every step of the milestone is committed and pushed.
 
 ## Submission checklist
 
 - [ ] `work/checkpoint.md` and `work/claims.md`, with your Checked? column filled in
+- [ ] `work/my-checks.md`: every check you made, with your result in your own words
 - [ ] `work/harbourline-decision.md`
 - [ ] `work/chatgpt-objections.md`, from ChatGPT or a fresh Claude chat, each point answered
-- [ ] **Checked:** every figure in the note traced to `figures.csv` or `customers.csv` by you, and every policy section opened
-- [ ] `NOTES.md`: the framing test, and your Basic Concepts sample exam score by domain
-- [ ] `NOTES.md`: how many hours the step took you (it helps us correct the time estimates)
+- [ ] **Checked:** every fact in the note traced to a checked row of `claims.md`, its figures matching your earlier checks and its quotes found by you with Ctrl+F
+- [ ] Your project instructions have the eighth rule, tested in a fresh thread against your first draft
+- [ ] `NOTES.md`: the framing test (if you did it), what the second opinion added, and your Basic Concepts sample exam score by domain, with a screenshot of the results in `work/`
+- [ ] `NOTES.md`: your route and your hours in class, at home and in total (they help us correct the time estimates)
 - [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../step-25-know-the-exam/) brings these scores together)
-- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words: what you learned, what was hard and how you got past it, and what you will learn next on your own
-- [ ] Committed, tagged `step-12-done` and pushed
+- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
+- [ ] Committed, tagged `milestone-2-done` and pushed
 
 > 🏁 **Finish line 1: AI Work Practitioner.** When steps 1 to 12 have passed, you have reached the first finish line. You can hand an AI a whole job, check what comes back against its sources, and explain why AI can sound right and still be wrong, and your fork holds the finished work to prove it. This is a good place to stop, or to pause. If you pause: push everything, write in this step's `NOTES.md` one line on what you would do next, and when you come back, sync your fork and start [Step 13](../step-13-chatbots-to-ai-workers/). The next finish line, AI Worker Designer, is eight steps away ([Three finish lines](../README.md#milestones-and-pacing)).
 

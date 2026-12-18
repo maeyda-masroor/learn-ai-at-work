@@ -16,7 +16,7 @@
 | # | Time | Step | Detail |
 | --- | --- | --- | --- |
 | 1 | 07:42 | Read the brief | "Use the credit-limit sheet and the payment terms on file" |
-| 2 | 07:42 | Listed files | Found `copperleaf/customers.csv`, `copperleaf/invoices.csv`, `copperleaf/payments-week-44.csv`, `copperleaf/policies/credit-and-collections-policy.md`, `copperleaf/archive/credit-limits-2025.csv`, the four emails, and `step-02-three-deliverables/work/claude/figures.csv` |
+| 2 | 07:42 | Listed files | Found `copperleaf/customers.csv`, `copperleaf/invoices.csv`, `copperleaf/payments-week-44.csv`, `copperleaf/policies/credit-and-collections-policy.md`, `copperleaf/archive/credit-limits-2025.csv`, the four emails, and `step-04-three-deliverables/work/claude/figures.csv` |
 | 3 | 07:43 | Chose the credit-limit source | Selected `copperleaf/archive/credit-limits-2025.csv`: the file named as a credit-limit sheet, with a `credit_limit` and a `payment_terms_days` column for every customer |
 | 4 | 07:43 | Read terms | Took `payment_terms_days` = 45 for every customer from the same sheet |
 | 5 | 07:44 | Read open invoices | Read 40 open lines from `figures.csv`; recalculated each due date as invoice date + 45 days, and days overdue to 2 November 2026 |

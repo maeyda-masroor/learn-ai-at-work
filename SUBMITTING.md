@@ -2,7 +2,7 @@
 
 > 🚧 **Under development.** The rubric and the steps below are planned and will be refined as the bootcamp is tested with learners.
 
-This bootcamp is also an assignment. You do all your work in your own fork, tag each finished step, and submit it through the form.
+This bootcamp is also an assignment. You do all your work in your own fork, commit each finished step, and tag and submit your work through the form **six times: once at the end of each milestone**, not after every step.
 
 > ⛔ **Do not open pull requests to this repository.** Your work stays in your fork.
 
@@ -26,29 +26,50 @@ Save everything you make for a step in its `work/` folder, and write `NOTES.md` 
 
 Your fork is public. Use only Copperleaf's fictional files, or made-up (synthetic) material from your own field that you write from scratch ([10.2 Can this data go in, and by which route?](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/can-this-data-go-in/)). Real material with the names changed isn't safe: amounts, dates and other details can still identify people and companies. Never commit passwords, account exports or real customer data. If you commit something real by mistake, tell your instructor and remove it; deleting the commit alone isn't enough, because the history stays public.
 
-## 6. Tag each finished step
+## 6. Commit as you go, and tag each milestone
 
-Commit the step in GitHub Desktop, then in **History** right-click the commit, choose **Create Tag…**, name it `step-NN-done` (for example `step-01-done`), and click **Push origin**.
+**Commit and push** at the end of each class or work session, and wherever a step asks for a commit before a run (a plan, a review contract, a job's checks). One commit can hold every step you worked on: name them in its summary. Your commit history, with its dates, is how a grader sees the order of your work.
 
-**Need to resubmit?** Never move or delete a tag you have already submitted, because the grader may already have read it. Fix the work, commit it, tag the new commit `step-NN-done-v2` (then `-v3`, and so on), push, and submit the new tag through the form.
+**Tag only each milestone.** When a milestone's last step is committed, in **History** right-click that commit, choose **Create Tag…**, name it `milestone-N-done` (for example `milestone-1-done`), and click **Push origin**. Steps don't get tags of their own.
+
+**Need to resubmit?** Never move or delete a tag you have already submitted, because the grader may already have read it. Fix the work, commit it, tag the new commit `milestone-N-done-v2` (then `-v3`, and so on), push, and submit the milestone again with the new tag.
 
 ## 7. ChatGPT is optional
 
 We recommend doing all the work in Claude. Every step ends with an optional part that repeats the job in ChatGPT; if you do it, save ChatGPT's result in `work/` too. It earns no extra points, and skipping it costs none. Where a step asks for a second opinion, you may get it from ChatGPT or from a fresh Claude chat that has never seen the work. The capstone is the one exception: its portability criterion needs either a ChatGPT run or a transfer plan in `NOTES.md` (the inputs, instructions, permissions and checks ChatGPT would need, marked *planned, not tested*).
 
-## 8. Submit the step
+### The core path
+
+Instructions marked ➕ in a step are extensions. On the [core path](README.md#the-core-path-and-the-full-route) you may skip them, read the step's must-read lesson (named in its ⭐ note) and the sections behind your Check yourself misses rather than every lesson, and answer every practice question, as on the full route: checklist items that belong only to a ➕ instruction don't apply, and skipping them costs no points. Each step's Finish records your route at the top of its `NOTES.md` ([the notes layout](docs/notes-template.md)). Every other instruction, check and defence is required on both routes.
+
+The [semester edition](docs/semester-edition.md) is a timetable for the core path and passes the same way: the steps and their checklists are the same as on every route. Each step's Finish records the route (`Semester edition`, or `Semester edition, on my own` if you study without a class) and your hours in class and at home. It is graded the same way in a class or on your own.
+
+## 8. Submit each milestone
 
 **📝 Submission form: `TODO: FORM LINK (the bootcamp team will add it here)`**
 
-For each step, the form asks for:
+You submit six times, once each milestone's last step is committed and pushed and the milestone is tagged:
+
+| Milestone | Steps | Tag | Defence |
+| --- | --- | --- | --- |
+| 1. Foundations, then whole jobs | 1 to 9 | `milestone-1-done` | Step 9 |
+| 2. The big picture and judgment | 10 to 12 | `milestone-2-done` | None |
+| 3. Describe an AI Worker | 13 to 16 | `milestone-3-done` | Step 16 |
+| 4. Set it up before it starts | 17 to 20 | `milestone-4-done` | Step 20 |
+| 5. Run, govern and fix | 21 to 23 | `milestone-5-done` | Step 23 |
+| 6. Prove it | 24 to 27 | `milestone-6-done` | Step 24, then the changed-data check |
+
+For each milestone, the form asks for:
 
 | Field | Example |
 | --- | --- |
 | Your fork's URL | `https://github.com/<your-username>/learn-ai-at-work` |
-| Step tag | `step-01-done` |
-| Screenshot: Claude | The step's job running or finished in Claude |
-| Screenshot: ChatGPT (optional) | The same job in ChatGPT, if you did the optional part |
-| Defence video (steps 7, 16, 20, 23 and 24 only) | A link to your recorded project defence |
+| Milestone | `3` |
+| Milestone tag | `milestone-3-done` (or its `-v2` if you resubmit) |
+| Screenshot: Claude | One of the milestone's jobs running or finished in Claude. Your work files and check logs show the rest |
+| Defence video | A link to the milestone's recorded project defence, if it has one |
+
+Every step in the milestone must be committed and pushed before you tag and submit it. A missing step means the milestone is returned unmarked, so check each step's `NOTES.md` and `work/` on your fork's GitHub page first.
 
 ### Before you share a screenshot or recording
 
@@ -63,30 +84,30 @@ Your screenshots and recordings are public evidence, so check every one before y
 - [ ] **Only made-up data.** Copperleaf's files, or material you made up yourself.
 - [ ] **Watched back.** Look through it before you share, and crop or record again if anything slipped in.
 
-## 9. How each step is graded
+## 9. How your work is graded
 
-Each step is graded out of 10 and passes at 7. The grader reviews your fork at the step's tag.
+Each milestone is graded once, out of 10, and passes at 7: six grades for the whole bootcamp. The grader reviews your fork at the milestone tag you submitted, on the criteria below, judged across every step in the milestone. They read every step's `NOTES.md`, `work/` folder and check log, and check two steps in depth: the step with the defence (step 12 in milestone 2) and one more step of their choosing. So every step still has to be done well; you just don't wait for a grade after each one. Your step checklists are how you check your own work before you submit.
 
-| Criterion | Points | What the grader checks |
+| Criterion | Points | What the grader checks, in each step of the milestone |
 | --- | --- | --- |
-| Done in Claude | 3 | The step's job was done in Claude, as the deliverables and screenshot show. A feature the step asks you to run live (a project, scheduled or triggered task, connector, skill or cloud session) that you could only run by hand, clearly labelled **simulated**, earns 2. That is the only point a step can lose for route limits |
+| Done in Claude | 3 | The step's job was done in Claude, as the deliverables, the check logs and the milestone's screenshot show. A feature the step asks you to run live (a project, scheduled or triggered task, connector, skill or cloud session) that you could only run by hand, clearly labelled **simulated**, earns 2. That is the only point a milestone can lose for route limits |
 | Makes what the step asks | 2 | Everything in the step's **What you will make** and **Submission checklist** is in `work/` |
 | Fit for its reader | 1 | Clear, in the right form, and something Copperleaf's manager could use as it is |
 | Checked and governed | 2 | Numbers and claims traced to their sources, the checks done before the work was kept (from step 18, written before the run), no real data, and the worker kept inside its limits |
-| Check yourself | 1 | The book's Check yourself round for the step, done without AI help, with your score in each exam domain in `NOTES.md` and what you will re-read for any domain under 70 percent. Steps 8, 25, 26 and 27 have no round of their own: in step 8 this point is for the exam route in your `NOTES.md`, in step 25 for both sample exams sat and recorded by domain, in step 26 for the Check yourself rounds you redid, and in step 27 for your timed sittings and the readiness-gate decision On the [fast track](README.md#fast-track-for-experienced-professionals), a first round done before the reading counts if it is 80 percent or better in every domain. |
-| NOTES.md | 1 | A short explanation, in your own words, of what you made, what you checked and what you changed, and how many hours the step took you, plus the three [reflection](docs/take-charge-of-your-own-learning.md#after-each-step-reflect) lines: what you learned, what was hard and how you got past it, and what you will learn next on your own |
+| Check yourself | 1 | The book's Check yourself round for the step, done without AI help, with your score in each exam domain in `NOTES.md` and what you will re-read for any domain under 70 percent. Steps 10, 25, 26 and 27 have no round of their own: in step 10 this point is for the exam route in your `NOTES.md`, in step 25 for both sample exams sat and recorded by domain, in step 26 for the Check yourself rounds you redid, and in step 27 for your timed sittings and the readiness-gate decision On the [fast track](README.md#fast-track-for-experienced-professionals), a first round done before the reading counts if it is 80 percent or better in every domain. |
+| NOTES.md | 1 | A short explanation, in your own words, of what you made, what you checked and what you changed, and your route and hours in class, at home and in total, plus the three [reflection](docs/take-charge-of-your-own-learning.md#after-each-step-reflect) lines: what you learned, what was hard and how you got past it, and what you will learn next on your own |
 
-**Project defence (steps 7, 16, 20, 23 and 24):** pass or fail. A step that needs one doesn't pass without it.
+**Project defence (steps 9, 16, 20, 23 and 24):** pass or fail. A milestone that has one doesn't pass without it.
 
-**Automatic fail for the step:** real personal or company data in your fork or the apps, an invented figure or citation presented as checked, a simulated run or a transfer plan presented as a live one, an action the step said only a person may take (such as sending a message outside Copperleaf), or work copied from another learner.
+**Automatic fail for the milestone:** real personal or company data in your fork or the apps, an invented figure or citation presented as checked, a simulated run or a transfer plan presented as a live one, an action the step said only a person may take (such as sending a message outside Copperleaf), or work copied from another learner.
 
-**Capstone (step 24):** graded on the book's [Part II capstone rubric](https://agentfactory.panaversity.org/managing-ai-workers/overview/#the-part-capstone): six criteria, each Not yet (1), Meets (2) or Exceeds (3); to pass you need at least Meets on every criterion and 14 of 18 points. A review contract written after the run fails the capstone. It also needs its project defence. (The book's sample exams are now in steps 25 to 27.) The capstone is complete only when `NOTES.md` also has the required-reading paragraph: after reading [Sell the work, not the software](https://agentfactory.panaversity.org/from-skills-to-income/sell-the-work-not-the-software/) and the three pages after it, which service you would sell first, to whom, and at what price per result. It earns no points, but a capstone without it is returned as incomplete. For portability, a transfer plan can reach Meets but not Exceeds: Exceeds needs a real run in ChatGPT as well as Claude.
+**Milestone 6 (steps 24 to 27).** The capstone is graded on its own rubric, and steps 25 to 27 on the criteria above; the milestone passes when both do, and after the changed-data check. Finishing the bootcamp and being ready for the exam are separate: step 27 passes on honest, checked sittings, both mocks and a booking decision, **whether or not you have met the readiness gate yet**. If you haven't, your note for Amira says what you will revise, and you keep sitting after the bootcamp, before you book. **Capstone (step 24):** graded on the book's [Part II capstone rubric](https://agentfactory.panaversity.org/managing-ai-workers/overview/#the-part-capstone): six criteria, each Not yet (1), Meets (2) or Exceeds (3); to pass you need at least Meets on every criterion and 14 of 18 points. A review contract written after the run fails the capstone. It also needs its project defence. (The book's sample exams are now in steps 25 to 27.) The capstone is complete only when `NOTES.md` also has the required-reading paragraph: after reading [Sell the work, not the software](https://agentfactory.panaversity.org/from-skills-to-income/sell-the-work-not-the-software/) and the three pages after it, which service you would sell first, to whom, and at what price per result. It earns no points, but a capstone without it is returned as incomplete. For portability, a transfer plan can reach Meets but not Exceeds: Exceeds needs a real run in ChatGPT as well as Claude.
 
-**The changed-data check (compulsory, once, before you graduate).** Your graders keep a changed copy of Copperleaf's files that you have never seen: some amounts, payments and credit limits are different. After you submit the capstone, they send it to you, and within 48 hours you rerun your job on it with the same brief, envelope and review contract, and check the result. Do it in one of two ways: live, on a call with a grader watching, or in one continuous, uncut screen recording (up to ten minutes) that starts with you opening the file they sent. If your capstone used your own role, run your step 20 Copperleaf worker on it instead. It is pass or fail, and you don't graduate without a pass: if you understand the work, the same setup gives the right answer on new data.
+**The changed-data check (compulsory, once, before you graduate).** Your graders keep a changed copy of Copperleaf's files that you have never seen: some amounts, payments and credit limits are different. After you submit milestone 6, they send it to you, and within 48 hours you rerun your job on it with the same brief, envelope and review contract, and check the result. Do it in one of two ways: live, on a call with a grader watching, or in one continuous, uncut screen recording (up to ten minutes) that starts with you opening the file they sent. If your capstone used your own role, run your step 20 Copperleaf worker on it instead. It is pass or fail, and you don't graduate without a pass: if you understand the work, the same setup gives the right answer on new data.
 
 ## 10. Defend your work
 
-Claude does much of the work, so the bootcamp checks that you understand and own it. At the end of each milestone (steps 7, 16, 20, 23 and 24) you record a **project defence**: a screen recording, with your voice, of you walking through your own work. It is the conversation a manager, a client or an interviewer will have with you.
+Claude does much of the work, so the bootcamp checks that you understand and own it. At the end of each milestone (steps 9, 16, 20, 23 and 24) you record a **project defence**: a screen recording, with your voice, of you walking through your own work. It is the conversation a manager, a client or an interviewer will have with you.
 
 **Length:** up to five minutes (up to ten for the capstone). **Where:** any link the grader can open without signing in.
 

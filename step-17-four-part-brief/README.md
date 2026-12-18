@@ -6,13 +6,17 @@ Brief the Receivables Worker the way Part II teaches: by its outcome, context, f
 
 > 🍃 **Copperleaf's ask:** Ben, Copperleaf's credit controller, will run the weekly job when you are on leave. Rosa wants a brief that gives Ben the same result you get.
 
-> ⏱️ **About 5 to 7 hours**, including the reading. Good places to pause: after instruction 3, after instruction 5, after instruction 8, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
+> ⏱️ **About 4½ to 6 hours**, including the reading. Good places to pause: after instruction 3, after instruction 5, after instruction 8, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
+
+> ⭐ **Core path: about 2½ to 3½ hours.** On the [core path](../README.md#the-core-path-and-the-full-route), skip the optional ChatGPT part and the instruction marked ➕ (8), and do everything else. Read [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/) first, take the Check yourself round, then read only the sections behind the questions you missed. On the full route, do and read it all.
+
+> 🎓 **Semester edition, class 9.** In class: instructions 1 to 7 and 9. At home: instruction 10, the must-read lesson, the Check yourself round and the practice questions. Skip the ➕ instructions ([class 9 workspace](../docs/classes/class-09.md); [how the semester edition works](../docs/semester-edition.md)).
 
 > 🧭 **Your prompts in this step: Modify.** The prompts are given, but they are a starting point. Before you paste each one, read it and change what doesn't fit what you found in earlier steps (a file name, a check, a limit). In `NOTES.md`, record one prompt you changed, and why.
 
 > 🎯 **The AI skill in this step:** writing a Four-Part Brief (outcome, context, format and constraints), breaking a job into stages with a check between them, and fixing a weak result by changing only the part of the brief that failed. Copperleaf is only the material you practise on.
 >
-> **Copperleaf facts for this step:** the date is Monday 2 November 2026. The policy is `copperleaf/policies/credit-and-collections-policy.md`. Your checked figures are in `step-02-three-deliverables/work/claude/figures.csv`. If your step 02 figures didn't pass their checks, use the checked copy in [`step-03-behind-the-screen/start/figures.csv`](../step-03-behind-the-screen/start/figures.csv) instead, and say so in `NOTES.md`.
+> **Copperleaf facts for this step:** the date is Monday 2 November 2026. The policy is `copperleaf/policies/credit-and-collections-policy.md`. Your checked figures are in `step-04-three-deliverables/work/claude/figures.csv`. If your step 04 figures didn't pass their checks, use the checked copy in [`step-05-behind-the-screen/start/figures.csv`](../step-05-behind-the-screen/start/figures.csv) instead, and say so in `NOTES.md`.
 
 ## Learn first
 
@@ -46,7 +50,9 @@ A good brief is also a test. When a result is weak, you can read it against the 
 - `work/runs/`: the staged run in Claude and a fresh-chat run of the same brief (optionally, ChatGPT's run too)
 - `work/iterations.md`: each weak result, the part of the brief that caused it, and the change
 - `work/role-contract.md`: version 4, pointing to the brief
+- `work/my-checks.md`: your log of every check, with your results in your own words
 - `NOTES.md`: how the two apps compared (if you did the optional ChatGPT part), and what Ben would need besides the brief
+- the checker's report for each stage, in `work/runs/claude/`, unedited, with Claude's review beside it
 
 ## Key concepts
 
@@ -65,19 +71,21 @@ A good brief is also a test. When a result is weak, you can read it against the 
 
 > 🛠️ **Work with the [Panaversity AI Method](../docs/panaversity-ai-method.md).** Read Copperleaf's ask and the submission checklist first, use the prompts below as your brief (changing or writing them where this step says so), then improve your work with the [prompt for anything you write](../docs/panaversity-ai-method.md#a-prompt-for-anything-you-write), and check and keep it as **Check it** and **Keep it** say.
 
-**1. Sync, open your project, and bring the contract forward.** Sync your fork, pull in GitHub Desktop, open your Claude project's main chat, and paste:
+Your project instructions already hold eight rules, so the prompts don't repeat them. A brief must still stand on its own, though: Ben, or another vendor's app, may run it without your project. Log every check as you go: type `Log:` in your Step 17 thread and say what you did; Claude adds the row and asks you for the result.
+
+**1. Start your Step 17 thread, its log, and bring the contract forward.** Get your copy up to date and open your project's main chat, as in step 03. Then paste:
 
 ```text
-I'm doing Step 17 of the bootcamp. Copy step-16-architecture/work/role-contract.md to step-17-four-part-brief/work/role-contract.md, unchanged. Never commit or push.
+Start a thread called "Step 17". In it, create step-17-four-part-brief/work/my-checks.md with a table: Check, How I checked, Result. Whenever I write "Log:" there, add a row for each check or change with the first two columns, then ask me for the result and write my words. Never fill in Result yourself. Then copy step-16-architecture/work/role-contract.md to step-17-four-part-brief/work/role-contract.md, unchanged.
 ```
+
+Open the thread. Paste every prompt below there, unless a prompt says otherwise.
 
 **2. See why the one line fails.** Paste:
 
 ```text
-Here is how Ben would brief the weekly run today: "Do the Monday receivables run. Everything's in the copperleaf folder." Without running it, list what a worker would have to guess, sorted into the four parts of a brief from chapter 5.1: outcome, context, format and constraints. Then list any steps Ben would add that are really method, not controls.
+Here is how Ben would brief the weekly run today: "Do the Monday receivables run. Everything's in the copperleaf folder." Without running it, list what a worker would have to guess, sorted into the four parts of a brief from chapter 5.1: outcome, context, format and constraints. Then list any steps Ben would add that are really method, not controls. Save it at the top of step-17-four-part-brief/work/iterations.md as "Before the brief".
 ```
-
-Save the answer at the top of `work/iterations.md` as "Before the brief".
 
 **3. Write the brief, part by part.** Paste:
 
@@ -85,12 +93,14 @@ Save the answer at the top of `work/iterations.md` as "Before the brief".
 Help me write step-17-four-part-brief/work/brief.md, a Four-Part Brief for Copperleaf's weekly receivables run, following chapter 5.1. Go one part at a time and wait for me after each:
 
 1. Outcome: what exists when the run is done (the week's payments matched, the open invoices aged, and the reminders due drafted), ending with a "Done when" sentence someone else could test.
-2. Context: who it is for (Rosa, and Ben when I'm away), and which source wins: customers.csv for credit limits (policy 3.2), the current policy for every rule, my corrections file from step 7 for confirmed allocations. Name the files that must NOT be used.
-3. Format: the files the next readers need, with names and columns.
+2. Context: who it is for (Rosa, and Ben when I'm away), and which source wins: customers.csv for credit limits (policy 3.2), the current policy for every rule, my corrections file from step 9 for confirmed allocations. Name the files that must NOT be used.
+3. Format: the files the next readers need, with names and columns. Each stage's result opens with its control totals: how many rows, and their total.
 4. Constraints: the content rules (amounts exactly as recorded, every rule cited by section, nothing guessed) and the autonomy (drafts only; anything outside the policy stops and is listed for a person).
 
-Include a step only if it is a control the policy requires, and say which section. Keep it to one page. Never commit or push.
+Include a step only if it is a control the policy requires, and say which section, quoting its line. Keep it to one page.
 ```
+
+Answer each part in your own words. Then check the controls: find each quoted policy line with Ctrl+F (Cmd+F on a Mac). A step whose line you can't find, or whose line is about how to do the work rather than what must be checked, is method: take it out. `Log:` what you kept and removed.
 
 **4. Split it into stages.** Paste:
 
@@ -104,24 +114,43 @@ Using chapter 5.3, add a "Stages" section to brief.md: stage 1, match the paymen
 Run step-17-four-part-brief/work/brief.md, stage 1 only, as of Monday 2 November 2026. Save the results in step-17-four-part-brief/work/runs/claude/. Then stop.
 ```
 
-Check stage 1 against your checked step 1 matches. When it's right, reply `Go on to stages 2 and 3.` and check those too, against your step 2 figures and step 15 list.
+You have checked every one of these results before, so you don't work anything out again. For each stage, ask the thread to use the [work-checker skill](../docs/work-checker.md) to run `compare` on the stage's result and your checked result named below, and save its report in `work/runs/claude/`. Look into each exception, and `Log:` each comparison:
 
-**6. Change the part that failed.** Look at every weak spot in the run: a missing column, a vague reason, a reminder without a section, a file it shouldn't have read. For each, write in `work/iterations.md`: what was weak, which of the four parts caused it (or whether it was the worker, not the brief), and the one change. Make only that change to `brief.md` and run that stage again. Stop when a run passes, or after three iterations.
+- **Stage 1:** its control totals (payments in, matched, needing a person) with step 03's checked matches. Then the edge: the payments that need a person, line by line against step 03's. If one differs, is it a payment your step 09 corrections settled? That is the brief working, not an error.
+- When stage 1 is right, reply `Go on to stages 2 and 3.` in that thread.
+- **Stage 2:** its total open and overdue with your step 04 figures, or step 09's corrected figures if your corrections file settled a payment.
+- **Stage 3:** its count and total with the reminder list you checked in step 05.
 
-**7. Find out why a prompt went generic.** In an ordinary chat (outside your project, see [Finding things in the apps](../step-00-readiness-check/README.md#an-ordinary-chat-outside-the-project)), ask: `Write a reminder to a customer about an overdue invoice.` You will get something generic. In `iterations.md`, say which parts of a brief were missing, then rewrite the request with the four parts and compare.
+**6. Change the part that failed.** Look at every weak spot in the run: a missing column, a vague reason, a reminder without a section, a file it shouldn't have read, a result that didn't open with its control totals. For each, tell Claude in your Step 17 thread: what was weak, which of the four parts caused it (or whether it was the worker, not the brief), and the one change. Ask it to write your words in `iterations.md`, make only that change to `brief.md`, and run that stage again in a fresh thread. Stop when a run passes, or after three iterations.
 
-**8. The proof: a fresh chat.** In the main chat, ask for a brand-new thread that sees only this message ([how](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)), attach nothing extra, and paste only:
+**7. Find out why a prompt went generic.** In an ordinary chat (outside your project, see [Finding things in the apps](../step-00-readiness-check/README.md#an-ordinary-chat-outside-the-project)), ask: `Write a reminder to a customer about an overdue invoice.` You will get something generic. Back in your Step 17 thread, say which parts of a brief were missing, and ask Claude to add your words to `iterations.md`. Then rewrite the request with the four parts, try it in the same ordinary chat, and `Log:` what changed.
+
+**➕ 8. The proof: a fresh chat.** In the main chat, ask for a brand-new thread that sees only this message ([how](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)), attach nothing extra, and paste only:
 
 ```text
 Run step-17-four-part-brief/work/brief.md, all stages, as of Monday 2 November 2026, stopping where it says. Save results in step-17-four-part-brief/work/runs/fresh/.
 ```
 
-Does it give the same result as instruction 5? That is what Ben would get.
+Compare its control totals with the figures you checked, not with instruction 5's run: two runs agreeing is not proof. That is what Ben would get. `Log:` it.
 
 **9. Draft 4 of the contract.** Paste:
 
 ```text
 In step-17-four-part-brief/work/role-contract.md, add the weekly run's brief (work/brief.md) under Procedures, and a Change log line with today's date, approved by Rosa (pending): "Draft 4: weekly run brief, from step 17". Change nothing else.
+```
+
+**10. Finish.** First do the book's [Check yourself](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/check-yourself/) round on your own, without AI help. Then paste:
+
+```text
+Help me finish step-17-four-part-brief/NOTES.md, in the layout of docs/notes-template.md. Ask me one at a time, push back once on a vague answer, and write my words:
+1. What Ben would need besides the brief to run the week without me.
+2. One prompt I changed before pasting it, and why.
+3. If I ran the brief in ChatGPT: where the two runs differed, and whether the brief (something it left open) or the app caused it.
+4. My Check yourself score in each exam domain, and what I'll re-read for any under 70 percent.
+5. My route (semester edition, core path, full route or fast track), and my hours in class, at home and in total.
+6. What I learned.
+7. What was hard, and how I got past it.
+8. What I'll learn next on my own.
 ```
 
 ## Optional: repeat it in ChatGPT
@@ -130,17 +159,17 @@ In step-17-four-part-brief/work/role-contract.md, add the weekly run's brief (wo
 
 1. Read [5.4](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/both-ai-vendors/) for what the brief must say differently in ChatGPT.
 2. In your ChatGPT project (or, without one, a new chat with the same files attached), attach `brief.md` and every file the brief names, and run it stage by stage, stopping where it says. Download the results into `work/runs/chatgpt/`.
-3. Compare the two runs in `NOTES.md`, stage by stage. Where they differ, was it the brief (something it left open) or the app?
+3. Compare each run's control totals with your checked figures, stage by stage, not with Claude's run. Where they differ, was it the brief (something it left open) or the app? Instruction 10 records it in `NOTES.md`.
 
 ## Check it
 
 - [ ] **Four parts, one page,** with a "Done when" someone else could test.
 - [ ] **The governed source is named,** and the stale file is named as one not to use.
-- [ ] **Every step in the brief is a control,** with its policy section.
+- [ ] **Every step in the brief is a control,** with its policy line quoted and found by you.
 - [ ] **The stop is real.** Stage 1 stopped for you before stage 2.
-- [ ] **The results are right.** Stage 1 matches your checked step 1 matches; stage 2's total matches your step 2 total.
+- [ ] **The results are right.** Each stage has a checker report, and its control totals match what you checked before: stage 1 step 03's matches, stage 2 step 04's figures (or step 09's corrected ones), stage 3 step 05's list.
 - [ ] **Each iteration changed one part,** and `iterations.md` says which.
-- [ ] **The fresh chat matched.** Or, where it didn't, you found which part of the brief left it room to differ.
+- [ ] **The fresh chat matched** your checked figures (if you did instruction 8). Or, where it didn't, you found which part of the brief left it room to differ.
 
 ### Good, weak and failed: compare your own work
 
@@ -164,7 +193,7 @@ These examples are made up. Compare your own `brief.md` with them before you tic
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Thirteen short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all thirteen against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Thirteen short work scenarios, written like the exam's: each says how many answers to choose. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 17 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all thirteen on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 17.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 17.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** A brief says: "Summarise our customer complaints." The result is vague. Which part of the brief is most likely missing? *Choose one.*
 
@@ -290,29 +319,35 @@ These examples are made up. Compare your own `brief.md` with them before you tic
 
 </details>
 
-
 ## Keep it
 
-Do this last, after the checks and your notes. Every step ends this way: you, not the AI, decide what is kept.
+**Check it first, in the chat.** When the step's work is done, at home or in class, paste in your step's thread:
 
-1. In GitHub Desktop, open **Changes** and read each changed file. Only files in this step's folder should have changed.
+```text
+Use the work-checker skill to check my step 17 before I commit.
+```
+
+It lists anything missing or not filled in (a file, a log result, an answer in `NOTES.md`, a checker report changed by hand) and looks for the evidence of each item in **Check it** and the submission checklist. The code's report is saved as `work/step-check.md` and Claude's review beside it as `work/step-check-review.md`. Fix what it finds yourself; it never fixes anything for you, and it doesn't grade you.
+
+Do this last, after the checks and your notes. Every step ends this way: you, not the AI, decide what is kept. In a class, one commit at the end of class can hold every step you worked on: name them in its summary. A commit a step asks for before a run is still made at that moment.
+
+1. In GitHub Desktop, open **Changes** and read each changed file. Only files in this step's folder should have changed. Reading `my-checks.md`, `iterations.md` and `NOTES.md` here is your check that Claude wrote down what you said.
 2. Type the summary `step-17: four-part brief` and click **Commit to main**.
-3. In **History**, right-click that commit, choose **Create Tag…**, type `step-17-done` and click **Create Tag**.
-4. Click **Push origin**. Your work and its tag are now in your fork on GitHub.
+3. Click **Push origin**. Your work is now in your fork on GitHub.
 
 ## Submission checklist
 
 - [ ] `work/brief.md`, with its stages
+- [ ] `work/my-checks.md`: every check you made, with your result in your own words
 - [ ] `work/iterations.md`, including "Before the brief" and the generic-prompt test
 - [ ] `work/runs/` with Claude's run and the fresh run (ChatGPT's run optional)
 - [ ] `work/role-contract.md` (Draft 4)
-- [ ] **Checked:** stage 1 and stage 2 results compared by you with your checked figures from steps 1 and 2
-- [ ] `NOTES.md`: how the apps compared (if you did the optional ChatGPT part), and what Ben would need besides the brief
-- [ ] `NOTES.md`: how many hours the step took you (it helps us correct the time estimates)
-- [ ] `NOTES.md`: one prompt you changed before pasting it, and why
+- [ ] **Checked:** every stage's control totals compared by you with your checked figures from steps 03, 04 (or 09) and 05, and stage 1's "needs a person" rows line by line
+- [ ] `NOTES.md`: what Ben would need besides the brief, one prompt you changed before pasting it, and why, and how the apps compared (if you did the optional ChatGPT part)
+- [ ] `NOTES.md`: your route and your hours in class, at home and in total (they help us correct the time estimates)
 - [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../step-25-know-the-exam/) brings these scores together)
-- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words: what you learned, what was hard and how you got past it, and what you will learn next on your own
-- [ ] Committed, tagged `step-17-done` and pushed
+- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
+- [ ] Committed and pushed
 
 ## References
 

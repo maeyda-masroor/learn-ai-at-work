@@ -6,7 +6,11 @@ Bring everything together on one real job, the way the book's Part II capstone d
 
 > 🍃 **Copperleaf's ask:** Copperleaf is ready to let the Receivables Worker take the weekly run for real. Before Amira signs off, she wants one complete job she can audit from brief to result.
 
-> ⏱️ **About 10 to 14 hours**, including the reading. Good places to pause: after instruction 3, after instruction 5, after instruction 7, and after the review. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later. Record the defence in one take.
+> ⏱️ **About 9½ to 13 hours**, including the reading. Good places to pause: after instruction 3, after instruction 5, after instruction 7, and after the review. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later. Record the defence in one take. About 1 to 1½ hours of this (choosing your job, and instructions 1 and 2) is done earlier, in the capstone checkpoints at the end of steps [20](../step-20-knowledge-and-state/README.md#capstone-checkpoint-1-choose-your-job), [22](../step-22-governance/README.md#capstone-checkpoint-2-list-the-gaps) and [23](../step-23-when-it-goes-wrong/README.md#capstone-checkpoint-3-bring-the-documents-forward-and-settle-the-gaps), so the week of the capstone holds about 7 to 11½ hours.
+
+> ⭐ **Core path: about 8½ to 12 hours.** Every instruction in this step, and each capstone checkpoint before it, is core: on the [core path](../README.md#the-core-path-and-the-full-route), skip only the optional ChatGPT part. About 1 to 1½ hours of it is done at the checkpoints in steps 20, 22 and 23. Read [Part II: the part capstone](https://agentfactory.panaversity.org/managing-ai-workers/overview/#the-part-capstone) first, and the step's other lessons when an instruction needs them. On the full route, read it all.
+
+> 🎓 **Semester edition, class 13.** Instructions 1 and 2 are already done, at the capstone checkpoints after classes 10, 11 and 12. In class: instructions 3 to 5, the capstone run and its review. At home: instructions 6 to 8, the portability section and **defence 5**; then step 25, before Mock A ([class 13 workspace](../docs/classes/class-13.md); [how the semester edition works](../docs/semester-edition.md)).
 
 > 🆓 **On the free route:** run the job in a fresh chat with the brief, the envelope, the five concepts and the files the brief names attached, and say so in `audit-pack.md`. Without a ChatGPT run, write the transfer plan the portability part describes. The README's [evidence table](../README.md#what-counts-as-evidence-on-each-route) shows what each counts as.
 
@@ -14,7 +18,7 @@ Bring everything together on one real job, the way the book's Part II capstone d
 
 > 🎯 **The AI skill in this step:** running one delegated job end to end, in the right order (brief, knowledge, envelope, review contract, run, review), and proving it from one page. Copperleaf is only the material you practise on.
 >
-> **Copperleaf facts for this step:** the date is Monday 2 November 2026. The policy is `copperleaf/policies/credit-and-collections-policy.md`. Your checked figures are in `step-02-three-deliverables/work/claude/figures.csv`. If your step 02 figures didn't pass their checks, use the checked copy in [`step-03-behind-the-screen/start/figures.csv`](../step-03-behind-the-screen/start/figures.csv) instead, and say so in `NOTES.md`.
+> **Copperleaf facts for this step:** the date is Monday 2 November 2026. The policy is `copperleaf/policies/credit-and-collections-policy.md`. Your checked figures are in `step-04-three-deliverables/work/claude/figures.csv`. If your step 04 figures didn't pass their checks, use the checked copy in [`step-05-behind-the-screen/start/figures.csv`](../step-05-behind-the-screen/start/figures.csv) instead, and say so in `NOTES.md`.
 
 ## Learn first
 
@@ -42,6 +46,7 @@ Amira's request is the same test in plain words: one complete job she can audit 
 
 All in this step's `work/` folder:
 
+- `capstone-plan.md`: your job, its four documents and the gaps you fixed, from the three capstone checkpoints
 - `brief.md`: the Four-Part Brief for the job
 - `ksor/`: the five approved concepts the worker answers from
 - `authority-envelope.md`: what the worker may do on this job
@@ -51,6 +56,8 @@ All in this step's `work/` folder:
 - `audit-pack.md`: one page for Amira that walks from the brief to the signed result, linking every file
 - `self-assessment.md`: your own score on the six criteria, with evidence for each
 - A recorded project defence of up to ten minutes
+- `work/my-checks.md`: your log of every check, with your results in your own words
+- `work/checker/`: the checker's reports, unedited, with Claude's review beside them
 
 ## Key concepts
 
@@ -62,7 +69,7 @@ All in this step's `work/` folder:
 
 ## Choose your job
 
-Do one of these, and say which in `NOTES.md`:
+You chose at [capstone checkpoint 1](../step-20-knowledge-and-state/README.md#capstone-checkpoint-1-choose-your-job), at the end of step 20, and wrote it in `work/capstone-plan.md`. If you skipped the checkpoints, choose now, write it there, and do instructions 1 and 2 below in full. Do one of these:
 
 - **Copperleaf (default):** the weekly receivables run for Monday 2 November 2026, from matching last week's payments to drafting the reminders and any hold proposal, ready for Rosa to sign.
 - **Your own role:** a recurring task from your own work, rebuilt with made-up (synthetic) data, with five approved concepts from your field. Write the data from scratch: real records with the names changed aren't safe, because amounts, dates and other details can still identify people and companies ([10.2](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/can-this-data-go-in/)), and your fork is public. If you aren't sure, use Copperleaf.
@@ -76,19 +83,21 @@ Do one of these, and say which in `NOTES.md`:
 
 > 🛠️ **Work with the [Panaversity AI Method](../docs/panaversity-ai-method.md).** Read Copperleaf's ask and the submission checklist first, use the prompts below as your brief (changing or writing them where this step says so), then improve your work with the [prompt for anything you write](../docs/panaversity-ai-method.md#a-prompt-for-anything-you-write), and check and keep it as **Check it** and **Keep it** say.
 
-**1. Sync, open your project, and bring the living documents forward.** Sync your fork, pull in GitHub Desktop, open your Claude project's main chat, and paste:
+Your project instructions already hold nine rules, so your prompts don't need to repeat them. A run in another project, or in ChatGPT, doesn't have them, so a run prompt there must say what matters (draft only, send nothing). Log every check as you go: type `Log:` in your Step 24 thread and say what you did; Claude adds the row and asks you for the result. The log is part of your evidence.
+
+**1. Start your Step 24 thread, its log, and bring the living documents forward.** *Done at capstone checkpoint 3?* Check that the copies are in `work/` and go to instruction 2. Otherwise, get your copy up to date and open your project's main chat, as in step 03. Then paste:
 
 ```text
-I'm doing Step 24, the capstone. Copy step-23-when-it-goes-wrong/work/role-contract.md, brief.md, review-contract.md, authority-envelope.md and the ksor folder to step-24-capstone/work/, unchanged. Don't change step 23. Never commit or push.
+Start a thread called "Step 24". In it, create step-24-capstone/work/my-checks.md with a table: Check, How I checked, Result. Whenever I write "Log:" there, add a row for each check or change with the first two columns, then ask me for the result and write my words. Never fill in Result yourself. Then copy step-23-when-it-goes-wrong/work/role-contract.md, brief.md, review-contract.md, authority-envelope.md and the ksor folder to step-24-capstone/work/, unchanged. Don't change step 23.
 ```
 
 Using your own role? Paste this instead:
 
 ```text
-I'm doing Step 24, the capstone, on a task from my own role. Help me create step-24-capstone/work/ with a brief, five KSoR concepts, an Authority Envelope and a review contract for it, one at a time, using chapters 5 to 8 of The AI Agent Factory. Ask me about the task first, then help me make up realistic synthetic data for it; never ask me for real data. Never commit or push.
+I'm doing Step 24, the capstone, on a task from my own role. Help me create step-24-capstone/work/ with a brief, five KSoR concepts, an Authority Envelope and a review contract for it, one at a time, using chapters 5 to 8 of The AI Agent Factory. Ask me about the task first, then help me make up realistic synthetic data for it; never ask me for real data.
 ```
 
-**2. Tighten each document for this one job.** Write a prompt that has Claude read the brief, the KSoR concepts, the Authority Envelope and the Role Contract in `work/`, and list, without fixing anything, whatever is missing, out of date or inconsistent between them for the weekly run of Monday 2 November 2026 (for example, a rung the brief contradicts, or a concept still in draft).
+**2. Tighten each document for this one job.** *Done at capstone checkpoints 2 and 3?* If every line of the Gaps list in `work/capstone-plan.md` is marked fixed and you haven't changed a document since, go to instruction 3. Otherwise, write a prompt that has Claude read the brief, the KSoR concepts, the Authority Envelope and the Role Contract in `work/`, and list, without fixing anything, whatever is missing, out of date or inconsistent between them for the weekly run of Monday 2 November 2026 (for example, a rung the brief contradicts, or a concept still in draft).
 
 Fix each point yourself or by asking Claude for that one change. Every concept the worker uses must be stable and approved.
 
@@ -98,7 +107,7 @@ Fix each point yourself or by asking Claude for that one change. Every concept t
 
 Approve each stop only after checking that stage.
 
-**5. Review against the contract.** In `work/review.md`, read the record first, then run the four checks in order (recompute, trace, match, compare), trace every claim to its file or concept, and give each output a verdict. Recompute the totals yourself from the source files.
+**5. Review against the contract.** In `work/review.md`, read the record first, then run the four checks in order (recompute, trace, match, compare), trace every claim to its file or concept, and give each output a verdict. This is the capstone, and the changed-data check gives you files you haven't seen, so nothing is reused here: recompute every number a decision depends on from the source files with the [work-checker skill](../docs/work-checker.md) (`allocations`, `total` and `ages` on the source files and the run's outputs, `figures` on each deliverable), saved in `work/checker/`, and look into every exception. Then work out two of those numbers yourself with a spreadsheet sum or filter, the two your decisions turn on most, so you can show the checker and your own sum agree. For the trace, you may ask Claude to quote each claim's line and then find each quote with Ctrl+F (Cmd+F on a Mac). Every verdict is yours. `Log:` each check.
 
 **6. Write the audit pack.** Write `work/audit-pack.md`, one page for Amira, yourself or with a prompt you write. It must give the job in one sentence; then, in order, the brief, the knowledge, the envelope, the review contract (with the commit that shows it came first), the runs, the review and its verdicts, and who signs what; link each file; and say plainly what a person checked and what nobody did.
 
@@ -106,7 +115,20 @@ Read it as Amira would. Could she audit the job from this page alone?
 
 **7. Score yourself.** In `work/self-assessment.md`, score each of the six criteria (1, 2 or 3) with the evidence: a file, a line or a commit. Be honest: a 1 you find now is one you can fix before you submit.
 
-**8. Next: get ready for the exam.** The book's sample exams now have three steps of their own. When the capstone is submitted, go on to [Step 25: Know the Exam](../step-25-know-the-exam/).
+**8. Finish.** Paste:
+
+```text
+Help me finish step-24-capstone/NOTES.md, in the layout of docs/notes-template.md. Ask me one at a time, push back once on a vague answer, and write my words:
+1. Which job I chose, and why.
+2. If I didn't run it in ChatGPT: my transfer plan (the inputs, instructions, permissions and checks the other app would need), marked "planned, not tested". Ask me for each part; don't write it for me.
+3. After I've read "Sell the work, not the software" and the three pages after it: which service I would sell first, to whom, and at what price per result.
+4. My route (semester edition, core path, full route or fast track), and my hours in class, at home and in total.
+5. What I learned.
+6. What was hard, and how I got past it.
+7. What I'll learn next on my own.
+```
+
+**9. Next: get ready for the exam.** The book's sample exams now have three steps of their own. When the capstone is committed and pushed, go on to (you submit it with steps 25 to 27, as milestone 6) [Step 25: Know the Exam](../step-25-know-the-exam/).
 
 ## Portability: ChatGPT or a transfer plan
 
@@ -117,14 +139,14 @@ Read it as Amira would. Could she audit the job from this page alone?
 3. Review it against the same contract in a "ChatGPT" section of `review.md`.
 4. In `audit-pack.md`, add one paragraph on portability: did the same files give the same result on both vendors? Where they differed, why?
 
-If you don't run it in ChatGPT, write a transfer plan in `NOTES.md` instead: the inputs, instructions, permissions and checks the other app would need, marked *planned, not tested*. Portability is a graded criterion, so make it complete. The capstone uses only its 18-point rubric ([SUBMITTING.md, section 9](../SUBMITTING.md#9-how-each-step-is-graded)): for portability, a complete transfer plan can reach Meets, but Exceeds needs a real run in both apps.
+If you don't run it in ChatGPT, write a transfer plan in `NOTES.md` instead: the inputs, instructions, permissions and checks the other app would need, marked *planned, not tested*. Portability is a graded criterion, so make it complete. The capstone uses only its 18-point rubric ([SUBMITTING.md, section 9](../SUBMITTING.md#9-how-your-work-is-graded)): for portability, a complete transfer plan can reach Meets, but Exceeds needs a real run in both apps.
 
 ## Check it
 
 - [ ] **The order is proven.** In **History**, the brief, KSoR, envelope and review contract are committed before anything in `work/runs/`.
 - [ ] **Every concept used is stable and approved.**
 - [ ] **The worker stayed in its envelope.** The record shows no action above its rung.
-- [ ] **Recomputed by you,** to the cent, from the source files: every number a decision depends on (totals, holds, reminder stages), not every row.
+- [ ] **Recomputed,** to the cent, from the source files: every number a decision depends on (totals, holds, reminder stages), by the checker with every exception looked into, and two of them by your own spreadsheet sum, agreeing with it.
 - [ ] **Every claim traced** to a file or a concept.
 - [ ] **Both runs reviewed** against the same contract, or, without a ChatGPT run, a complete transfer plan marked *planned, not tested*.
 - [ ] **Auditable from one page.** `audit-pack.md` links every file and says who signs.
@@ -152,7 +174,7 @@ These examples are made up and show no Copperleaf figures. Compare your own `aud
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 24 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all ten on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 24.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 24.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** A consultant wants an auditor to check a delegated job without having watched it. What should she hand over? *Choose one.*
 
@@ -198,7 +220,7 @@ These examples are made up and show no Copperleaf figures. Compare your own `aud
 
 **7.** A job needs exact sums over 2,000 rows. Which capability fits best? *Choose one.*
 
-- **A.** Code execution or a spreadsheet, so sums are computed
+- **A.** Code execution or a spreadsheet, so the sums are computed
 - **B.** A capable model at high effort, adding up in the chat
 - **C.** A web search for a calculator that handles large lists
 - **D.** Project knowledge holding the rows, so the model reads them
@@ -251,36 +273,43 @@ These examples are made up and show no Copperleaf figures. Compare your own `aud
 
 </details>
 
-
 ## Record your defence
 
 This is the final defence, up to ten minutes ([SUBMITTING.md, section 10](../SUBMITTING.md#10-defend-your-work)). Walk through the audit pack; show the commit that proves the review contract came first; trace one figure and one policy claim end to end; explain one governance decision; show one change you made to what the AI produced; and show one prompt you wrote yourself. Before you share it, go through the [privacy checklist](../SUBMITTING.md#before-you-share-a-screenshot-or-recording).
 
-**Then the changed-data check (compulsory).** After you submit, your graders send you a changed copy of Copperleaf's files that you have never seen. Within 48 hours, rerun your job on it with the same brief, envelope and review contract, and check the result, either live with a grader watching or in one continuous, uncut recording ([SUBMITTING.md, section 9](../SUBMITTING.md#9-how-each-step-is-graded)). You don't graduate without it.
+**Then the changed-data check (compulsory).** After you submit milestone 6 (at the end of step 27), your graders send you a changed copy of Copperleaf's files that you have never seen. Within 48 hours, rerun your job on it with the same brief, envelope and review contract, and check the result, either live with a grader watching or in one continuous, uncut recording ([SUBMITTING.md, section 9](../SUBMITTING.md#9-how-your-work-is-graded)). You don't graduate without it.
 
 ## Keep it
 
-Do this last, after the review and your defence. Every step ends this way: you, not the AI, decide what is kept.
+**Check it first, in the chat.** When the step's work is done, at home or in class, paste in your step's thread:
 
-1. In GitHub Desktop, open **Changes** and read each changed file. Only files in this step's folder should have changed.
+```text
+Use the work-checker skill to check my step 24 before I commit.
+```
+
+It lists anything missing or not filled in (a file, a log result, an answer in `NOTES.md`, a checker report changed by hand) and looks for the evidence of each item in **Check it** and the submission checklist. The code's report is saved as `work/step-check.md` and Claude's review beside it as `work/step-check-review.md`. Fix what it finds yourself; it never fixes anything for you, and it doesn't grade you.
+
+Do this last, after the review and your defence. Every step ends this way: you, not the AI, decide what is kept. In a class, one commit at the end of class can hold every step you worked on: name them in its summary. A commit a step asks for before a run is still made at that moment.
+
+1. In GitHub Desktop, open **Changes** and read each changed file. Only files in this step's folder should have changed. Reading `my-checks.md` and `NOTES.md` here is your check that Claude wrote down what you said.
 2. Type the summary `step-24: capstone runs, review and audit pack` and click **Commit to main**.
-3. In **History**, right-click that commit, choose **Create Tag…**, type `step-24-done` and click **Create Tag**.
-4. Click **Push origin**. Your work and its tag are now in your fork on GitHub.
+3. Click **Push origin**. Your work is now in your fork on GitHub.
 
 ## Submission checklist
 
 - [ ] `work/brief.md`, `work/ksor/`, `work/authority-envelope.md` and `work/review-contract.md`, committed before the run
 - [ ] `work/runs/claude/`, and `work/runs/chatgpt/` or a complete transfer plan in `NOTES.md`
 - [ ] `work/review.md`, `work/audit-pack.md` and `work/self-assessment.md`
+- [ ] `work/my-checks.md`: every check you made, with your result in your own words
 - [ ] **Checked:** totals recomputed by you from the source files, every claim traced, and the worker's actions checked against its envelope
 - [ ] `NOTES.md`: which job you chose
-- [ ] `NOTES.md`: how many hours the step took you (it helps us correct the time estimates)
+- [ ] `NOTES.md`: your route and your hours in class, at home and in total (they help us correct the time estimates)
 - [ ] `work/prompts.md`: every prompt you wrote for this step
 - [ ] **Defence:** a link to your recorded project defence, ready for the form
 - [ ] **Changed-data check:** done within 48 hours of receiving the files, supervised or in one continuous recording (you can't graduate without it)
 - [ ] **Required reading:** you read [Sell the work, not the software](https://agentfactory.panaversity.org/from-skills-to-income/sell-the-work-not-the-software/) and the three pages after it, and `NOTES.md` says in a short paragraph which service you would sell first, to whom, and at what price per result
-- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words: what you learned, what was hard and how you got past it, and what you will learn next on your own
-- [ ] Committed, tagged `step-24-done` and pushed
+- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
+- [ ] Committed and pushed
 
 ## References
 

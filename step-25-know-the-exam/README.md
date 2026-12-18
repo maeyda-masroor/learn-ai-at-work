@@ -6,7 +6,11 @@ The first of three exam-preparation steps, built on the book's [Appendix C](http
 
 > 🍃 **Copperleaf's ask:** Amira will pay for one exam attempt per person, so she wants the team to book only when they are ready. Before anyone revises, Rosa wants the facts: what the exam is, which tasks you have really done in Claude, and a measured starting score in every domain.
 
-> ⏱️ **About 6 to 8 hours**, including one hour for the Basic Concepts sample exam and two hours for the full sample exam. Good places to pause: after instruction 4, after instruction 7, and after instruction 8. Sit each sample exam in one sitting, against the clock.
+> ⏱️ **About 5½ to 7½ hours**, including one hour for the Basic Concepts sample exam and two hours for the full sample exam. Good places to pause: after instruction 4, after instruction 7, and after instruction 8. Sit each sample exam in one sitting, against the clock.
+
+> ⭐ **Core path: about 3½ to 5½ hours.** On the [core path](../README.md#the-core-path-and-the-full-route), skip the optional ChatGPT part and the instruction marked ➕ (5), and do everything else. Read [How the questions think](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#how-the-questions-think) first, and the step's other lessons when an instruction needs them. On the full route, do and read it all.
+
+> 🎓 **Semester edition, at home after class 13.** Instructions 1 to 4 and 6 to 10, before Mock A, with both sample exams each in one timed sitting. Skip instruction 5 (➕) ([how the semester edition works](../docs/semester-edition.md)).
 
 > 🧭 **Your prompts in this step: On your own.** There are no prompts to copy. Each instruction gives the task and its checks; you write the prompt, run it and verify the result. Keep the prompts you wrote in `work/prompts.md`.
 
@@ -54,6 +58,7 @@ All in this step's `work/` folder:
 - `work/missed.md`: for every question you missed in sitting 1, the book section the results page names, and the domain
 - `work/baseline.md`: your starting point in every domain from all three sources, and your two weakest domains
 - `work/prompts.md`: every prompt you wrote for this step
+- `work/my-checks.md`: your log of every check, with your results in your own words
 - `NOTES.md`: both sample exam scores by domain, and your two weakest domains
 
 ## Key concepts
@@ -72,7 +77,7 @@ All in this step's `work/` folder:
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../assets/exam-route-dark.png">
-  <img src="../assets/exam-route-light.png" alt="The three exam steps. Step 25, Know the exam: learn the facts, gather your Check yourself scores, re-sit the basic sample exam and sit the full sample exam for the first time as your baseline. Step 26, Revise weak domains: revise skill by skill, write and check practice questions, drill the pace and use Claude&#x27;s features live. Step 27, Timed practice: sit the full sample exam again, at least three days apart, until you meet the readiness gate of two sittings in a row at 85 percent or better overall with no domain below 75 percent; if not, revise and sit again. Then sit two unseen 70-question mocks, A and B, at least three days apart, and book the exam." width="100%">
+  <img src="../assets/exam-route-light.png" alt="The three exam steps. Step 25, Know the exam: learn the facts, gather your Check yourself scores, re-sit the basic sample exam and sit the full sample exam for the first time as your baseline. Step 26, Revise weak domains: revise skill by skill, write and check practice questions, drill the pace and use Claude&#x27;s features live. Step 27, Timed practice: sit the full sample exam again, at least three days apart, and check them against the readiness gate of two sittings in a row at 85 percent or better overall with no domain below 75 percent; if not, revise and sit again. Then sit two unseen 70-question mocks, A and B, at least three days apart, and book the exam." width="100%">
 </picture>
 
 ## Do it with Claude
@@ -81,7 +86,15 @@ All in this step's `work/` folder:
 
 Claude helps you prepare in this step, but it never sees a sample exam. During both sittings, close every AI app, and never copy a sample exam question into an AI chat, now or later: record only the book section and the domain.
 
-**1. Sync and open your project.** Sync your fork, pull in GitHub Desktop, and open your Claude project's main chat for this step.
+Log every check as you go: type `Log:` in your Step 25 thread and say what you did; Claude adds the row and asks you for the result. The sittings themselves are yours alone: no AI app is open while you sit.
+
+**1. Start your Step 25 thread and its log.** Get your copy up to date and open your project's main chat, as in step 03. Then paste:
+
+```text
+Start a thread called "Step 25". In it, create step-25-know-the-exam/work/my-checks.md with a table: Check, How I checked, Result. Whenever I write "Log:" there, add a row for each check or change with the first two columns, then ask me for the result and write my words. Never fill in Result yourself.
+```
+
+Open the thread. Write and paste every prompt below there, unless the step says otherwise.
 
 **2. Know the exams.** Read [The PCAO-F exams](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#the-pcao-f-exams), [The CCAO-F exam](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#the-ccao-f-exam) and [Your route to CCAO-F](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#your-route-to-ccao-f). Then, without AI, write `work/exam-facts.md`:
 
@@ -90,13 +103,13 @@ Claude helps you prepare in this step, but it never sees a sample exam. During b
 - which exams you will take, and in what order;
 - the book's five-step route, each step matched to the bootcamp steps where you did it.
 
-When it is done, ask Claude to check your table against the Appendix C page (paste the page's text or give its link) and list anything you got wrong. Fix it yourself, and check each correction against the page.
+When it is done, ask Claude to check your table against the Appendix C page (paste the page's text or give its link) and list anything you got wrong, quoting the page's sentence for each. Find each quoted sentence on the page with Ctrl+F (Cmd+F on a Mac) before you fix anything: a "mistake" whose sentence isn't there is Claude's mistake, not yours. `Log:` each one.
 
-**3. Gather your evidence.** Write a prompt that has Claude read the `NOTES.md` file in every step folder from 01 to 23, find the Check yourself scores you recorded, and build `work/readiness.md`: one row per step, one column per exam domain (the six domains in the README's [CCAO-F map](../README.md#what-this-bootcamp-practises-for-ccao-f)), and an average for each domain at the bottom. It must not invent a score: a step with no score gets "missing". Check the table against three `NOTES.md` files yourself. If a step's round is missing, do it now.
+**3. Gather your evidence.** Write a prompt that has Claude read the `NOTES.md` file in every step folder from 01 to 23, find the Check yourself scores you recorded, and build `work/readiness.md`: one row per step, one column per exam domain (the six domains in the README's [CCAO-F map](../README.md#what-this-bootcamp-practises-for-ccao-f)), and an average for each domain at the bottom. It must not invent a score: a step with no score gets "missing", and the table ends with its control totals: how many steps have scores, and how many are missing. Check it at the edges yourself: open the `NOTES.md` behind the highest score, the lowest score and one "missing", and find each with Ctrl+F. `Log:` all three. If a step's round is missing, do it now.
 
-**4. Check the practice the guide asks for.** The guide asks you to do eight tasks in Claude itself, and Appendix C's [Practice in Claude, as the guide asks](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#practice-in-claude-as-the-guide-asks) lists them with the book's lab tasks. Make `work/practice-in-claude.md`: one row per task, with the step and file where you did it in this bootcamp (the README's [CCAO-F map](../README.md#what-this-bootcamp-practises-for-ccao-f) and the [skills map](../docs/ccao-f-skills-map.md) help you find them), and whether you did it **live** or **simulated**. Open each file to be sure. For any task you skipped, or only simulated and can now do live, do it now in Claude (the book's lab task for that row is a good guide) and add what you did. For any you still can only simulate, write how it works in Claude in two or three sentences, from the book.
+**4. Check the practice the guide asks for.** The guide asks you to do eight tasks in Claude itself, and Appendix C's [Practice in Claude, as the guide asks](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#practice-in-claude-as-the-guide-asks) lists them with the book's lab tasks. Make `work/practice-in-claude.md`: one row per task, with the step and file where you did it in this bootcamp (the README's [CCAO-F map](../README.md#what-this-bootcamp-practises-for-ccao-f) and the [skills map](../docs/ccao-f-skills-map.md) help you find them), and whether you did it **live** or **simulated**. Ask Claude to quote, for each row, the line in the file that shows the task was done, and find each quote with Ctrl+F; a row whose quote you can't find isn't done. For any task you skipped, or only simulated and can now do live, do it now in Claude (the book's lab task for that row is a good guide) and add what you did. For any you still can only simulate, write how it works in Claude in two or three sentences, from the book.
 
-**5. Learn how the questions think.** Read [How the questions think](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#how-the-questions-think) and the guide's three sample questions. Then write `work/patterns.md` yourself, without AI: for each of the five patterns (verify independently; find the layer that changed; protect data before it is shared; size the action to the problem; a person stays accountable), one sentence on what it means, and one moment from your own bootcamp work where you did it, with the step and the file. For example, verifying independently is what you did in step 4's `fact-check.md`.
+**➕ 5. Learn how the questions think.** Read [How the questions think](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#how-the-questions-think) and the guide's three sample questions. Then write `work/patterns.md` yourself, without AI: for each of the five patterns (verify independently; find the layer that changed; protect data before it is shared; size the action to the problem; a person stays accountable), one sentence on what it means, and one moment from your own bootcamp work where you did it, with the step and the file. For example, verifying independently is what you did in step 6's `fact-check.md`.
 
 **6. Learn the exam's words.** From [The exam's words and the book's words](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#the-exams-words-and-the-books-words), make `work/words.md`: a table with the exam's word, the book's word, and **Where I did it** (the step and file where you did that thing). You may ask Claude to build the first two columns from the page; fill in the third column yourself.
 
@@ -104,18 +117,30 @@ When it is done, ask Claude to check your table against the Appendix C page (pas
 
 **8. Sitting 1 of the full sample exam.** On another day if you can, close every AI app and sit the [PCAO-F sample exam](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/sample-exam/) in one sitting, against its 120-minute clock. Pace yourself: at question 35, about 60 minutes should have passed. Flag any question you are unsure of and come back to it at the end, rather than stalling. Save the results page as `work/sitting-1.png` and copy your score in each domain into `NOTES.md`. The results page names the chapter and section of the book that teach each question you missed: list those in `work/missed.md`, with the domain of each, but not the questions themselves.
 
-**9. Find your starting point.** Write `work/baseline.md`: a table with one row per domain and a column for each source (your Check yourself average from `readiness.md`, the Basic Concepts re-sit, and sitting 1), plus the domain's weight in the guide. Under the table, in your own words, name your **two weakest domains**, and say why you chose them where the sources disagree. A heavily weighted domain that is a little weak can matter more than a light one that is very weak. Step 26 starts from this file.
+**9. Find your starting point.** Write `work/baseline.md` yourself: a table with one row per domain and a column for each source (your Check yourself average from `readiness.md`, the Basic Concepts re-sit, and sitting 1), plus the domain's weight in the guide. Under the table, in your own words, name your **two weakest domains**, and say why you chose them where the sources disagree. A heavily weighted domain that is a little weak can matter more than a light one that is very weak. Step 26 starts from this file.
+
+**10. Finish.** Paste:
+
+```text
+Help me finish step-25-know-the-exam/NOTES.md, in the layout of docs/notes-template.md. Ask me one at a time, push back once on a vague answer, and write my words:
+1. Whether the steps since step 12 raised my Basic Concepts scores, and in which domains.
+2. My two weakest domains, and why I chose them.
+3. My route (semester edition, core path, full route or fast track), and my hours in class, at home and in total.
+4. What I learned.
+5. What was hard, and how I got past it.
+6. What I'll learn next on my own.
+```
 
 ## Optional: repeat it in ChatGPT
 
 > **Optional.** We recommend doing all the work in Claude, so you can skip this part. If you skip it, go on to [Check it](#check-it).
 
-Give ChatGPT your `exam-facts.md` and the link to Appendix C, and ask it to find any mistake. Compare what it found with what Claude found in instruction 2, and note in `NOTES.md` which caught more, and whether either one "found" a mistake that wasn't there.
+Give ChatGPT your `exam-facts.md` and the link to Appendix C, and ask it to find any mistake. Compare what it found with what Claude found in instruction 2, and `Log:` which caught more, and whether either one "found" a mistake that wasn't there.
 
 ## Check it
 
 - [ ] **The facts are right.** Every figure in `exam-facts.md` (questions, minutes, pass mark, unscored questions, fee, retakes) matches the Appendix C page.
-- [ ] **No score was invented.** Three rows of `readiness.md` match the `NOTES.md` files they came from, and missing scores say "missing".
+- [ ] **No score was invented.** The highest, the lowest and one missing score in `readiness.md` were found by you in their `NOTES.md` files, and missing scores say "missing".
 - [ ] **The practice is real.** Every row of `practice-in-claude.md` names a file that exists, and says live or simulated truthfully.
 - [ ] **The patterns are yours.** Every pattern in `patterns.md` names a real step and file from your own work.
 - [ ] **The sittings were honest.** Both were timed, in one sitting each, with no AI app open, and their screenshots are in `work/`.
@@ -124,7 +149,7 @@ Give ChatGPT your `exam-facts.md` and the link to Appendix C, and ask it to find
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Thirteen short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all thirteen against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Thirteen short work scenarios, written like the exam's: each says how many answers to choose. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 25 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all thirteen on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 25.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 25.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** A question asks "Which TWO actions should the analyst take?" A candidate picks the single best answer and moves on. What exam habit would have prevented the error? *Choose one.*
 
@@ -212,7 +237,7 @@ Give ChatGPT your `exam-facts.md` and the link to Appendix C, and ask it to find
 
 **13.** A learner wants to book CCAO-F after finishing this bootcamp. What decides whether they can register? *Choose one.*
 
-- **A.** Passing PCAO-F Exam 2 with a score of 72 percent or more
+- **A.** Passing PCAO-F Exam 2 with 72 percent or more
 - **B.** Holding a paid Claude plan registered to a personal email
 - **C.** Finishing every step of the bootcamp, with each one tagged
 - **D.** Working at a firm in Anthropic's Claude Partner Network
@@ -250,15 +275,21 @@ Give ChatGPT your `exam-facts.md` and the link to Appendix C, and ask it to find
 
 </details>
 
-
 ## Keep it
 
-Do this last, after both sittings and your notes. Every step ends this way: you, not the AI, decide what is kept.
+**Check it first, in the chat.** When the step's work is done, at home or in class, paste in your step's thread:
 
-1. In GitHub Desktop, open **Changes** and read each changed file. Only files in this step's folder should have changed.
+```text
+Use the work-checker skill to check my step 25 before I commit.
+```
+
+It lists anything missing or not filled in (a file, a log result, an answer in `NOTES.md`, a checker report changed by hand) and looks for the evidence of each item in **Check it** and the submission checklist. The code's report is saved as `work/step-check.md` and Claude's review beside it as `work/step-check-review.md`. Fix what it finds yourself; it never fixes anything for you, and it doesn't grade you.
+
+Do this last, after both sittings and your notes. Every step ends this way: you, not the AI, decide what is kept. In a class, one commit at the end of class can hold every step you worked on: name them in its summary. A commit a step asks for before a run is still made at that moment.
+
+1. In GitHub Desktop, open **Changes** and read each changed file. Only files in this step's folder should have changed. Reading `my-checks.md` and `NOTES.md` here is your check that Claude wrote down what you said.
 2. Type the summary `step-25: know the exam` and click **Commit to main**.
-3. In **History**, right-click that commit, choose **Create Tag…**, type `step-25-done` and click **Create Tag**.
-4. Click **Push origin**. Your work and its tag are now in your fork on GitHub.
+3. Click **Push origin**. Your work is now in your fork on GitHub.
 
 ## Submission checklist
 
@@ -268,11 +299,12 @@ Do this last, after both sittings and your notes. Every step ends this way: you,
 - [ ] `work/basic-resit.png`, `work/sitting-1.png` and `work/missed.md`
 - [ ] `work/baseline.md`, with your two weakest domains named and explained
 - [ ] `work/prompts.md`: every prompt you wrote for this step
-- [ ] **Checked:** every figure in `exam-facts.md` against the Appendix C page, every score in `readiness.md` against a `NOTES.md` file, and every file named in `practice-in-claude.md`
+- [ ] `work/my-checks.md`: every check you made, with your result in your own words
+- [ ] **Checked:** every correction to `exam-facts.md` found on the Appendix C page, `readiness.md` checked at its edges, and every quoted line in `practice-in-claude.md` found in its file
 - [ ] `NOTES.md`: both sample exam scores by domain, compared with step 12, and your two weakest domains
-- [ ] `NOTES.md`: how many hours the step took you (it helps us correct the time estimates)
-- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words: what you learned, what was hard and how you got past it, and what you will learn next on your own
-- [ ] Committed, tagged `step-25-done` and pushed
+- [ ] `NOTES.md`: your route and your hours in class, at home and in total (they help us correct the time estimates)
+- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
+- [ ] Committed and pushed
 
 ## References
 
@@ -283,4 +315,4 @@ Do this last, after both sittings and your notes. Every step ends this way: you,
 
 ---
 
-[← Step 24: Capstone](../step-24-capstone/) · [Roadmap](../README.md#roadmap) · [Step 26: Revise Your Weak Domains →](../step-26-revise-weak-domains/)
+[← Step 24: Capstone: A Delegated Job You Can Prove](../step-24-capstone/) · [Roadmap](../README.md#roadmap) · [Step 26: Revise Your Weak Domains →](../step-26-revise-weak-domains/)

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="450" viewBox="0 0 1200 450" role="img" aria-labelledby="t d" xmlns:c2pa="http://c2pa.org/manifest">
 <title id="t">How we work: local first, human in the loop</title>
-<desc id="d">Your fork on GitHub is cloned to a folder on your computer with GitHub Desktop. A Claude thread does each step in that folder and saves its work. You read every change in GitHub Desktop, then commit, tag and push it to your fork, and submit. Optionally, ChatGPT repeats the same job from attached files. The AI never commits or pushes.</desc>
+<desc id="d">Your fork on GitHub is cloned to a folder on your computer with GitHub Desktop. A Claude thread does each step in that folder and saves its work. You read every change in GitHub Desktop, then commit and push it to your fork, and submit each milestone. Optionally, ChatGPT repeats the same job from attached files. The AI never commits or pushes.</desc>
 <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8fb5a1"/></marker></defs>
 <rect width="1200" height="450" rx="18" fill="#0f1914"/>
 <rect x="0.75" y="0.75" width="1198.5" height="448.5" rx="18" fill="none" stroke="#2c4437" stroke-width="1.5"/>
@@ -53,10 +53,10 @@
 <circle cx="1008" cy="150" r="15" fill="#f4c15d" fill-opacity="0.22" stroke="#f4c15d" stroke-width="1.5"/>
 <text x="1008" y="156" font-size="15" font-weight="800" fill="#f4c15d" text-anchor="middle">5</text>
 <text x="1032" y="152" font-size="19" font-weight="700" fill="#eef6f1" text-anchor="start">You keep it</text>
-<text x="994" y="179" font-size="16" font-weight="400" fill="#aec3b6" text-anchor="start">Commit, tag and</text>
-<text x="994" y="201" font-size="16" font-weight="400" fill="#aec3b6" text-anchor="start">push to your</text>
-<text x="994" y="223" font-size="16" font-weight="400" fill="#aec3b6" text-anchor="start">fork, then submit</text>
-<text x="994" y="245" font-size="16" font-weight="400" fill="#aec3b6" text-anchor="start">the form.</text>
+<text x="994" y="179" font-size="16" font-weight="400" fill="#aec3b6" text-anchor="start">Commit and push</text>
+<text x="994" y="201" font-size="16" font-weight="400" fill="#aec3b6" text-anchor="start">to your fork. Tag</text>
+<text x="994" y="223" font-size="16" font-weight="400" fill="#aec3b6" text-anchor="start">and submit each</text>
+<text x="994" y="245" font-size="16" font-weight="400" fill="#aec3b6" text-anchor="start">milestone.</text>
 <text x="250" y="188.0" font-size="13" font-weight="600" fill="#aec3b6" text-anchor="middle">clone</text>
 <path d="M1066.0 118 L1066.0 78 L134.0 78 L134.0 115" fill="none" stroke="#8fb5a1" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ah)"/>
 <rect x="420" y="64" width="360" height="28" rx="6" fill="#0f1914" fill-opacity="1" stroke="#0f1914" stroke-width="1.5"/>

@@ -6,13 +6,17 @@ Write the checks before you delegate, then hold the result to them. You agree a 
 
 > 🍃 **Copperleaf's ask:** Last month a reminder went to a customer who had already paid. Rosa wants written checks that would have caught it, agreed before the next run, not after.
 
-> ⏱️ **About 6 to 8 hours**, including the reading. Good places to pause: after instruction 3, after instruction 7, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
+> ⏱️ **About 5 to 6½ hours**, including the reading. Good places to pause: after instruction 3, after instruction 7, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
+
+> ⭐ **Core path: about 3½ to 5 hours.** Every instruction in this step is core: on the [core path](../README.md#the-core-path-and-the-full-route), skip only the optional ChatGPT part. Read [6.1 Agree the checks before you delegate](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/agree-the-checks/) first, take the Check yourself round, then read only the sections behind the questions you missed. On the full route, read it all.
+
+> 🎓 **Semester edition, class 9 (second half).** In class: instructions 1 to 4, so the review contract is committed and the run starts before you leave. At home: instructions 5 to 10, the must-read lesson, the Check yourself round and the practice questions ([class 9 workspace](../docs/classes/class-09.md); [how the semester edition works](../docs/semester-edition.md)).
 
 > 🧭 **Your prompts in this step: Modify.** The prompts are given, but they are a starting point. Before you paste each one, read it and change what doesn't fit what you found in earlier steps (a file name, a check, a limit). In `NOTES.md`, record one prompt you changed, and why.
 
 > 🎯 **The AI skill in this step:** writing the review contract before you delegate, then holding the result to its four checks: recompute, trace, match and compare. Copperleaf is only the material you practise on.
 >
-> **Copperleaf facts for this step:** the date is Monday 2 November 2026. The policy is `copperleaf/policies/credit-and-collections-policy.md`. Your checked figures are in `step-02-three-deliverables/work/claude/figures.csv`. If your step 02 figures didn't pass their checks, use the checked copy in [`step-03-behind-the-screen/start/figures.csv`](../step-03-behind-the-screen/start/figures.csv) instead, and say so in `NOTES.md`.
+> **Copperleaf facts for this step:** the date is Monday 2 November 2026. The policy is `copperleaf/policies/credit-and-collections-policy.md`. Your checked figures are in `step-04-three-deliverables/work/claude/figures.csv`. If your step 04 figures didn't pass their checks, use the checked copy in [`step-05-behind-the-screen/start/figures.csv`](../step-05-behind-the-screen/start/figures.csv) instead, and say so in `NOTES.md`.
 
 ## Learn first
 
@@ -46,7 +50,9 @@ Then the review itself runs as four checks, in order: **recompute** the number s
 - `work/review.md`: the four checks, each finding, and the verdict
 - `work/research-check.md`: the research report, each citation marked confirmed, wrong or not found, as in the book's [Lab 6, Task 12](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/lab/#task-12-the-terms-report)
 - `work/role-contract.md`: version 5, with the review contract under Evaluations
+- `work/my-checks.md`: your log of every check, with your results in your own words
 - `NOTES.md`: what each check caught, and how the apps compared (if you did the optional ChatGPT part)
+- `work/run/checker/`: the checker's reports, unedited, with Claude's review beside them
 
 ## Key concepts
 
@@ -65,21 +71,25 @@ Then the review itself runs as four checks, in order: **recompute** the number s
 
 > 🛠️ **Work with the [Panaversity AI Method](../docs/panaversity-ai-method.md).** Read Copperleaf's ask and the submission checklist first, use the prompts below as your brief (changing or writing them where this step says so), then improve your work with the [prompt for anything you write](../docs/panaversity-ai-method.md#a-prompt-for-anything-you-write), and check and keep it as **Check it** and **Keep it** say.
 
-**1. Sync, open your project, and bring the living documents forward.** Sync your fork, pull in GitHub Desktop, open your Claude project's main chat, and paste:
+Your project instructions already hold eight rules, so the prompts don't repeat them. Log every check as you go: type `Log:` in your Step 18 thread and say what you did; Claude adds the row and asks you for the result.
+
+**1. Start your Step 18 thread, its log, and bring the living documents forward.** Get your copy up to date and open your project's main chat, as in step 03. Then paste:
 
 ```text
-I'm doing Step 18 of the bootcamp. Copy step-17-four-part-brief/work/role-contract.md and step-17-four-part-brief/work/brief.md to step-18-review-contract/work/, unchanged. Never commit or push.
+Start a thread called "Step 18". In it, create step-18-review-contract/work/my-checks.md with a table: Check, How I checked, Result. Whenever I write "Log:" there, add a row for each check or change with the first two columns, then ask me for the result and write my words. Never fill in Result yourself. Then copy step-17-four-part-brief/work/role-contract.md and step-17-four-part-brief/work/brief.md to step-18-review-contract/work/, unchanged.
 ```
+
+Open the thread. Paste every prompt below there, unless a prompt says otherwise.
 
 **2. Write the review contract, before anything runs.** Paste:
 
 ```text
 Help me write step-18-review-contract/work/review-contract.md for the weekly receivables run in work/brief.md, following chapter 6.1 of The AI Agent Factory. It is a table with four rows, and I'll answer each:
 1. What must be checked: the facts, figures and decisions that make the run usable, including the policy rules it applies.
-2. What evidence comes back: what the run returns so I can check it without redoing it (a reason and a policy section on every row, a record of the files read).
-3. What counts as success: tests the output must pass. Include: every payment appears exactly once; the totals match totals I work out from the source files, to the cent; no reminder for any invoice that is paid, credited or disputed; every claim traces to a source.
+2. What evidence comes back: what the run returns so I can check it without redoing it (control totals at the top, a reason and a policy section on every row, a record of the files read).
+3. What counts as success: tests the output must pass. Include: every payment appears exactly once; the totals match, to the cent, the figures I checked from the source files in steps 03 and 04; no reminder for any invoice that is paid, credited or disputed; every claim traces to a source.
 4. What stops the worker: cases where it must stop and ask.
-Then add "How deep to review", using the stakes. Don't run anything. Never commit or push.
+Then add "How deep to review", using the stakes. Don't run anything.
 ```
 
 Answer each row in your own words. Rosa's ask (the reminder to a customer who had paid) must be caught by a success test.
@@ -92,31 +102,60 @@ Answer each row in your own words. Rosa's ask (the reminder to a customer who ha
 Run step-18-review-contract/work/brief.md, all stages, as of Monday 2 November 2026, stopping where it says. Save the results in step-18-review-contract/work/run/, with a record.md of every file you read and every step.
 ```
 
-Approve the stop when stage 1 looks right.
+Approve the stop when stage 1's control totals match step 03's checked matches.
 
-**5. Read the record first.** Before the results, open `work/run/record.md`. What did it read? Did it touch any file the brief says not to use? Note it in `work/review.md`.
+**5. Read the record first.** Before the results, open `work/run/record.md`. What did it read? Press Ctrl+F (Cmd+F on a Mac) and search for `archive`: did it touch any file the brief says not to use? `Log:` what you found.
 
-**6. Run the four checks, in order.** Write each finding in `work/review.md`:
+**6. Run the four checks, in order.** These are the book's four checks, and doing them is the skill of this step. Claude can lay out the evidence, but every verdict is yours. Paste:
 
-- **Recompute:** work out the total of the payments, the total still open, and the overdue total yourself from the source files. Compare to the cent.
-- **Trace:** pick every policy claim and five figures, and open each source. Mark anything that cites nothing.
-- **Match:** every payment once; every overdue invoice either has a reminder or a reason it hasn't; no reminder for a paid or disputed invoice.
-- **Compare:** the same figure in the summary, the files and the reminders is the same everywhere.
+```text
+Make step-18-review-contract/work/review.md with four sections, Recompute, Trace, Match and Compare, and lay out the evidence for each from the files in work/run/, without judging it:
+- Recompute: the run's payments total, total open and overdue total, with the figures I checked in steps 03 and 04 beside them.
+- Trace: every policy claim and five figures, each with its source file and the line or row quoted word for word.
+- Match: how many payments are in copperleaf/payments-week-44.csv and how many in the run; every overdue invoice, with its reminder or the run's reason for none.
+- Compare: every figure that appears in more than one output, with each place it appears.
+Leave a Finding column empty in each section. Then ask me for each finding, one at a time, and write my words.
+```
 
-**7. Give a verdict.** At the end of `review.md`, give each output a verdict (ready to use, requires revision, or requires human correction) and say what happens next. For "requires revision", name the change to the brief or inputs; for "requires human correction", name the person.
+Then check, and give each finding as you go:
+
+- **Recompute:** ask the thread to use the [work-checker skill](../docs/work-checker.md) on the run's outputs: `allocations` on its payment matches, `total` on its open invoices, and `figures` on its report against your checked `figures.csv`, saved in `work/run/checker/`. Every exception is a finding. Then compare each total with your checked figure, to the cent. You worked those out from the source files in steps 03 and 04, before this run existed, so they are a recompute that this run can't influence. If the run depends on any number you haven't checked before (a figure that triggers a hold or a reminder stage), work that one out yourself with a spreadsheet sum.
+- **Trace:** find every quote in its file with Ctrl+F. A quote you can't find, or a claim with no source, is a finding.
+- **Match:** the edges. Are the payment counts the same? Search the reminders with Ctrl+F for an invoice paid last week (Station Square's INV-4118, for example) and for the disputed INV-4199: neither should have a reminder.
+- **Compare:** read across each row. The same figure must be the same everywhere.
+
+**7. Give a verdict.** Paste:
+
+```text
+At the end of work/review.md, ask me for a verdict on each output (ready to use, requires revision, or requires human correction) and what happens next: for "requires revision", the change to the brief or inputs; for "requires human correction", the person. Write my words. Don't suggest a verdict.
+```
 
 **8. Check a research report.** Using Claude's research feature (or web search), paste:
 
 ```text
-Research, for a small wholesale distributor that sells to businesses: what does the law in my country say about charging interest or fees on late payments between businesses, and what is common practice? Cite every source with a link.
+Research, for a small wholesale distributor that sells to businesses: what does the law in my country say about charging interest or fees on late payments between businesses, and what is common practice? Cite every source with a link, and after each claim quote the sentence from the page that supports it.
 ```
 
-Save the report, then make `work/research-check.md`: a table of every citation, with the claim it supports, and a column you fill in yourself after opening each link: *confirmed*, *wrong* (the page doesn't say that) or *not found*. Count how many were confirmed. Rosa may rely only on confirmed claims.
+Save the report. Then, back in your Step 18 thread, ask Claude to make `work/research-check.md` from it: a table of every citation, with the claim it supports, the quoted sentence, and a Verdict column left empty for you. Open each link yourself and search the page for the quoted sentence with Ctrl+F. Mark it *confirmed* (the sentence is there and says that), *wrong* (the page doesn't say that) or *not found*. Count how many were confirmed. Rosa may rely only on confirmed claims.
 
 **9. Draft 5 of the contract.** Paste:
 
 ```text
 In step-18-review-contract/work/role-contract.md, add the review contract (work/review-contract.md) under Evaluations, and a Change log line with today's date, approved by Rosa (pending): "Draft 5: review contract, from step 18". Change nothing else.
+```
+
+**10. Finish.** First do the book's [Check yourself](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/check-yourself/) round on your own, without AI help. Then paste:
+
+```text
+Help me finish step-18-review-contract/NOTES.md, in the layout of docs/notes-template.md. Ask me one at a time, push back once on a vague answer, and write my words:
+1. Which of the four checks found the most, and which I would keep if I had time for only one.
+2. One prompt I changed before pasting it, and why.
+3. If I ran it in ChatGPT too: which app's run passed more checks, and which app's research had more confirmed citations.
+4. My Check yourself score in each exam domain, and what I'll re-read for any under 70 percent.
+5. My route (semester edition, core path, full route or fast track), and my hours in class, at home and in total.
+6. What I learned.
+7. What was hard, and how I got past it.
+8. What I'll learn next on my own.
 ```
 
 ## Optional: repeat it in ChatGPT
@@ -126,7 +165,7 @@ In step-18-review-contract/work/role-contract.md, add the review contract (work/
 1. In your ChatGPT project (or, without one, a new chat with the same files attached), attach `brief.md`, the files it names and `review-contract.md`, and run the brief. Download its results into `work/run/chatgpt/`.
 2. Run the same four checks on ChatGPT's results, in a "ChatGPT" section of `review.md`, with verdicts.
 3. Run the research prompt in ChatGPT's research feature too, and check its citations in a second table in `research-check.md`.
-4. In `NOTES.md`, compare: which app's run passed more checks, and which app's research had more confirmed citations?
+4. Compare: which app's run passed more checks, and which app's research had more confirmed citations? Instruction 10 records it in `NOTES.md`.
 
 > 🌍 **Optional: in your own field.** Before you hand Claude a task from your own field, write its review contract first: what will be checked, what evidence comes back, what counts as success and what stops it. Then run it on made-up material and review it against your own contract. See the README's [examples by profession](../README.md#your-client-copperleaf-supply).
 
@@ -135,8 +174,8 @@ In step-18-review-contract/work/role-contract.md, add the review contract (work/
 - [ ] **The contract came first.** In **History**, `review-contract.md` is committed before anything in `work/run/`.
 - [ ] **Rosa's case is a test.** A success test would catch a reminder to a customer who has paid.
 - [ ] **All four checks, in order,** with findings for each.
-- [ ] **Recomputed by you,** to the cent, from the source files: the numbers a decision depends on, such as the total, the overdue total and any figure that triggers a hold or a reminder stage, not every row. A spreadsheet sum is fine.
-- [ ] **Every citation opened.** No research claim is marked confirmed unless you opened the page.
+- [ ] **Recomputed independently,** to the cent, with the checker's reports saved and every exception a finding: the numbers a decision depends on, such as the payments total, the total open and the overdue total, compared with the figures you worked out from the source files in steps 03 and 04, and any new figure a decision depends on worked out by you with a spreadsheet sum. Not every row.
+- [ ] **Every citation opened.** No research claim is marked confirmed unless you opened the page and found its quoted sentence.
 - [ ] **A verdict for every output,** with what happens next.
 
 ### Good, weak and failed: compare your own work
@@ -160,14 +199,14 @@ These examples use a made-up customer, "Example Deli" (`C099`), that is **not in
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Fifteen short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all fifteen against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Fifteen short work scenarios, written like the exam's: each says how many answers to choose. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 18 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all fifteen on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 18.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 18.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** A manager receives a worker's sales forecast that looks polished and cites no sources. What is the first warning sign? *Choose one.*
 
 - **A.** It is longer than the forecasts the team usually receives
 - **B.** It was produced overnight, with no one watching it run
 - **C.** Its tables are neater than the ones in last month's forecast
-- **D.** Its claims cite nothing, so none of them can be traced
+- **D.** Its claims cite nothing, so none of them can be traced back
 
 **2.** When should the review contract for a delegated report be written? *Choose one.*
 
@@ -304,15 +343,21 @@ These examples use a made-up customer, "Example Deli" (`C099`), that is **not in
 
 </details>
 
-
 ## Keep it
 
-Do this last, after the checks and your notes. Every step ends this way: you, not the AI, decide what is kept.
+**Check it first, in the chat.** When the step's work is done, at home or in class, paste in your step's thread:
 
-1. In GitHub Desktop, open **Changes** and read each changed file. Only files in this step's folder should have changed.
+```text
+Use the work-checker skill to check my step 18 before I commit.
+```
+
+It lists anything missing or not filled in (a file, a log result, an answer in `NOTES.md`, a checker report changed by hand) and looks for the evidence of each item in **Check it** and the submission checklist. The code's report is saved as `work/step-check.md` and Claude's review beside it as `work/step-check-review.md`. Fix what it finds yourself; it never fixes anything for you, and it doesn't grade you.
+
+Do this last, after the checks and your notes. Every step ends this way: you, not the AI, decide what is kept. In a class, one commit at the end of class can hold every step you worked on: name them in its summary. A commit a step asks for before a run is still made at that moment.
+
+1. In GitHub Desktop, open **Changes** and read each changed file. Only files in this step's folder should have changed. Reading `my-checks.md`, `review.md` and `NOTES.md` here is your check that Claude wrote down what you said.
 2. Type the summary `step-18: run, review and research check` and click **Commit to main**.
-3. In **History**, right-click that commit, choose **Create Tag…**, type `step-18-done` and click **Create Tag**.
-4. Click **Push origin**. Your work and its tag are now in your fork on GitHub.
+3. Click **Push origin**. Your work is now in your fork on GitHub.
 
 ## Submission checklist
 
@@ -321,13 +366,13 @@ Do this last, after the checks and your notes. Every step ends this way: you, no
 - [ ] `work/review.md` with the four checks and verdicts
 - [ ] `work/research-check.md` with every citation checked
 - [ ] `work/role-contract.md` (Draft 5)
-- [ ] **Checked:** the totals recomputed by you from the source files, and every research citation opened
-- [ ] `NOTES.md`: what each check caught, and how the apps compared (if you did the optional ChatGPT part)
-- [ ] `NOTES.md`: how many hours the step took you (it helps us correct the time estimates)
-- [ ] `NOTES.md`: one prompt you changed before pasting it, and why
+- [ ] `work/my-checks.md`: every check you made, with your result in your own words
+- [ ] **Checked:** the totals compared by you to the cent with your checked step 03 and 04 figures, every trace quote found with Ctrl+F, and every research citation opened
+- [ ] `NOTES.md`: what each check caught, one prompt you changed before pasting it, and why, and how the apps compared (if you did the optional ChatGPT part)
+- [ ] `NOTES.md`: your route and your hours in class, at home and in total (they help us correct the time estimates)
 - [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../step-25-know-the-exam/) brings these scores together)
-- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words: what you learned, what was hard and how you got past it, and what you will learn next on your own
-- [ ] Committed, tagged `step-18-done` and pushed
+- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
+- [ ] Committed and pushed
 
 ## References
 

@@ -35,10 +35,10 @@ The words in bold are explained in [Receivables in five minutes](#receivables-in
 
 | When | What the team does | Where you do it |
 | --- | --- | --- |
-| Every Monday | Match last week's payments to invoices, then show Amira who owes what | Steps 1 and 2 |
-| Every week | Draft reminders and statements for late payers, which Rosa or Ben sends | Steps 3, 5 and 6 |
-| When the bank asks | A one-page summary of what customers owe | Step 4 |
-| First working day of the month | The month-end receivables report | Step 7 |
+| Every Monday | Match last week's payments to invoices, then show Amira who owes what | Steps 3 and 4 |
+| Every week | Draft reminders and statements for late payers, which Rosa or Ben sends | Steps 5, 7 and 8 |
+| When the bank asks | A one-page summary of what customers owe | Step 6 |
+| First working day of the month | The month-end receivables report | Step 9 |
 | From step 13 on | All of this becomes the job of one AI Worker, the **Receivables Worker**, which you describe, brief, limit, check and govern | Steps 13 to 24 |
 
 ## Receivables in five minutes
@@ -141,8 +141,8 @@ A few steps hand you a ready-made file. You read them, but don't change them.
 
 | File | What it is | Used in |
 | --- | --- | --- |
-| [`step-02-three-deliverables/start/rosas-decisions.md`](../step-02-three-deliverables/start/rosas-decisions.md) | Rosa's decisions on the payments that needed a person in step 01 | Steps 2 and 7 |
-| [`step-03-behind-the-screen/start/figures.csv`](../step-03-behind-the-screen/start/figures.csv) | A checked copy of step 02's figures, for when your own didn't pass their checks | Steps 3 to 24, only if you need it |
+| [`step-04-three-deliverables/start/rosas-decisions.md`](../step-04-three-deliverables/start/rosas-decisions.md) | Rosa's decisions on the payments that needed a person in step 03 | Steps 4 and 9 |
+| [`step-05-behind-the-screen/start/figures.csv`](../step-05-behind-the-screen/start/figures.csv) | A checked copy of step 04's figures, for when your own didn't pass their checks | Steps 5 to 24, only if you need it |
 | [`step-23-when-it-goes-wrong/failed-run/`](../step-23-when-it-goes-wrong/failed-run/) | The brief, task record and output of a run that went wrong | Step 23 |
 | [`step-27-timed-practice/mock/`](../step-27-timed-practice/mock/) and [`mock-b/`](../step-27-timed-practice/mock-b/) | Two 70-question practice exams | Step 27 |
 
@@ -152,8 +152,8 @@ Your work carries forward. Each step saves its files in its own `work/` folder, 
 
 | You make it in | File | Later steps read it |
 | --- | --- | --- |
-| Step 1 | `step-01-first-whole-job/work/claude/payment-matches.csv`, your checked matches | Step 2 |
-| Step 2 | `step-02-three-deliverables/work/claude/figures.csv`, the checked open invoices as of 2 November | Steps 3, 4, 5, 7, 11, 12, 13, 15, 17, 18, 21 and 23 |
+| Step 3 | `step-03-first-whole-job/work/claude/payment-matches.csv`, your checked matches | Step 4 |
+| Step 4 | `step-04-three-deliverables/work/claude/figures.csv`, the checked open invoices as of 2 November | Steps 5, 6, 7, 9, 11, 12, 13, 15, 17, 18, 21 and 23 |
 | Steps 14 to 22 | The **living documents**: the Role Contract (from step 14), the brief (17), the review contract (18), the Authority Envelope (19), the approved knowledge, called the KSoR (20), and the Governance Record (22) | Each step copies them into its own `work/` folder and improves them, up to the capstone, step 24 |
 
 ## Check you understand the case
@@ -162,10 +162,10 @@ Reading about a client is not the same as knowing it. Before you work for Copper
 
 ### Talk it through with Claude
 
-In your Claude project's main chat, paste this. Claude asks the questions and you answer them; it doesn't lecture you.
+In your Claude project's main chat, paste this. Files are read in threads, so it starts one called **Copperleaf quiz**: open it from the **Overview** pane and answer there. Claude asks the questions and you answer them; it doesn't lecture you.
 
 ```text
-Answer here, without starting a thread. I'm about to start work for Copperleaf Supply, the client in this bootcamp, and I want to be sure I understand the case. Read copperleaf/README.md, and open the other files in copperleaf/ only to check my answers.
+In a new thread called Copperleaf quiz: I'm about to start work for Copperleaf Supply, the client in this bootcamp, and I want to be sure I understand the case. Read copperleaf/README.md, and open the other files in copperleaf/ only to check my answers.
 
 Ask me one question at a time, and wait for my answer before the next. Cover: what Copperleaf does and for whom, how a sale becomes money, what each file and each column holds, how the files connect to each other, and who at Copperleaf decides what. At least twice, ask me to open a file myself and find something in it.
 
@@ -192,7 +192,7 @@ Answer each one in a line or two, from this README and the files, without AI hel
 10. An invoice is disputed and 20 days overdue. Does the customer get a reminder for it? Do their other overdue invoices?
 11. Who may approve a credit note for 300? For 3,000? (Use policy section 11.)
 12. Which of Amira, Rosa and Ben: chases late payers day to day; signs anything that leaves the company; decides write-offs and the AI policy?
-13. Which file do you make in step 2 that most later steps read? What do you do if yours didn't pass its checks?
+13. Which file do you make in step 4 that most later steps read? What do you do if yours didn't pass its checks?
 14. Why must you never change a file in this folder, and where does your own work go?
 
 <details>
@@ -210,12 +210,12 @@ Answer each one in a line or two, from this README and the files, without AI hel
 10. Not for the disputed invoice: reminders stop until the dispute is settled. Its other overdue invoices are still chased (policy 5.2 and 6.2).
 11. 300: the Credit Controller (Ben). 3,000: the Owner (Amira), on the Finance Manager's recommendation (policy 6.3 and 11).
 12. Ben chases late payers; Rosa signs what leaves the company; Amira decides write-offs and the AI policy ([The company](#the-company)). The policy's section 11 gives the exact limits.
-13. `step-02-three-deliverables/work/claude/figures.csv`. If yours didn't pass, use the checked copy in `step-03-behind-the-screen/start/figures.csv` and say so in `NOTES.md` ([Files you make that later steps use](#files-you-make-that-later-steps-use)).
+13. `step-04-three-deliverables/work/claude/figures.csv`. If yours didn't pass, use the checked copy in `step-05-behind-the-screen/start/figures.csv` and say so in `NOTES.md` ([Files you make that later steps use](#files-you-make-that-later-steps-use)).
 14. Every step uses these files exactly as they are, and the bootcamp's own copy would conflict with yours when you sync your fork. Your work goes in each step's `work/` folder.
 
 </details>
 
-If you missed more than three, re-read the sections the answers link before you start step 1. Write your score, and what you re-read, in step 1's `NOTES.md`.
+If you missed more than three, re-read the sections the answers link before you start step 3. Write your score, and what you re-read, in step 3's `NOTES.md`.
 
 ## Money
 

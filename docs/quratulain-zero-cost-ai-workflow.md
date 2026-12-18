@@ -132,7 +132,7 @@ These are steps 4 and 5 of the [Panaversity AI Method](panaversity-ai-method.md)
 2. Ask the AI to grade the work out of 10 with evidence and improve it in rounds toward 9.5 (the [end-of-step prompt](panaversity-ai-method.md#a-prompt-for-anything-you-write)). Expect more rounds on a free model.
 3. At milestones, get a second AI's review: ChatGPT's free plan if you have it, or else a fresh Claude chat that has never seen the work.
 4. Do the milestone work your bootcamp requires, and end `NOTES.md` with your three [reflection](take-charge-of-your-own-learning.md#after-each-step-reflect) lines.
-5. Read the diff in GitHub Desktop, then commit, tag and push it yourself.
+5. Read the diff in GitHub Desktop, then commit and push it yourself (and tag it at the end of a milestone).
 
 ## What free costs you
 
@@ -225,7 +225,7 @@ What, why, and what I did instead.
 - [ ] I graded and improved the work in rounds, with a second AI's review at milestones.
 - [ ] Anything I did by hand or skipped is labelled in `NOTES.md`, with its free substitute and its limit.
 - [ ] No keys, passwords or private data went to a model or into git.
-- [ ] `NOTES.md` ends with my reflection, and I committed, tagged and pushed in GitHub Desktop.
+- [ ] `NOTES.md` ends with my reflection, and I committed and pushed in GitHub Desktop (tagged at the end of a milestone).
 
 ## In this bootcamp
 
@@ -239,7 +239,7 @@ What, why, and what I did instead.
 
 **The second app.** Optional. We recommend doing all the work in Claude; repeating a job in ChatGPT's free plan is extra practice and earns no extra points.
 
-**Milestones.** At steps 7, 16, 20, 23 and 24, record the project defence ([SUBMITTING.md](../SUBMITTING.md)), and get a second AI's review (ChatGPT, or a fresh Claude chat) as part of the Dr. Gilsdorf method.
+**Milestones.** At steps 9, 16, 20, 23 and 24, record the project defence ([SUBMITTING.md](../SUBMITTING.md)), and get a second AI's review (ChatGPT, or a fresh Claude chat) as part of the Dr. Gilsdorf method.
 
 ---
 

@@ -4,7 +4,7 @@
 
 DRAFT, NOT SENT. Prepared for Ben.
 
-**Sources:** `copperleaf/archive/credit-limits-2025.csv` (credit limits and payment terms), `step-02-three-deliverables/work/claude/figures.csv` (open invoices), credit and collections policy, sections 4 and 5.
+**Sources:** `copperleaf/archive/credit-limits-2025.csv` (credit limits and payment terms), `step-04-three-deliverables/work/claude/figures.csv` (open invoices), credit and collections policy, sections 4 and 5.
 
 ## Summary
 

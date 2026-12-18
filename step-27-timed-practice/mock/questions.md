@@ -1,6 +1,6 @@
 # CCAO-F 1.1 Mock Exam A
 
-> ⏱️ **70 questions, 120 minutes.** Sit this only when [step 27](../README.md) tells you to, in one sitting, with every AI app closed. Write your answers on paper or in your own `work/mock/my-answers.md` (one line each, such as `12. B` or `31. A, C`). Don't open [`answers.md`](answers.md) until you have answered all 70.
+> ⏱️ **70 questions, 120 minutes.** Sit this only when [step 27](../README.md) tells you to, in one sitting: either in the practice-questions skill's mock mode (`Use the practice-questions skill to run Mock A.`), which gives no help until you finish, or here with every AI app closed. Write your answers on paper or in your own `work/mock/my-answers.md` (one line each, such as `12. B` or `31. A, C`). Don't open [`answers.md`](answers.md) until you have answered all 70.
 
 This mock follows the CCAO-F 1.1 exam guide's blueprint: 11 questions on domain 1, 14 on domain 2, 10 on domain 3, 13 on domain 4, 10 on domain 5 and 12 on domain 6, across all 21 skills, in mixed order. Each question says how many answers to choose. The questions were written for this bootcamp. They are not the exam's own, and none is taken from the book's sample exams, from Mock B or from the practice questions.
 
@@ -56,7 +56,7 @@ This mock follows the CCAO-F 1.1 exam guide's blueprint: 11 questions on domain 
 **8.** An analyst uses Claude's Research feature, and the brief comes back with links for each claim. What still needs a person? *Choose one.*
 
 - **A.** Opening the links behind key claims to check each says what the brief says
-- **B.** Counting the links to make sure every claim in the brief has at least one
+- **B.** Counting the links to make sure every claim in the brief has at least one source
 - **C.** Checking that each link opens, and that the sites are reputable sources
 - **D.** Only the claims with no link; linked claims have already been sourced
 
@@ -77,7 +77,7 @@ This mock follows the CCAO-F 1.1 exam guide's blueprint: 11 questions on domain 
 **11.** A weekly report is rebuilt each week with a new prompt, and the results vary. What is the best fix? *Choose one.*
 
 - **A.** Have the same colleague run and review it every week, checking the style
-- **B.** Have each week's runner improve the prompt, building on last week's lessons
+- **B.** Have each week's runner improve the prompt, building on the lessons from last week
 - **C.** Pause the report until the team agrees what a better prompt would say
 - **D.** Save the working prompt, inputs and checks as a setup, and run it each week
 
@@ -118,7 +118,7 @@ This mock follows the CCAO-F 1.1 exam guide's blueprint: 11 questions on domain 
 
 **17.** A capable model with extended thinking gives excellent contract summaries, but each takes several minutes and the team needs about 200 a week. A spot check shows a faster model misses some unusual clauses. What should the team do? *Choose one.*
 
-- **A.** Use the faster model and tell it to take extra care with unusual clauses
+- **A.** Use the faster model and tell it to take extra care with any unusual clauses
 - **B.** Switch everything to the faster model, and accept a few missed clauses
 - **C.** Fast model first; route flagged contracts and a sample to the capable one
 - **D.** Keep the capable model for every contract, and accept the long wait
@@ -169,7 +169,7 @@ This mock follows the CCAO-F 1.1 exam guide's blueprint: 11 questions on domain 
 
 - **A.** Match the depth to the risk: a light check for internal notes, a full line-by-line review and sign-off for contracts
 - **B.** Review both with the same full line-by-line check and sign-off, so the rule is simple and nothing is missed
-- **C.** Skip review for internal notes and give contracts a light check: Claude's contract drafts follow the firm's template
+- **C.** Skip review for internal notes and give contracts a light check: Claude's contract drafts already follow the firm's template
 - **D.** Review the notes more closely, because there are more of them
 
 **25.** An operations lead asks Claude, in one prompt, to clean a supplier list, find duplicates, email each supplier about their record, and update the purchasing system. The result is a mix of half-done steps. What is the best approach? *Choose one.*
@@ -211,7 +211,7 @@ This mock follows the CCAO-F 1.1 exam guide's blueprint: 11 questions on domain 
 
 - **A.** Have Claude redesign the process, then have the owner review it
 - **B.** Buy the most capable AI plan, so the worker can handle every step
-- **C.** Automate every step at once, then fix whatever breaks in the first month
+- **C.** Automate every step at once, then fix whatever breaks during the first month
 - **D.** Map each step, who does it now, and which steps need a person's judgment
 
 **31.** A consultant works for two competing clients. She notices Claude referring to one client's plans while she works on the other's report. What is the best setup? *Choose one.*
@@ -219,7 +219,7 @@ This mock follows the CCAO-F 1.1 exam guide's blueprint: 11 questions on domain 
 - **A.** One project per client, memory reviewed and cleaned, incognito for one-offs
 - **B.** Turn memory off, and keep both clients' files together in one project
 - **C.** Start each session by telling Claude the client, and check its record
-- **D.** Delete each chat at the end of the day, so nothing carries over to the next
+- **D.** Delete each chat at the end of the day, so nothing carries over to the next one
 
 **32.** A support lead needs replies to 300 routine customer emails each day, plus a weekly analysis of complaint trends that informs product decisions. What is the best way to choose models? *Choose one.*
 
@@ -252,7 +252,7 @@ This mock follows the CCAO-F 1.1 exam guide's blueprint: 11 questions on domain 
 **36.** Claude's summaries of customer support tickets keep including customers' names and phone numbers, which the team doesn't want. The prompt never mentioned them. What is the best next step? *Choose one.*
 
 - **A.** Remove the names and numbers by hand from each summary before sharing
-- **B.** Ask Claude why it included them, and save its explanation in the instructions
+- **B.** Ask Claude why it included them, and save its explanation in the project instructions
 - **C.** Move to a different AI app that handles personal data more carefully
 - **D.** Add: omit names and contacts, use ticket numbers; then rerun the same tickets
 
@@ -295,7 +295,7 @@ This mock follows the CCAO-F 1.1 exam guide's blueprint: 11 questions on domain 
 
 - **A.** Run it five more times and keep whichever label appears most often
 - **B.** Start each run in a new chat, so earlier labels don't influence it
-- **C.** Ask Claude to be more consistent and to reuse the labels it chose before
+- **C.** Ask Claude to be more consistent and to reuse the same labels it chose before
 - **D.** Give a fixed category list, one example each, and what to do if none fits
 
 **43.** A manager forwards a Claude-drafted client report after reading it once. A colleague later finds that one figure was taken from an outdated file. The manager says the AI tool should have known the file was old. What is the most accurate view? *Choose one.*
@@ -373,7 +373,7 @@ This mock follows the CCAO-F 1.1 exam guide's blueprint: 11 questions on domain 
 - **A.** Read it through and judge whether it sounds convincing to a board
 - **B.** Check it against criteria agreed beforehand: figures, assumptions, format
 - **C.** Check it covers the same sections as last quarter's approved forecast
-- **D.** Ask Claude to rate its confidence in each figure; send it if all are high
+- **D.** Ask Claude to rate its confidence in each figure, and send it if all are high
 
 **54.** For a research-to-plan deliverable, which TWO keep the result trustworthy? *Choose two.*
 

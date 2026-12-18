@@ -18,7 +18,7 @@
 | Chatting, attaching files, checking answers (Step 00 checks, many book labs) | ✅ Claude and ChatGPT | Not needed |
 | Making sheets, documents and slides in the apps | ✅ Mostly, within the free usage limits | Helps with longer jobs |
 | Working in a **Claude project** on your own folder (the professional route) | ❌ A free Claude account can't work in your folders. On the free route you work in ordinary chats, attaching files and saving results yourself (Step 00, A9) | Claude **Pro** or higher |
-| Scheduled and triggered work, connectors, skills, cloud sessions (steps 3, 5, 6, 7, 13, 20 and 21) | ❌ Usually not: on the free route you run the instruction by hand and label it *simulated*, which earns fewer points | A paid plan in at least one app |
+| Scheduled and triggered work, connectors, skills, cloud sessions (steps 5, 7, 8, 9, 13, 20 and 21) | ❌ Usually not: on the free route you run the instruction by hand and label it *simulated*, which earns fewer points | A paid plan in at least one app |
 | Optional: repeating a job in ChatGPT for extra practice | Free works for most steps | Not needed |
 | GitHub and GitHub Desktop | ✅ Free | Not needed |
 

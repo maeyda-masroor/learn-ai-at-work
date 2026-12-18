@@ -1,6 +1,6 @@
 # CCAO-F 1.1 Mock Exam B
 
-> ⏱️ **70 questions, 120 minutes.** Sit this only when [step 27](../README.md) tells you to, at least three days after Mock A, in one sitting, with every AI app closed. Write your answers on paper or in your own `work/mock-b/my-answers.md` (one line each, such as `12. B` or `31. A, C`). Don't open [`answers.md`](answers.md) until you have answered all 70.
+> ⏱️ **70 questions, 120 minutes.** Sit this only when [step 27](../README.md) tells you to, at least three days after Mock A, in one sitting: either in the practice-questions skill's mock mode (`Use the practice-questions skill to run Mock B.`), which gives no help until you finish, or here with every AI app closed. Write your answers on paper or in your own `work/mock-b/my-answers.md` (one line each, such as `12. B` or `31. A, C`). Don't open [`answers.md`](answers.md) until you have answered all 70.
 
 This mock follows the CCAO-F 1.1 exam guide's blueprint: 11 questions on domain 1, 14 on domain 2, 10 on domain 3, 13 on domain 4, 10 on domain 5 and 12 on domain 6, across all 21 skills, in mixed order. Each question says how many answers to choose. The questions were written for this bootcamp. They are not the exam's own, and none is taken from the book's sample exams, from Mock A or from the practice questions.
 
@@ -44,7 +44,7 @@ This mock follows the CCAO-F 1.1 exam guide's blueprint: 11 questions on domain 
 - **A.** A single slide holding all the key numbers, with the report filed later
 - **B.** A few slides with the findings and decision, plus a full report for the file
 - **C.** A spreadsheet of the raw data, so leaders can explore it in the meeting
-- **D.** A detailed report with every finding, shown on screen and then filed with HR
+- **D.** A detailed report with every finding, shown on screen and then filed with HR later
 
 **7.** A team member suspects a Claude-drafted policy summary given to staff misstates a legal requirement. What should the team do first? *Choose one.*
 
@@ -120,7 +120,7 @@ This mock follows the CCAO-F 1.1 exam guide's blueprint: 11 questions on domain 
 
 - **A.** Check the date against the team's calendar for any planning clashes
 - **B.** Ask Claude how confident it is in the date, and check it if under 90%
-- **C.** Re-summarise in a new chat and accept the date if both summaries agree
+- **C.** Re-summarise in a new chat and accept the date if both of the summaries agree
 - **D.** Find the deadline in the tender itself, and check for later amendments
 
 **18.** A lawyer asks Claude to compare a draft contract with the firm's standard terms and then write a negotiation email. The email argues points that the comparison got wrong. What is the best change? *Choose one.*
@@ -197,7 +197,7 @@ This mock follows the CCAO-F 1.1 exam guide's blueprint: 11 questions on domain 
 
 - **A.** Rename the old file "OLD", so Claude can tell it is no longer in force
 - **B.** Remove the withdrawn file, add any replacement, note the change, and test it
-- **C.** Keep it for reference, and tell Claude in the instructions never to quote it
+- **C.** Keep it for reference, and tell Claude in the project instructions never to quote it
 - **D.** Leave it, and tell users to check a policy's date before relying on it
 
 **29.** A recurring workflow will run each Monday from a shared folder. Which TWO protect it from bad runs? *Choose two.*
@@ -209,7 +209,7 @@ This mock follows the CCAO-F 1.1 exam guide's blueprint: 11 questions on domain 
 
 **30.** A worker drafts three kinds of output: internal meeting summaries, supplier payment instructions and social media posts. Which review setup fits best? *Choose one.*
 
-- **A.** One full review and named approval for all three, so the rules stay simple
+- **A.** One full review and named approval for all three kinds, so the rules stay simple
 - **B.** Review outputs only when a reader complains: most drafts are fine
 - **C.** Full review for payments only, and no review for the other two kinds
 - **D.** Scale it: light for summaries, approval for payments, a check before posts
@@ -246,7 +246,7 @@ This mock follows the CCAO-F 1.1 exam guide's blueprint: 11 questions on domain 
 
 - **A.** Match the total to the PDFs, then spot-check a random sample and large rows
 - **B.** Check the first twenty rows carefully: errors usually show up early on
-- **C.** Have the worker extract all 120 again and compare the two tables row by row
+- **C.** Have the worker extract all 120 rows again and compare the two tables row by row
 - **D.** Trust it: text extraction from PDFs is reliable for printed figures
 
 **36.** A manager reviews a Claude-written training guide for new staff. Which TWO tests best show whether it is fit for purpose? *Choose two.*
@@ -363,7 +363,7 @@ This mock follows the CCAO-F 1.1 exam guide's blueprint: 11 questions on domain 
 
 **52.** A team iterates on a prompt by changing the role, the format and the examples at the same time, and the output improves. Why is this a weak way to iterate? *Choose one.*
 
-- **A.** Changing several things at once wastes tokens on longer prompts
+- **A.** Changing several things at once only wastes tokens on longer prompts
 - **B.** Prompts should be left alone once a first version has worked
 - **C.** They can't tell which change helped, so may keep ones that hurt
 - **D.** The output can't really have improved if three things changed

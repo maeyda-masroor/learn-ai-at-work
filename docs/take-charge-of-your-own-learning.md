@@ -20,6 +20,7 @@ This page shows how to practise it in every step. It isn't extra reading: after 
 - [Before each step: set your own goal](#before-each-step-set-your-own-goal)
 - [During the step: make the AI teach you](#during-the-step-make-the-ai-teach-you)
 - [When you are stuck: find the answer yourself](#when-you-are-stuck-find-the-answer-yourself)
+- [When you need an expert and can't find one: interview AI](#when-you-need-an-expert-and-cant-find-one-interview-ai)
 - [After each step: reflect](#after-each-step-reflect)
 - [Signs you are drifting](#signs-you-are-drifting)
 
@@ -60,6 +61,19 @@ Being stuck is part of learning, not a sign you should stop. Work through these 
 3. **Go back to the source.** Reread the step's **Learn first** pages and its official docs links.
 4. **Take a break, then try again.** If you are still stuck after a real effort, [create an issue](https://github.com/panaversity/learn-ai-at-work/issues): name the step, say what you tried, and never paste a key or a token. Explaining what you tried often shows you the answer before anyone replies.
 
+## When you need an expert and can't find one: interview AI
+
+Some questions need someone who knows a field as a professional (a finance manager, a lawyer, a compliance officer): how a late payment is handled, a tax rule, a data protection law. Ask a real professional first. If you can't find one, don't stop: interview Claude as the domain expert. Frontier models already answer many professional questions about as well as most practitioners, and Anthropic's economists project that AI may become "plausibly beyond even the best human experts" in most cognitive work by the end of 2028 ([Understanding the acceleration in AI capabilities](https://www.anthropic.com/research/acceleration-in-ai-capabilities), Anthropic, December 2026). Read that as a projection, not a promise. Expert answers are getting cheap; checking them is the skill.
+
+1. **Interview it.** Ask about real-looking cases, one question at a time, and ask where each answer comes from.
+2. **Check each key claim against a primary source:** the law or regulation, the regulator's guidance, the professional standard, or the official documentation. Another AI's answer, a blog or a forum post doesn't count.
+3. **Write it down honestly** in your notes: "AI expert, verified against [source]".
+4. **Get a person to sign anything high-stakes.** Before anyone relies on it for money, a filing, health, safety or someone's rights, a qualified person checks it. In client work, that is often the client's own professional.
+
+```text
+Play an experienced professional in [the field] and let me interview you about [my question]. Answer one point at a time, and give the exact primary source for each (the law or regulation and its section, the regulator's guidance, the professional standard, or the official documentation). Say plainly when something is your judgment rather than a source, or differs by country. Don't change any files.
+```
+
 ## After each step: reflect
 
 Before you tag a step, end its `NOTES.md` with three lines, in your own words. They take five minutes, and they turn a finished step into something you keep. Every step's submission checklist asks for them.
@@ -68,17 +82,17 @@ Before you tag a step, end its `NOTES.md` with three lines, in your own words. T
 2. **Hard:** what was hard, and how you got past it.
 3. **Next on my own:** one thing you will learn next, by yourself, with where you will learn it.
 
-Here is an example from step 3:
+You don't have to write them up. Claude asks you the three questions in the chat, one at a time, and records your answers in `NOTES.md`. The words are yours: Claude only records them.
+
+```text
+Ask me my three reflection questions for this step, one at a time: what I learned, what was hard and how I got past it, and what I will learn next on my own. Wait for each answer, and push back once if it is vague. Then add my answers to this step's NOTES.md under "Reflection", as "Learned", "Hard" and "Next on my own", in my words, not yours. Don't change any other file.
+```
+
+Here is an example from step 5:
 
 > **Learned:** a scheduled run remembers only what is in its files, not what we said in the chat.
 > **Hard:** my first reminder list included an invoice the customer had disputed. I caught it by checking each line against policy 5.1, and added the rule to my brief.
 > **Next on my own:** try the same job as a scheduled task in ChatGPT and compare.
-
-Write the lines yourself. If you get stuck, ask Claude to help you think, not to write them for you:
-
-```text
-I'm about to write my reflection for this step. Ask me three questions, one at a time, about what I learned, what was hard and what I want to learn next. Push back if my answers are vague. Don't write the reflection for me and don't change any files.
-```
 
 Before a milestone, read your reflection lines from the earlier steps. Your "Next on my own" lines are your own study plan. Tick off the ones you did.
 
