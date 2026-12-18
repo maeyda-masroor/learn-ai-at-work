@@ -15,7 +15,6 @@ Date: Monday 2 November 2026. "Highest stage" is the highest threshold from poli
 | INV-4207 | Harbourline Hotels Group | 2,852.39 | 29 | 21 | Second reminder, with a statement of the account. | Credit Controller |
 | INV-4206 | Pocket Espresso Bar | 129.15 | 29 | 21 | Second reminder, with a statement of the account. | Credit Controller |
 | INV-4217 | Seven Bridges Hostel | 341.14 | 19 | 7 | Friendly reminder email. | Credit Controller |
-| INV-4220 | Riverside Deli | 495.46 | 17 | 7 | Friendly reminder email. Check first whether a payment for this invoice is still unconfirmed. | Credit Controller |
 | INV-4221 | Maple Court Care Home | 1,487.44 | 16 | 7 | Friendly reminder email. | Credit Controller |
 | INV-4224 | Westgate College Catering | 3,037.99 | 15 | 7 | Friendly reminder email. | Credit Controller |
 | INV-4231 | Westgate College Catering | 941.00 | 9 | 7 | Friendly reminder email. | Credit Controller |
@@ -23,6 +22,7 @@ Date: Monday 2 November 2026. "Highest stage" is the highest threshold from poli
 
 ## Left off, and why
 
+- **INV-4220, Riverside Deli (495.46, 17 days overdue):** removed. Ben confirmed by phone on 2 November 2026 that Riverside Deli's payment PAY-9037 pays this invoice in full, and it is recorded in `step-07-month-end-setup/work/month-end/corrections.csv`. The invoice is settled, so no reminder is due.
 - **INV-4199, Brickyard Bistro (1,084.06, 33 days overdue):** disputed. Reminders stop for a disputed invoice until the dispute is settled (section 6.2). Other Brickyard invoices are not on the list because none is overdue.
 - **INV-4237, INV-4238 and INV-4245:** overdue by 5, 5 and 2 days. None has reached the 7-day stage, so no reminder yet.
 - **Not yet due:** 24 invoices due after 2 November 2026 are not on the list.

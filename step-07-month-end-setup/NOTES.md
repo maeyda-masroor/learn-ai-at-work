@@ -33,6 +33,10 @@ Hours spent on this step, including reading:
 ## Check Yourself Domain Scores
 
 Scores from the book's [Check yourself](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/check-yourself/) round, done on your own without AI help. List any domain under 70 percent and the book sections you will re-read.
+vvvv
+
+
+
 
 - Domain 1:
 - Domain 2:

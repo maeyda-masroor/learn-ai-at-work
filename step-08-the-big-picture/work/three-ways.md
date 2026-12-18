@@ -1,0 +1,9 @@
+# Three ways to work with AI, from this thread
+
+| | What I typed | What came back | Rung of the ladder of interaction | What my job became |
+|---|---|---|---|---|
+| **Chatbot question** | "What should a finance team do with a customer payment that has no invoice reference?" | A general answer: treat it as unapplied cash, park it, identify the payer, confirm before applying, watch the clock, handle refunds carefully, and fix the root cause. It offered to describe how a named system handles it. | Query | **Asking.** I had to judge whether general advice fitted Copperleaf. It hadn't looked at our files. |
+| **Delegated task** | "Using copperleaf/payments-week-44.csv, copperleaf/invoices.csv and section 8 of the policy, list last week's payments that need a person, with the reason for each. Save nothing; just show me." | Eight payments flagged, each with a reason, and 34 clean matches out of 42. It also read `customers.csv` to check payer names, which I had not named. | Task | **Checking.** I had to check the eight flags and the clean matches against the files myself, and decide whether the extra file read was acceptable. |
+| **Standing responsibility** | "Describe, in under 200 words, how 'find the payments that need a person' would work as a standing responsibility of an AI worker at Copperleaf … Don't set anything up." | A weekly design: a Monday start, what it reads, what it may and may not do, Ben as the checker, Rosa approving refunds and owning the worker, and a stop on any failed check. | Role | **Setting limits and reviewing.** I decide what it may and may not do, and I review its list each week against the bank before anything is recorded. |
+
+*Note: the rung names (query, message, task, role) come from the step 08 README's summary of the Preface. I haven't read the Preface page itself, so check the names there before you keep this file.*
