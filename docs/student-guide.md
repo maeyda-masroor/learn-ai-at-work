@@ -218,7 +218,7 @@ Your work stays in your own fork. Never open a pull request to the bootcamp's re
 
 ### Free account or Claude Pro
 
-You can use a free Claude account. The $20 a month Claude Pro plan is needed only where a class says so, for features the free plan lacks: a project that works on your own folder, scheduled runs, skills, connectors and cloud sessions.
+You can use a free Claude account. The $20 a month Claude Pro plan is needed only where a class says so, for features the free plan lacks: a project that works on your own folder, scheduled runs, connectors and cloud sessions.
 
 Without Pro, Claude can't work in your folder, and that affects every class from class 2 on, not only the parts marked Pro. Your instructor shows the free route once in class 1, and the next section explains it step by step.
 
@@ -226,7 +226,7 @@ Without Pro, Claude can't work in your folder, and that affects every class from
 
 This section explains exactly how to do the bootcamp on a free Claude account, and how to **simulate** a Pro feature you don't have. Simulating means doing the same job by hand, at the time the feature would have done it, and saying honestly that you did. You learn the same skills; only the evidence is weaker, because a simulation can't prove the job really ran without you.
 
-**1. Set up once, in class 1.** Follow Step 00 as everyone else does, but skip A7 (the Claude project) and do A9 instead ([Step 00, A9](../step-00-readiness-check/README.md#part-a-set-up)). You still fork, clone and use GitHub Desktop: only the Claude part changes. In Step 00's results table, write "free route, no project" for check 7, and write "Route: free" at the top of `NOTES.md`.
+**1. Set up once, in class 1.** Follow Step 00 as everyone else does, but skip A7 (the Claude project) and do A9 instead ([Step 00, A9](../step-00-readiness-check/README.md#part-a-set-up)). You still fork, clone and use GitHub Desktop: only the Claude part changes. In Step 00's results table, write "free route, no project" for check 2, and write "Route: free" at the top of `NOTES.md`.
 
 **2. In every step, work in an ordinary chat.** Claude can't open your folder on a free account, so you carry the files to it and carry its work back:
 
@@ -246,7 +246,7 @@ This section explains exactly how to do the bootcamp on a free Claude account, a
 
 Never present a simulated run as a live one, not even by leaving the label off: that fails the step.
 
-**4. What you do in each class.** Classes 2, 6, 8, 9 and 12 need nothing from Pro, and neither do steps 22, 25 and 27. Everything else is below, in the steps' own words.
+**4. What you do in each class.** Classes 2, 5, 6, 8, 9 and 12 need nothing from Pro, and neither do steps 22, 25 and 27. Everything else is below, in the steps' own words.
 
 | Class | Step | Pro feature | What you do on the free route | Label it |
 | --- | --- | --- | --- | --- |
@@ -254,8 +254,8 @@ Never present a simulated run as a live one, not even by leaving the label off: 
 | 3 | 04 | A connector (optional part only) | Skip it: it is optional and earns no points | Nothing |
 | 3 | 05 | A scheduled task (the reminder list) | Run the reminder-list instruction by hand at the time you would have scheduled it; save it as `work/reminder-list-run-1.md`. In `NOTES.md`, write what a real scheduled run would and wouldn't remember. The desk-sheet and lock-test parts work as written | **simulated** in the file's first line |
 | 4 | 07 | An overnight scheduled job | Start the job in an ordinary chat in the evening; do the morning check exactly as written | **simulated: not run unattended** on the pack |
-| 5 | 08 | A skill the team shares | Write `SKILL.md` as asked, then paste its steps at the top of a chat for the "with the skill" test | **simulated** on that test |
-| 5 | 09 | A skill for the month-end | Paste the skill's steps into an ordinary chat instead of adding the skill; the script, the run and the tests work as written | **simulated** |
+| 5 | 08 | None: skills work on the free plan | Upload the skill as written. Only if your plan won't take it, paste its steps at the top of a chat for the "with the skill" test | Nothing, or **simulated** on that test if you pasted the steps |
+| 5 | 09 | None: skills work on the free plan | Upload the skill as written. Only if your plan won't take it, paste its steps into an ordinary chat; the script, the run and the tests work as written | Nothing, or **simulated** if you pasted the steps |
 | 7 | 13 | Handing work off (a scheduled task in your cloud project) | Give the complete instruction to a fresh ordinary chat with no other context | **simulated: not run unattended** |
 | 10 | 19 | Project permissions, and the connectors on your account, to narrow | In instruction 4, list what an ordinary chat can do (attach files, search the web, run code, remember things) and narrow those settings instead | Nothing: this is a real test of your own settings |
 | 10 | 20 | A separate project with only approved knowledge, and a connector | Put the five concepts in one zip, attach only that zip to a fresh chat with the project instructions pasted first, and run the tests there. Memory and incognito work on free plans | **simulated** in `project-setup.md` |
@@ -362,7 +362,7 @@ The bank wants a one-page summary before it renews the overdraft, and Rosa will 
 
 Rosa wants to be sure only she can cause anything to be sent to a customer, whoever asks the shared worker. Then she wants the month-end report built the same way every time, whoever runs it.
 
-**Claude plan:** Pro for the two skills, in steps 08 and 09. Submit milestone 1 after it, with **defence 1** (step 09).
+**Claude plan:** No Pro feature: skills work on the free plan too. Submit milestone 1 after it, with **defence 1** (step 09).
 
 **Open the [class 5 workspace](classes/class-05.md)** for the reading before class, the plan for the 3 hours, today's prompts, what to tick before you leave, and the home work.
 

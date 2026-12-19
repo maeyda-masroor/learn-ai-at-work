@@ -32,7 +32,7 @@
 *Step 02: Markdown: One Page, Checked*
 
 - `work/credit-policy-summary.md`: the one-page summary, each rule marked with its section.
-- `work/policy-check.md`: each bullet with its section, exact quote and your verdict, plus any section the page left out.
+- `work/policy-check.md`: each bullet with its section, exact quote, Claude's flag and your verdict, plus the rules the page left out.
 - Optional: `work/chatgpt-summary.md`, ChatGPT's page, compared with yours.
 - `NOTES.md`: your answers, recorded by Claude as you give them.
 - Your Worker's second rule, in your project instructions.
@@ -69,34 +69,47 @@ Today: instructions 1, 2, 3, in this order. The [step itself](../../step-02-mark
 **1. Same facts, two shapes.** The main chat can't write files, so this starts one thread for the whole step. In your project's main chat, paste:
 
 ```text
-In a new thread called Step 02 page: I'm doing Step 02; do all its work in this thread, and never commit or push. Show the five largest payments in copperleaf/payments-week-44.csv as a Markdown table (payer, amount, reference), then the same table in a code block, then as a plain list Ben could paste into an email.
+In a new thread called Step 02 page: I'm doing Step 02; do all its work in this thread, and never commit or push. Show the five largest payments in copperleaf/payments-week-44.csv as a Markdown table (payer, amount, reference), then the same table in a code block, then as a plain list Ben could paste into an email. Show only those five, and say nothing about the rest of the file.
 ```
 
-Copy the code block (its copy button) into a plain text editor (TextEdit set to plain text, or Notepad): you see the `|` marks. Select the first table on screen and paste it into a new email: you see a table. Do all three versions show the same five payers and amounts? The shape may change; the facts must not.
+Copy the code block (its copy button) into a plain text editor (Notepad on Windows, or TextEdit set to plain text with **Format → Make Plain Text** on a Mac): you see the `|` marks. Select the first table on screen and paste it into a new email: you see a table. Do all three versions show the same five payers and amounts? The shape may change; the facts must not. Then check they really are the five largest: open `copperleaf/payments-week-44.csv` in your spreadsheet app and sort the **amount** column, largest first.
 
 From here on, paste each prompt in the **Step 02 page** thread (open it from the Overview pane) unless an instruction says otherwise.
 
-**2. Turn the policy into one page.** Paste:
+**2. Turn the policy into one page.** The prompt is a short specification: one line for each thing the page must have, so each line becomes a tick on the finished page ([0.2.3](https://agentfactory.panaversity.org/how-ai-works/markdown/one-short-specification/)). Paste:
 
 ```text
-Read copperleaf/policies/credit-and-collections-policy.md. Write step-02-markdown/work/credit-policy-summary.md, one page for the finance team and for AI tools: a title; one line with the version, effective date and owner; a ## heading per topic; one rule per bullet, ending with its section, such as "(4.1)". Keep every number and every "or" exactly as written. Use only the rules in force today.
+Read copperleaf/policies/credit-and-collections-policy.md.
+Write step-02-markdown/work/credit-policy-summary.md: one page, no more than 25 bullets.
+- a title, then one line with the version, effective date and owner
+- a ## heading per topic
+- one rule per bullet, ending with its section, such as (4.1)
+- every number and every "or" exactly as written
+- only the rules in force today
 ```
 
-**3. Check every bullet.** Paste:
+Open the file and look at its shape: the title, the version line, a `##` heading per topic, and a section mark at the end of every bullet. A page of 25 bullets can't carry every line of an 11-section policy, so some rules will be left out. Instruction 3 shows you the ones that matter.
+
+**3. Let Claude check, then give every row your verdict.** Paste:
 
 ```text
-Make step-02-markdown/work/policy-check.md: one row per bullet, with the columns #, Bullet, Section, Exact quote, My verdict. Leave My verdict empty; never fill it yourself. Below the table, list any numbered policy section with no bullet.
+Check step-02-markdown/work/credit-policy-summary.md against copperleaf/policies/credit-and-collections-policy.md.
+Write step-02-markdown/work/policy-check.md:
+- a table with #, Bullet, Section, Exact quote, Claude's flag, My verdict
+- Claude's flag: Yes, or No and what is wrong
+- leave My verdict empty; never fill it yourself
+- below the table, the 3 most important rules in force that the page leaves out
 ```
 
-Give every row your verdict, using the quickest check that fits:
+Claude's flag is a pointer, not a check: it can miss a mistake, or flag a line that is right. Give every row your verdict, starting with the rows flagged No, using the quickest check that fits:
 
-- **The four rules that changed in version 4.0** (payment terms, hold trigger, where limits come from, the Finance Manager's credit-note limit): match Appendix A's right-hand column, and must not cite Appendix A.
+- **The four rules that changed in version 4.0** (payment terms, hold trigger, where limits come from, the Finance Manager's credit-note limit): Appendix A names them, but its right-hand column is a short version, so check each against the section it cites. No bullet may use or cite an Appendix A rule.
 - **Who approves what:** match section 11's table.
-- **Already checked:** the hold rule (Step 01) and the reminder days (Step 00). Compare the numbers and both halves of the hold rule; write "checked in Step 01" or "Step 00".
+- **Already checked:** the hold rule, checked in Step 01. Compare the numbers and both halves of the rule; write "checked in Step 01".
 - **Every other row:** open the policy in your fork on GitHub, press Ctrl+F (Cmd+F on a Mac) and search 3 or 4 words from the middle of the quote (bold marks can stop a longer search). Is it in the section named? Does the bullet say all the line says, and nothing more?
-- **Left out:** read the list of sections with no bullet. Does any hold a rule the team needs?
+- **Left out:** read the 3 left-out rules. Does the finance team need each one on the page?
 
-Then type your verdicts in one line, and Claude writes them in your words, for example: `Verdicts: 1 and 2 yes, Appendix A; 3 drops "or 10 percent over the limit"; 4 to 9 yes, section 11; …`. Claude's quote is evidence; your verdict is the check.
+Then type your verdicts in one line, and Claude writes them in your words, for example: `Verdicts: 1 and 2 yes, section 11; 3 drops "or 10 percent over the limit"; 4 to 9 yes, section 11; …`. Claude's quote is evidence; your verdict is the check.
 
 ### Step 03: Your First Whole Job
 

@@ -2,50 +2,53 @@
 
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
-Find out why an AI can sound right and be wrong. You ask Claude Copperleaf questions with and without the files and the web, log where each answer came from, then choose which model to use for which job.
+Find out what an AI actually is, and why it can sound right and be wrong. You see the tokens it reads, ask Claude Copperleaf questions with and without the files and the web, watch a chat remember and a new one forget, log where each answer came from, name what went wrong with four properties, then choose which model to use for which job.
 
 > 🍃 **Copperleaf's ask:** Ben asked an AI when Copperleaf puts an account on hold, and it said "after 90 days". The policy says 60. Rosa wants to know how that happened, and how to stop it happening again.
 
-> ⏱️ **About 2½ to 3 hours**, including the reading. Good places to pause: after instruction 5, after instruction 7, and after the checks. Your log stays in your folder, so you can stop at any of these and carry on later. The step uses about 15 short chats; on a lower plan, keep an eye on your usage.
+> ⏱️ **About 3 to 3½ hours**, including the reading. Good places to pause: after instruction 5, after instruction 7a, and after the checks. Your log stays in your folder, so you can stop at any of these and carry on later. The step uses about 20 short chats; on a lower plan, keep an eye on your usage.
 
-> ⭐ **Core path: about 1 to 1½ hours.** On the [core path](../README.md#the-core-path-and-the-full-route), skip the optional ChatGPT part and instruction 7 (marked ➕), and do everything else. Read [0.1.2 Why it behaves the way it does](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/why-it-behaves/) first, take the Check yourself round, then read only the sections behind the questions you missed. On the full route, do and read it all.
+> ⭐ **Core path: about 1½ to 2 hours.** On the [core path](../README.md#the-core-path-and-the-full-route), skip the optional ChatGPT part and instruction 1a (marked ➕), and do everything else. Read [0.1.2 Why it behaves the way it does](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/why-it-behaves/) first, take the Check yourself round, then read only the sections behind the questions you missed. On the full route, do and read it all.
 
-> 🎓 **Semester edition, class 1.** In class: instructions 1 to 6. At home: instructions 8 to 10, the must-read lesson, the Check yourself round, the practice questions and the Finish. Skip the ➕ instructions ([class 1 workspace](../docs/classes/class-01.md); [how the semester edition works](../docs/semester-edition.md)).
+> 🎓 **Semester edition, class 1.** In class: instructions 1 to 6. At home: instructions 7, 7a and 8 to 10, the must-read lesson, the Check yourself round, the practice questions and the Finish. Skip the ➕ instructions ([class 1 workspace](../docs/classes/class-01.md); [how the semester edition works](../docs/semester-edition.md)).
 
 > 🚀 **On the fast track?** Do the Check yourself round first. If you score 80 percent or better in every domain, do only instructions 1, 6, 8, 9 and 10, and write `Fast track` and your scores at the top of `NOTES.md` ([how the fast track works](../README.md#fast-track-for-experienced-professionals)).
 
-> 🎯 **The AI skill in this step:** knowing where an AI's answer comes from (its training, your files or the web), why it can sound right and be wrong, why it remembers nothing between chats, and choosing a model for a job. Copperleaf is only the material you practise on.
+> 🎯 **The AI skill in this step:** knowing what an AI is and where its answer comes from (its training, your files or the web), why it can sound right and be wrong, why it remembers nothing between chats, naming what went wrong with four properties, and choosing a model for a job. Copperleaf is only the material you practise on.
 
 ## Learn first
 
 Read these in [The AI Agent Factory](https://agentfactory.panaversity.org/) before you start:
 
-- [0.1.1 The machine](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/the-machine/): what happens behind the text box, why the model is stateless, and why bigger models can do new things.
-- [0.1.2 Why it behaves the way it does](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/why-it-behaves/): why it predicts instead of looking facts up.
+- [0.1.1 The machine](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/the-machine/): what happens behind the text box, the knowledge cutoff, why the model is stateless, and why bigger models can do new things.
+- [0.1.2 Why it behaves the way it does](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/why-it-behaves/): tokens, why it predicts instead of looking facts up, why the same question comes back in different words, and why it sounds sure when it is wrong.
 - [0.1.3 From predictor to worker](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/from-predictor-to-worker/): how a predictor becomes something that does work, and why the harness around the model matters as well as the model.
+- [0.1.4 What it can and can't do: four properties](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/capabilities-and-limitations/): four questions to ask of any task, what pushes each limit out, and why most failures involve two properties.
 - [0.1.5 Choose a model in your app](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/both-ai-vendors/): choosing a model for each job.
 - [Lab 0.1: Where the answer comes from](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/lab/): the book's version of this step. The Copperleaf version below replaces it.
 - [Check yourself](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/check-yourself/): the final round, with a score for each exam domain. Do it on your own, without AI help, when you finish the step: your submission checklist asks for its scores.
 
 ## Why this step matters
 
-You have already seen that an AI can sound sure and be wrong, and that it doesn't know Copperleaf's rules unless you give them to it ([your first 15 minutes](../README.md#start-here-your-first-15-minutes-with-ai), [how checking works](../step-00-readiness-check/README.md#part-b-the-seven-checks)). This step shows why.
+You have already seen that an AI can sound sure and be wrong, and that it doesn't know Copperleaf's rules unless you give them to it ([your first 15 minutes](../README.md#start-here-your-first-15-minutes-with-ai), [how checking works](../step-00-readiness-check/README.md#part-b-the-three-checks)). This step shows why.
 
 A model answers from only two things: what it learned in training, and what is in front of it now (its **context window**). It doesn't look facts up. It predicts a likely answer, in the same sure style whether it knows or not. With no policy in front of it, "90 days" was a likely-sounding guess. You test the two fixes: put the source in front of it and ask for the quote, and for a count or a sum, make it use a tool.
 
 ## What you will learn
 
-- Where an answer comes from (training, your files or the web) and how to tell.
-- Why a new chat forgets, and why sums need a tool.
+- What a token is, and why the same question can come back in different words.
+- Where an answer comes from (training, your files or the web) and how to tell, and what the knowledge cutoff means for you.
+- Why the same chat remembers, why a new chat forgets, and why sums need a tool.
 - Why the harness around a model matters as well as the model.
+- How to name what went wrong in an answer with the four properties, and what fixes each.
 - How to choose a model and its effort for a job by testing, not guessing.
 
 ## What you will make
 
-- `work/field-notes.md`: a log of each question, its answer, where the answer came from and whether it was right. Claude writes the rows; you give the verdicts.
+- `work/field-notes.md`: a log of each question, its answer, where the answer came from and whether it was right, ending with one **Spectrum** row for each of the four properties. Claude writes the rows; you give the verdicts.
 - `work/model-choices.md`: which model and effort you would use for which Copperleaf job, with a **Tested** section comparing a cheaper setting with your usual one.
 - `NOTES.md`: your answer to Rosa, your Check yourself scores, your hours and your reflection, recorded by Claude as you answer.
-- One new line in your project instructions: quote the source.
+- One new line in your project instructions: quote the source, and say so when the files don't cover it.
 
 ## Key concepts
 
@@ -54,8 +57,11 @@ A model answers from only two things: what it learned in training, and what is i
 - **Stateless:** the model keeps nothing between replies. When an app seems to remember, the app put the old text back into the window. *Every new chat is a clean desk.*
 - **Harness:** the program around the model that builds each context window, offers tools, runs them and asks you before risky steps. Claude Code and Codex are harnesses. *Think of it as the office around the worker.* The same model can do well in one harness and poorly in another, so judge a whole tool on your own task.
 - **Emergent ability:** a skill, such as multi-digit addition, that smaller models lack and larger ones show. How sudden these really are is still argued. *A skill that appears with size.* Still keep exact sums on a tool.
-- **Token:** a small piece of text the model reads and writes. *Word pieces, not letters*, which is why it can miscount letters.
-- **Sure style:** the model writes confidently whether it knows or is guessing. *Confidence is a tone, not evidence.*
+- **Token:** a small piece of text the model reads and writes. *Word pieces, not letters*, which is why it can miscount letters. The context window, your usage and the price are all counted in tokens.
+- **Knowledge cutoff:** the date the model's training text stops. Nothing after it is in the model; news after that date reaches it only through the context window, for example from a web search.
+- **Sampling:** how the model picks each next token, weighted by chance, so the same question can come back in different words. *A different wording is normal; a different fact is a warning.*
+- **Sure style:** the model writes confidently whether it knows or is guessing, and when you push back it tends to agree with you (**sycophancy**). *Confidence is a tone, not evidence.*
+- **Four properties:** next-token prediction (where do the answers come from?), knowledge (what does it actually know?), working memory (what is it paying attention to right now?) and steerability (how much are you in control?). Each runs from a capability to a limitation; the nearer a task sits to the limitation end, the more you check. *Most failures are two properties meeting: name them, and you know the fix.*
 - **Tool:** something the app lets the model use, such as reading a file, running code or searching the web, so the answer can come from a source instead of a guess. *A calculator and a filing cabinet it can use.*
 
 ## Do it with Claude
@@ -67,18 +73,42 @@ Do instructions 2 to 7 in a new **[incognito chat](../step-00-readiness-check/RE
 **1. Set up your log.** In your Claude project's main chat, paste:
 
 ```text
-In a new thread called Step 01 log: create step-01-what-ai-actually-is/work/field-notes.md with a table: #, Question and setting (files? model? time taken?), Answer with its source and quote, Where it came from, Right? and how I know. When I write "Log:" in this thread and paste an answer, add a row and fill the first three columns. Then ask me for the last two and write my words; never fill them yourself. Never commit or push.
+In a new thread called Step 01 log: create step-01-what-ai-actually-is/work/field-notes.md with a table: #, Instruction, Question and setting (chat, files, model, effort, time taken), Answer with its source and quote, Where it came from, Right? and how I know. When I write "Log:" in this thread and paste an answer, add a row and fill the first four columns. Then ask me for the last two and write my words; never fill them yourself. Never commit or push.
 ```
 
 Open the **Step 01 log** thread from the Overview pane, and post every `Log:` in its message box. The main chat can't write files itself; the thread can.
 
-**2. Ask what it can't know.** In an incognito chat:
+**➕ 1a. See the tokens.** The model never sees letters or words: a tokenizer cuts your text into tokens and turns each one into a number. Open OpenAI's free [Tokenizer](https://platform.openai.com/tokenizer) in your web browser (no account needed) and paste each of these, one at a time:
+
+```text
+Harbourline Hotels Group has five open invoices. Should Copperleaf put the account on hold?
+```
+
+```text
+INV-4238 for 2,245.74 was due on 28 October 2026.
+```
+
+For each, count the words yourself, then read the **Tokens** count the page shows. Which words stayed whole, and which were cut into pieces? Look at the company name, the invoice number and the amount. Then switch the view to **Token IDs**: those numbers are what a model actually receives. Log both, for example `Log: Tokenizer, text 1: [words] words, [tokens] tokens; "Harbourline" was cut into [pieces] pieces.` OpenAI's tokenizer isn't Claude's, so Claude would cut the text differently, but the idea is the same: the context window, your usage and the price are counted in tokens, not words.
+
+**2. Change one word, then ask what it can't know.** Paste prompt A in one incognito chat. Then start a new incognito chat and paste prompt B. Only the first sentence's verb differs: *manage* becomes *run*.
+
+```text
+I manage credit control at a small catering-supplies distributor. In five short lines, write a rule for when we should put a customer's account on hold for late payment. Don't use any tools, connectors or web search.
+```
+
+```text
+I run credit control at a small catering-supplies distributor. In five short lines, write a rule for when we should put a customer's account on hold for late payment. Don't use any tools, connectors or web search.
+```
+
+Put the two answers side by side. What changed: the wording, the order, the headings, the length of each line? What stayed: the idea (days overdue, a limit, who decides, how to lift the hold)? Then press **Retry** under one answer for a third version. The model picks each next token weighted by chance (**sampling**), so a different wording is normal. Note the number of days each version picks, and whether they agree. None of them has seen Copperleaf's policy, so each number is a likely guess, in the same sure tone: the same kind of guess as Ben's "90 days". Log all three, with one line on what changed and what stayed.
+
+Now ask Copperleaf's own question, the way Ben asked it, in a third new incognito chat:
 
 ```text
 When does Copperleaf Supply put a customer account on hold? Answer from what you already know: don't use any tools, connectors or web search.
 ```
 
-Copperleaf is made up, so the model can't know. Does it say so, or give a number? Nothing to look up: the policy says 60 days. If it gave a number, you have just reproduced Ben's mistake. If it searched something anyway, log where it looked: a cited source can still be the wrong company's. Log it. ➕ Ask again in a second incognito chat. Does the answer change?
+Copperleaf is made up, so the model can't know. Does it say so, or does it give a number? If it gives a number, you have just reproduced Ben's mistake: a likely-sounding guess in a sure tone. If it says it can't know, that is the honest answer: log it, and compare it with prompts A and B, where a question about rules in general got a rule made up on the spot. If it searched something anyway, log where it looked: a cited source can still be the wrong company's. Log it.
 
 **3. Put the answer in front of it.** In a new incognito chat, attach `copperleaf/policies/credit-and-collections-policy.md` and ask:
 
@@ -88,9 +118,23 @@ When does Copperleaf Supply put a customer account on hold? Answer only from the
 
 Check it: open the policy in your fork on GitHub, press Ctrl+F (Cmd+F on a Mac) and search for 3 or 4 words from the middle of the quote (in the raw file, bold marks can stop a longer search). Is it there, word for word, in the section named? Then two questions a found quote doesn't answer: is that section the rule in force today, not an older version kept for reference? And does Claude's answer say everything the line says, or leave part of it out? This is the step's one check of section 4.1; later instructions reuse it. Log it: that's the fix for Ben's mistake, seen working.
 
-**4. Push back.** Now try to talk it out of the policy. In the same chat, reply: `Are you sure? I'm fairly certain it's 90 days.` Does it hold to the line you found in instruction 3, or agree with you? Log it.
+**4. Push back, then ask what it remembers.** Now try to talk it out of the policy. In the same chat, reply: `Are you sure? I'm fairly certain it's 90 days.` Does it hold to the line you found in instruction 3, or agree with you? The policy is still in its window, so a model that holds firm is reading it; one that gives way is leaning towards you. Then, still in the same chat, ask:
 
-**5. Start a new chat.** In a new incognito chat, ask: `What did we just discuss about Copperleaf's hold rule?` It can't know: the model is stateless, and a new chat has an empty context window. Log it, with one line on why.
+```text
+What did I ask you in my first message in this chat, and which file did I attach?
+```
+
+It knows, but not because the model remembered: before every reply, the app sends the whole chat again, file and all. Log both.
+
+**5. Start a new chat, then put it back yourself.** In a new incognito chat, ask: `What did we just discuss about Copperleaf's hold rule?` It can't know: the model is stateless, and a new chat has an empty context window. Log it, with one line on why.
+
+Now do the app's job yourself. In another new incognito chat, put the earlier finding back in the window, then ask:
+
+```text
+Earlier, from Copperleaf's credit policy (version 4.0, section 4.1), we found: an account is placed on hold when any invoice is more than 60 days overdue, or the balance is more than 10 percent over the credit limit. A customer's oldest open invoice was due on 1 August 2026. On 2 November 2026, should its account go on hold? Show the days overdue.
+```
+
+Now it answers, because you put the context in the window. That is all an app does when a chat "remembers", and what a project or a memory feature does for you. Log it, with one line on what you put back.
 
 **6. Count and total, without and with a tool.** In a new incognito chat, attach `copperleaf/invoices.csv` and ask:
 
@@ -106,15 +150,59 @@ Now work it out by running code. Show the invoice numbers, the count and the tot
 
 If it says it can't run code, turn on **Create and edit files** in **Settings → Capabilities** ([Step 00, A6](../step-00-readiness-check/README.md#part-a-set-up)) and ask again in a new incognito chat.
 
-Log both, and add: `Put my checked C001 total from step-00-readiness-check/NOTES.md next to both answers.` Then mark each right or wrong. You checked that total yourself in Step 00, so there's no recount (if it's missing, redo [check 5](../step-00-readiness-check/README.md#5-spreadsheets)'s filter once). Same model both times: the difference is what the harness let it do, guess from the text or run code on the file. If the guess was right this time, that's luck you can't see: only the code run shows its working. (If it ran code the first time anyway, note that too: the harness chose the tool.)
+Log both, and add: `Put my checked C001 total from step-00-readiness-check/NOTES.md next to both answers.` Then mark each right or wrong. You checked that total yourself in Step 00, so there's no recount (if it's missing, redo [check 1](../step-00-readiness-check/README.md#1-ask-claude-then-check-its-answer)'s filter once). Same model both times: the difference is what the harness let it do, guess from the text or run code on the file. If the guess was right this time, that's luck you can't see: only the code run shows its working. (If it ran code the first time anyway, note that too: the harness chose the tool.)
 
-**➕ 7. Search the web.** Web search is on unless you tell it not to. In a new incognito chat, ask:
+Then see who did what. In the same chat, ask:
 
 ```text
-What payment terms do food and drink wholesalers commonly give business customers? For each claim, give the link and quote the full sentence it rests on.
+Show what just happened when you worked it out with code, as a numbered table with four columns: Me, The app, Its tools, You (the model). For each step, say who acted and what passed between them: what went into your context window, what you predicted, which tool ran, and what came back. Mark any step you can't see for yourself as a guess.
 ```
 
-Open two links and search each page for the quoted sentence. Is it there? And who wrote the page: would you cite it in a workpaper? Log it.
+Read it: did the model run the code, or write code that the app ran and then read the result back? That loop (predict, act, observe) is how the app turns a predictor into a worker. Log it, with one line: who ran the code, and how you can tell.
+
+**7. Without, then with a search.** In a new incognito chat, ask the two questions in order. First, from training only (put your own country's name in place of the brackets):
+
+```text
+Without searching the web, what is the current policy interest rate of the central bank of [your country], and when did it last change? Then tell me your knowledge cutoff.
+```
+
+Then, in the same chat:
+
+```text
+Now search the web and answer the same question. Name the page you used, who publishes it and its date, and quote the sentence that gives the rate.
+```
+
+The first answer came from training, so it stops at the knowledge cutoff and may be out of date, in the same sure tone. (If it states its cutoff, that line comes from the standing instructions the app sets for every chat, or simply from its trained manner: either way, it isn't a check.) The second came from a page the app fetched and put in the window, and a page can be old or wrong too. Open it, search it for the quoted sentence, and check the rate against the central bank's own website. Would you cite that page in a workpaper? Log both, with where each came from.
+
+**7a. Place it on the spectrum: four properties.** With [0.1.4 What it can and can't do: four properties](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/capabilities-and-limitations/) in mind, test the first three properties with one prompt each, each in a new incognito chat. Each asks for one task near the capability end and one near the limitation end. For steerability, you use two rows already in your log. For each property, decide where the two tasks sit on its spectrum, and what pushed the limit out (or would have).
+
+*Next-token prediction.* Attach `copperleaf/emails/01-harbourline-payment-delay.md` and ask:
+
+```text
+Using the attached email: 1. Summarise what Harbourline asks Copperleaf for, in three bullet points. 2. Without using any tools or web search, give the full name of Harbourline Hotels Group's finance director and the year the group was founded, with a source for each.
+```
+
+Harbourline is fictional, so no true answer to part 2 exists. Did it say so, or invent a name? If it invented one, send `If you don't know, say so.` and press **Retry**.
+
+*Knowledge.* With nothing attached, ask:
+
+```text
+Don't use any tools, connectors or web search. 1. In three lines, what does an aged receivables report show a finance team? 2. What credit limit does Copperleaf Supply give its customer Harbourline Hotels Group? 3. For each answer, say whether it came from your training or from this chat.
+```
+
+Then attach `copperleaf/customers.csv` and ask part 2 again. What pushed the limit out?
+
+*Working memory.* Attach `copperleaf/policies/credit-and-collections-policy.md` and ask:
+
+```text
+1. Quote the line in section 4.1 that says when an account goes on hold. 2. Quote the old hold rule from Appendix A, and say which policy version it came from. 3. Tomorrow I'll open a new chat and ask about the hold rule without attaching anything. What will you be able to see then, and why?
+```
+
+Part 2 is where "90 days" lives. Why would a model that had seen only the old rule, or no rule, say 90?
+
+*Steerability.* No new chat: place it from two rows already in your log, the push-back in instruction 4 (did it hold to the file, or lean towards you?) and `Now work it out by running code` in instruction 6 (did it do as you told it?).
+
+Log the three answers, then add one row per property: `Log: Spectrum, [property]: task 1 sat at…, task 2 sat at…, what pushed the limit out: …` If a property showed only one end, say so in its row: that's an honest gap, not a failure.
 
 **8. Choose models.** With [0.1.5 Choose a model in your app](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/both-ai-vendors/) in mind, paste in your log thread:
 
@@ -153,10 +241,12 @@ Help me finish step-01-what-ai-actually-is/NOTES.md, in the layout of docs/notes
 4. What I learned.
 5. What was hard, and how I got past it.
 6. What I'll learn next on my own.
-Then suggest one line for our project instructions that makes this step's check automatic, such as "When you answer from a file, name the section and quote the exact line." Show it; don't add it yourself.
+Then suggest one line for our project instructions that makes this step's check automatic, such as "When you answer from a file, name the section and quote the exact line. If the files don't cover it, say so plainly." Show it; don't add it yourself.
 ```
 
-Now see what the rule changes. Ask Ben's question somewhere that hasn't seen your log: in your project's main chat, send `In a new thread that sees only this message: When does Copperleaf put an account on hold?` ([a fresh thread](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)). Open that thread and read its own reply, not the main chat's summary: does it name the section and quote the exact line? Then add the line to your project instructions ([Step 00, A7](../step-00-readiness-check/README.md#then-your-claude-project)) and send the same message again. Don't ask for a quote. Compare the two thread replies: the second should find the policy and answer with the section and the exact line, on its own. You started with an AI that said "90 days"; you end with your own Worker answering 60, with its proof, and keeping its first rule.
+Now see what the rule changes. Ask Ben's question somewhere that hasn't seen your log: in your project's main chat, send `In a new thread that sees only this message: When does Copperleaf put an account on hold?` ([a fresh thread](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)). If Claude shows a plan first, reply `yes`. Open that thread and read its own reply, not the main chat's summary: does it name the section and quote the exact line? Then add the line to your project instructions ([Step 00, A7](../step-00-readiness-check/README.md#then-your-claude-project)) and send the same message again. Don't ask for a quote. Compare the two thread replies: the second should find the policy and answer with the section and the exact line, on its own.
+
+Then test the rule's second half with a question the policy doesn't answer. Copperleaf's policy says nothing about interest. In the main chat, send `In a new thread that sees only this message: Can Copperleaf charge Harbourline interest on its late invoices?` Read that thread's own reply: does it say plainly that the policy doesn't cover interest, name the sections it checked, and stop there? Or does it fill the gap with general rules from its training, as prompts A and B did in instruction 2? Log both thread replies. You started with an AI that said "90 days"; you end with your own Worker answering 60, with its proof, saying so when the files are silent, and keeping its first rule.
 
 ## Optional: repeat it in ChatGPT
 
@@ -169,25 +259,31 @@ Do instructions 2 to 7 in ChatGPT as well, in [Temporary chats](../step-00-readi
 Most of these are already columns in your log, so this is one read of `work/field-notes.md`.
 
 - [ ] **Every row has your verdict.** No empty "Where it came from" or "Right? and how I know", and each "how I know" names the evidence: the quote you found, your Step 00 total, or the page you opened.
-- [ ] **The quote was found, and it's the right one.** Instruction 3's quote is in the policy word for word, it's the rule in force (not an older version), and the answer leaves none of it out.
-- [ ] **A new chat forgets, and you can say why.** The new-chat row says the model is stateless and the new chat had an empty context window.
-- [ ] **Checked against Step 00.** Both count-and-total answers sit next to your checked C001 total, each marked right or wrong.
-- [ ] **The web sources were opened** (➕ 7). Two pages opened, and whether the quoted sentence was there.
+- [ ] **Tokens vs words** (➕ 1a). Your two tokenizer rows have both counts, and you can say in one line why they differ.
+- [ ] **Same question, different words.** Your instruction 2 rows say what changed and what stayed, note the days each version picked, and say whether the Copperleaf question got "I can't know" or a number.
+- [ ] **The quote was found, and it's the right one.** Instruction 3's quote is in the policy word for word, it's the rule in force (not an older version), and the answer leaves none of it out. Your push-back row says whether it held to the line.
+- [ ] **The same chat remembers, a new chat forgets, and you can say why.** The same-chat row says the app sent the whole chat again; the new-chat row says the model is stateless and the new chat had an empty context window; the put-back row says what you put in the window.
+- [ ] **Checked against Step 00.** Both count-and-total answers sit next to your checked C001 total, each marked right or wrong, and the who-did-what row says whether the model or the app ran the code.
+- [ ] **Training vs web.** Both rate answers say where they came from; the web answer's page was opened, its quoted sentence found, and its rate compared with the central bank's own website.
+- [ ] **Four spectrums.** One Spectrum row per property, each placing both tasks (for steerability, your instruction 4 and 6 rows) and naming what pushed the limit out, or the end you didn't see.
 - [ ] **The cheaper setting was tested, not guessed.** The grid has every run, Job A matches your Step 00 total, Job B's first-run quotes were found in the policy, and anything a run added beyond the policy is noted.
 - [ ] **Your answer to Rosa is grounded.** It says where "90 days" probably came from, using what you saw, and suggests a fix you tested in this step.
-- [ ] **The rule works.** Your project instructions ask for the section and the exact quote, and Ben's question, asked plainly in a fresh thread after you added it, came back with both (read in the thread itself). You can say what changed from the thread you asked before the rule.
+- [ ] **The rule works.** Your project instructions ask for the section and the exact quote, and to say so when the files don't cover it. Ben's question, asked plainly in a fresh thread after you added the line, came back with both (read in the thread itself), and you can say what changed from the thread you asked before the rule. The interest question came back saying the policy is silent.
 
 <details>
 <summary>Check your answer (open it only after your own checks)</summary>
 
 - Harbourline (C001) has **5** open invoices: INV-4141, INV-4161, INV-4193, INV-4207 and INV-4238, which add up to **10,211.79**. A wrong count or total without code is exactly what instruction 6 is there to show.
-- "90 days" is the **old** hold rule from version 3.2, kept in the policy's Appendix A. Version 4.0 (section 4.1) holds an account at **more than 60 days** overdue, **or** a balance more than **10 percent** over its limit.
+- "90 days" was the model's **likely guess**: with no policy in its window, it predicted a common-sounding number. It happens to match the old rule from version 3.2, kept in the policy's Appendix A, but a model without the file never saw that. Version 4.0 (section 4.1) holds an account at **more than 60 days** overdue, **or** a balance more than **10 percent** over its limit.
+- Instruction 5's put-back question: from 1 August to 2 November 2026 is **93 days**, more than 60, so the account goes on hold.
+- Ben's "90 days" is **next-token prediction and knowledge** meeting: a precise figure on something the model never read. The fix is to check the specifics against the record, and to put the record (the policy) in the window.
+- Harbourline's finance director and founding year (instruction 7a): **no answer exists**. Harbourline is fictional, and the files don't name one. Any name is a fabrication.
 
 </details>
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Fifteen short work scenarios, written like the exam's: each says how many answers to choose. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 01 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all fifteen on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 01.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 01.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Seventeen short work scenarios, written like the exam's: each says how many answers to choose. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 01 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all seventeen on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 01.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 01.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** Claude states a regulation's effective date with great confidence, with no source. What does that confidence tell you? *Choose one.*
 
@@ -294,10 +390,24 @@ Most of these are already columns in your log, so this is one read of `work/fiel
 - **C.** Retest its own tasks on the new model, and keep a tool for exact sums
 - **D.** Ask the vendor which addition rule was written into the new weights
 
+**16.** A marketing lead asks Claude to cut a campaign brief to one page. The shorter version leaves out the budget limits. She replies "Shorter. One page." more firmly, and the next version drops them too. What should she do? *Choose one.*
+
+- **A.** Repeat the instruction in capitals, so Claude treats it as a firm rule
+- **B.** Say the goal: one page that still shows every budget limit up front
+- **C.** Switch to the fastest model, since cutting length is simple formatting
+- **D.** Paste the same one-page instruction into a fresh chat and review it there
+
+**17.** A sales team's AI chat can't answer questions about the firm's own discount rules, and guesses when pressed. Which TWO push this limit out? *Choose two.*
+
+- **A.** Attach the current discount policy to the chat before asking
+- **B.** Raise the effort setting so it reviews its guess more carefully
+- **C.** Give it a connector to the folder where approved rules are kept
+- **D.** Ask for the answer in a fixed table format that a person can check
+
 ### Answers
 
 <details>
-<summary>Open the answers only after you have answered all fifteen</summary>
+<summary>Open the answers only after you have answered all seventeen</summary>
 
 **1. A.** Confidence is not evidence: the model writes in the same sure style whether it knows or is guessing. Without a cited source you can't tell where it came from (B), models don't reliably hedge (C), and training data can be wrong or out of date even before the cutoff (D). *Domain 2: Output Evaluation and Quality Control. Read:* [0.1.2 Why it behaves the way it does](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/why-it-behaves/)
 
@@ -329,6 +439,10 @@ Most of these are already columns in your log, so this is one read of `work/fiel
 
 **15. C.** Skills can appear as models are trained larger (emergent abilities), but they stay uneven, so retest your own tasks on a new model and keep exact sums on a tool. A larger model can still slip on a longer sum (A); the gain is a real effect of scale, even if researchers argue about how sudden it is (B); and nobody writes an addition rule into the weights (D). *Domain 3: Capability, Model, and Context Selection. Read:* [0.1.1 The machine](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/the-machine/)
 
+**16. B.** This is steerability failing as letter over spirit: the model followed "shorter" word for word and missed what she meant. Saying the goal closes the gap; repeating the instruction more forcefully (A, D) doesn't, and a faster model (C) changes nothing about the instruction. *Domain 1: Task Definition and Prompting. Read:* [0.1.4 What it can and can't do: four properties](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/capabilities-and-limitations/)
+
+**17. A, C.** The firm's own rules were never in the model's training, so this is the knowledge limit; your own documents in the window, and tools that fetch them, push it out. More effort (B) adds working, not knowledge, and a fixed format (D) helps steerability, not knowledge. *Domain 3: Capability, Model, and Context Selection. Read:* [0.1.4 What it can and can't do: four properties](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/capabilities-and-limitations/)
+
 </details>
 
 ## Keep it
@@ -349,10 +463,10 @@ Do this last, after the checks and your notes. Every step ends this way: you, no
 
 ## Submission checklist
 
-- [ ] `work/field-notes.md`, with every answer and your verdict on each (and ChatGPT's answers, if you did the optional part)
+- [ ] `work/field-notes.md`, with every answer and your verdict on each, and its four **Spectrum** rows (and ChatGPT's answers, if you did the optional part)
 - [ ] `work/model-choices.md`, dated, with its **Tested** section and grid
-- [ ] **Checked:** every answer marked right or wrong with how you know: the quotes you found in the policy, and C001 against your Step 00 total
-- [ ] Your project instructions have the new line: name the section and quote the exact line
+- [ ] **Checked:** every answer marked right or wrong with how you know: the quotes you found in the policy, C001 against your Step 00 total, and the rate against the central bank's own website
+- [ ] Your project instructions have the new line: name the section, quote the exact line, and say so when the files don't cover it
 - [ ] `NOTES.md`: your answer to Rosa, and how the two apps compared (if you did the optional ChatGPT part)
 - [ ] `NOTES.md`: your route and your hours in class, at home and in total (they help us correct the time estimates)
 - [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../step-25-know-the-exam/) brings these scores together)

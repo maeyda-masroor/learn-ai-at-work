@@ -67,7 +67,7 @@ All in this step's folder:
 - **Control total:** a count and a total you checked yourself, compared with the count and total that come out of a job. If a row is lost or counted twice, the total changes. *A batch total, in and out.*
 - **Check the work, not the claim:** judge a result by evidence you can see, not by the AI saying it is done.
 
-The coordinator and its threads work as you tried in [Step 00, check 7](../step-00-readiness-check/README.md#7-working-with-your-projects-coordinator).
+The coordinator and its threads work as you tried in [Step 00, check 2](../step-00-readiness-check/README.md#2-working-with-your-projects-coordinator).
 
 ## Do it with Claude
 

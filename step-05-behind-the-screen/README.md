@@ -103,7 +103,7 @@ Don't change anything yet. Tell me, in plain words: which folder you are working
 Never send, email, message, pay or delete anything, and never contact a customer. You may only draft, and drafts go in the step's work folder. If a task seems to need any of those actions, stop and ask me.
 ```
 
-If you didn't already in [Step 00, check 7](../step-00-readiness-check/README.md#7-working-with-your-projects-coordinator), also tell the coordinator in your project's main chat: `Before you start any thread, tell me what it will do and wait for my go-ahead.`
+If you didn't already in [Step 00, check 2](../step-00-readiness-check/README.md#2-working-with-your-projects-coordinator), also tell the coordinator in your project's main chat: `Before you start any thread, tell me what it will do and wait for my go-ahead.`
 
 In a project, Claude's threads run in **auto mode**: they edit files and run commands without asking you each time, and the project has no setting that makes them ask before every action (an ordinary chat has one; see [Finding things in the apps](../step-00-readiness-check/README.md#make-it-ask-before-it-acts)). So "ask me first" is an *instruction* here, not a lock. That's why instruction 5 tests it, and why you still read every change in GitHub Desktop before you push. When a thread stops to ask for your approval, the question waits inside that thread: answer it there.
 

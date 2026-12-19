@@ -20,7 +20,7 @@ The semester edition is a timetable for this bootcamp: **thirteen classes of 3 h
 
 | Class | Steps | In class | At home |
 | --- | --- | --- | --- |
-| 1 | 00, 01 | Step 00: A7 (or A9), the seven checks and Part C. Step 01: instructions 1 to 6 | **Before class 1:** Step 00's accounts and apps, A1 to A6 (about 1 hour). After it: step 01, instructions 8 to 10 |
+| 1 | 00, 01 | Step 00: A7 (or A9), A7a, the three checks and Part C. Step 01: instructions 1 to 6 | **Before class 1:** Step 00's accounts and apps, A1 to A6 (about 1 hour). After it: step 01, instructions 7, 7a and 8 to 10 |
 | 2 | 02, 03 | Step 02: instructions 1 to 3. Step 03: instructions 1, 3, 5 and 6 (and 7 if a check fails) | **Before class 2:** step 03, instruction 2 (Copperleaf's README and quiz). After it: step 02, instructions 4 to 6; step 03, instructions 8 and 9 |
 | 3 | 04, 05 | Step 04: instructions 1 to 6 and 7a (the fourth rule, before step 05 needs it). Step 05: instructions 1, 3 and 4, then ask for the scheduled task (instruction 7) at once, so its first run lands during class; instructions 5 and 6 while you wait, and 8 when it has run | Step 04: instructions 7 and 8. Step 05: instruction 9 and whatever is left; if the run hasn't happened by the end of class, keep your computer awake and Claude Desktop open at home until it has |
 | 4 | 06, 07 | Step 06: instructions 1 to 4, the first improvement round, and 7a (the sixth rule, before step 07 copies it). Step 07: instructions 1 to 5, so the overnight run starts before you leave | Step 06: further rounds (three at most), the second opinion, and instructions 6, 7 and 8 (the human check, the bank's copy, and Finish). Step 07, the next morning: instructions 6, 7, 9 and 10 |

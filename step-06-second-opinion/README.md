@@ -154,7 +154,7 @@ Ask the Step 06 writer thread to make step-06-second-opinion/work/fact-check.md 
 Then confirm, line by line, and tell the thread what you found for each:
 
 1. **Figures checked in step 04.** The total owed, the overdue total and each band total are already in your `step-04-three-deliverables/work/my-checks.md`. Compare each with that row: same figure, unrounded. No adding up again.
-2. **The largest exposure.** Sort `figures.csv` by customer, or filter one customer, to confirm which owes the most and how much (you checked one customer's total in Step 00, check 5), and find its limit in `customers.csv` with **Ctrl+F** or **Command+F**.
+2. **The largest exposure.** Sort `figures.csv` by customer, or filter one customer, to confirm which owes the most and how much (you checked one customer's total in Step 00, check 1), and find its limit in `customers.csv` with **Ctrl+F** or **Command+F**.
 3. **Every figure either reviewer questioned.** Find it at the source the list names.
 4. **Every policy claim.** Open the policy in your fork on GitHub and find each quoted line with Ctrl+F or Command+F. Ask the two questions: is it the rule in force, and does the summary say everything the line says, and nothing more?
 5. **What's missing.** Read the thread's list of untraced sentences and left-out rules. Remove or fix every untraced sentence, and decide whether each left-out rule matters to a bank.

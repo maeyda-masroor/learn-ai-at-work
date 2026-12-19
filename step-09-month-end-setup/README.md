@@ -12,7 +12,7 @@ Follow the book's fourth case. Copperleaf's month-end receivables report takes t
 
 > 🎓 **Semester edition, class 5 (second half).** In class: instructions 1 to 5, and a defence rehearsal in pairs. At home: instructions 6 to 8, **defence 1**, the must-read lesson, the Check yourself round and the practice questions ([class 5 workspace](../docs/classes/class-05.md); [how the semester edition works](../docs/semester-edition.md)).
 
-> 🆓 **On the free route:** paste the skill's steps into an ordinary chat instead of adding the skill, and mark it **simulated**. The script, the run and the tests work as written.
+> 🆓 **On the free route:** skills work on the free plan too, so add the skill as written. If your plan won't take an upload, paste the skill's steps into an ordinary chat instead and mark it **simulated**. The script, the run and the tests work as written.
 
 > 🎯 **The AI skill in this step:** joining a project, a skill and a small script into one setup that runs the same way every month, testing it by its results instead of reading its code, and fixing it through a corrections file the next run picks up. Copperleaf is only the material you practise on. The facts below are all the receivables knowledge this step needs.
 >

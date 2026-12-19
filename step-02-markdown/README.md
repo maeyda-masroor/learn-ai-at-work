@@ -29,7 +29,7 @@ Read these in [The AI Agent Factory](https://agentfactory.panaversity.org/) befo
 
 ## Why this step matters
 
-You met Markdown's marks in [Step 00](../step-00-readiness-check/README.md#4-reading-markdown) and saw in Step 01 that a sure answer can be wrong. New here: the same reply looks different wherever you paste it, so you ask for the shape the reader needs. And a neat page can still drop a condition or carry an old rule, so every line names its section, and you check it.
+You opened a Markdown file, the credit policy, in [Step 00](../step-00-readiness-check/README.md#2-working-with-your-projects-coordinator) and saw in Step 01 that a sure answer can be wrong. New here: the same reply looks different wherever you paste it, so you ask for the shape the reader needs. And a neat page can still drop a condition or carry an old rule, so every line names its section, and you check it.
 
 ## What you will learn
 
@@ -41,7 +41,7 @@ You met Markdown's marks in [Step 00](../step-00-readiness-check/README.md#4-rea
 ## What you will make
 
 - `work/credit-policy-summary.md`: the one-page summary, each rule marked with its section.
-- `work/policy-check.md`: each bullet with its section, exact quote and your verdict, plus any section the page left out.
+- `work/policy-check.md`: each bullet with its section, exact quote, Claude's flag and your verdict, plus the rules the page left out.
 - Optional: `work/chatgpt-summary.md`, ChatGPT's page, compared with yours.
 - `NOTES.md`: your answers, recorded by Claude as you give them.
 - Your Worker's second rule, in your project instructions.
@@ -62,47 +62,64 @@ You met Markdown's marks in [Step 00](../step-00-readiness-check/README.md#4-rea
 **1. Same facts, two shapes.** The main chat can't write files, so this starts one thread for the whole step. In your project's main chat, paste:
 
 ```text
-In a new thread called Step 02 page: I'm doing Step 02; do all its work in this thread, and never commit or push. Show the five largest payments in copperleaf/payments-week-44.csv as a Markdown table (payer, amount, reference), then the same table in a code block, then as a plain list Ben could paste into an email.
+In a new thread called Step 02 page: I'm doing Step 02; do all its work in this thread, and never commit or push. Show the five largest payments in copperleaf/payments-week-44.csv as a Markdown table (payer, amount, reference), then the same table in a code block, then as a plain list Ben could paste into an email. Show only those five, and say nothing about the rest of the file.
 ```
 
-Copy the code block (its copy button) into a plain text editor (TextEdit set to plain text, or Notepad): you see the `|` marks. Select the first table on screen and paste it into a new email: you see a table. Do all three versions show the same five payers and amounts? The shape may change; the facts must not.
+Copy the code block (its copy button) into a plain text editor (Notepad on Windows, or TextEdit set to plain text with **Format → Make Plain Text** on a Mac): you see the `|` marks. Select the first table on screen and paste it into a new email: you see a table. Do all three versions show the same five payers and amounts? The shape may change; the facts must not. Then check they really are the five largest: open `copperleaf/payments-week-44.csv` in your spreadsheet app and sort the **amount** column, largest first.
 
 From here on, paste each prompt in the **Step 02 page** thread (open it from the Overview pane) unless an instruction says otherwise.
 
-**2. Turn the policy into one page.** Paste:
+**2. Turn the policy into one page.** The prompt is a short specification: one line for each thing the page must have, so each line becomes a tick on the finished page ([0.2.3](https://agentfactory.panaversity.org/how-ai-works/markdown/one-short-specification/)). Paste:
 
 ```text
-Read copperleaf/policies/credit-and-collections-policy.md. Write step-02-markdown/work/credit-policy-summary.md, one page for the finance team and for AI tools: a title; one line with the version, effective date and owner; a ## heading per topic; one rule per bullet, ending with its section, such as "(4.1)". Keep every number and every "or" exactly as written. Use only the rules in force today.
+Read copperleaf/policies/credit-and-collections-policy.md.
+Write step-02-markdown/work/credit-policy-summary.md: one page, no more than 25 bullets.
+- a title, then one line with the version, effective date and owner
+- a ## heading per topic
+- one rule per bullet, ending with its section, such as (4.1)
+- every number and every "or" exactly as written
+- only the rules in force today
 ```
 
-**3. Check every bullet.** Paste:
+Open the file and look at its shape: the title, the version line, a `##` heading per topic, and a section mark at the end of every bullet. A page of 25 bullets can't carry every line of an 11-section policy, so some rules will be left out. Instruction 3 shows you the ones that matter.
+
+**3. Let Claude check, then give every row your verdict.** Paste:
 
 ```text
-Make step-02-markdown/work/policy-check.md: one row per bullet, with the columns #, Bullet, Section, Exact quote, My verdict. Leave My verdict empty; never fill it yourself. Below the table, list any numbered policy section with no bullet.
+Check step-02-markdown/work/credit-policy-summary.md against copperleaf/policies/credit-and-collections-policy.md.
+Write step-02-markdown/work/policy-check.md:
+- a table with #, Bullet, Section, Exact quote, Claude's flag, My verdict
+- Claude's flag: Yes, or No and what is wrong
+- leave My verdict empty; never fill it yourself
+- below the table, the 3 most important rules in force that the page leaves out
 ```
 
-Give every row your verdict, using the quickest check that fits:
+Claude's flag is a pointer, not a check: it can miss a mistake, or flag a line that is right. Give every row your verdict, starting with the rows flagged No, using the quickest check that fits:
 
-- **The four rules that changed in version 4.0** (payment terms, hold trigger, where limits come from, the Finance Manager's credit-note limit): match Appendix A's right-hand column, and must not cite Appendix A.
+- **The four rules that changed in version 4.0** (payment terms, hold trigger, where limits come from, the Finance Manager's credit-note limit): Appendix A names them, but its right-hand column is a short version, so check each against the section it cites. No bullet may use or cite an Appendix A rule.
 - **Who approves what:** match section 11's table.
-- **Already checked:** the hold rule (Step 01) and the reminder days (Step 00). Compare the numbers and both halves of the hold rule; write "checked in Step 01" or "Step 00".
+- **Already checked:** the hold rule, checked in Step 01. Compare the numbers and both halves of the rule; write "checked in Step 01".
 - **Every other row:** open the policy in your fork on GitHub, press Ctrl+F (Cmd+F on a Mac) and search 3 or 4 words from the middle of the quote (bold marks can stop a longer search). Is it in the section named? Does the bullet say all the line says, and nothing more?
-- **Left out:** read the list of sections with no bullet. Does any hold a rule the team needs?
+- **Left out:** read the 3 left-out rules. Does the finance team need each one on the page?
 
-Then type your verdicts in one line, and Claude writes them in your words, for example: `Verdicts: 1 and 2 yes, Appendix A; 3 drops "or 10 percent over the limit"; 4 to 9 yes, section 11; …`. Claude's quote is evidence; your verdict is the check.
+Then type your verdicts in one line, and Claude writes them in your words, for example: `Verdicts: 1 and 2 yes, section 11; 3 drops "or 10 percent over the limit"; 4 to 9 yes, section 11; …`. Claude's quote is evidence; your verdict is the check.
 
-**4. Fix what's wrong.** Paste:
+**4. Fix what you found.** Paste, with your own findings in place of the brackets:
 
 ```text
-Fix bullets [their numbers] only, from the policy. Show each old and new line with the new quote, and update policy-check.md.
+Fix the page for each row I marked wrong, from the policy: [their numbers]. Add these left-out rules: [the ones the team needs]. Show each old and new line with its quote, and update policy-check.md.
 ```
 
-Find each new quote once and update your verdict.
+Open the page again: each fixed line should match its quote, and each added rule should end with its section. Find each new quote once and give it your verdict. A page a little over 25 bullets is fine, if the extra lines are rules the team needs.
 
 **5. Use the page alone.** Open a new [incognito chat](../step-00-readiness-check/README.md#a-chat-that-keeps-nothing-incognito-or-temporary) (if one is open, close it with the **X** at the top right, then click the ghost icon). It keeps connectors and web search on, so the prompt rules them out. Attach only `credit-policy-summary.md` and ask:
 
 ```text
-Using only the attached page, and no tools, connectors or web search, answer each with its section mark: When is an account put on hold? Who can approve a credit note of 1,800? What are the payment terms?
+Use only the attached page. No tools, connectors or web search.
+Answer each with its section mark:
+1. When is an account put on hold?
+2. Who can approve a credit note of 1,800?
+3. What are the payment terms?
 ```
 
 Compare each answer with your checked rows, not the policy. Does any answer add something the page doesn't say?
@@ -144,18 +161,33 @@ Now see what the rule changes. In your project's main chat, send `In a new threa
 
 Most of these are in your check table, so this is one read of `work/policy-check.md`.
 
-- [ ] **Every row has your verdict** and how you know: Appendix A, section 11, Step 00 or 01, or the quote you found.
-- [ ] **No superseded rule.** The four changed rules match Appendix A's right-hand column, and no bullet cites Appendix A.
+- [ ] **Every row has your verdict** and how you know: the section it cites, section 11, Step 01, or the quote you found. Claude's flag is never the verdict.
+- [ ] **No superseded rule.** The four changed rules match the sections they cite (payment terms are 30 days), and no bullet uses or cites an Appendix A rule.
 - [ ] **Every condition is whole.** Both halves of the hold rule in 4.1 are there.
-- [ ] **Nothing needed is left out.** You read the list of sections with no bullet.
-- [ ] **One page,** with the version, effective date and owner at the top.
+- [ ] **Nothing needed is left out.** You read the 3 left-out rules, and the ones the team needs are on the page with their sections.
+- [ ] **One page:** no more than 25 bullets (plus any left-out rules you added), with the version, effective date and owner at the top.
+- [ ] **The five payments are the five largest.** You sorted the amount column yourself.
 - [ ] **It works alone.** The three page-only answers match your checked rows and add nothing.
 - [ ] **The rule works.** After you added it, the fresh thread's summary for Ben (read in the thread) came back with sections and today's limits, unasked, and you can say what changed from the reply before the rule.
 
 <details>
 <summary>Check your answer (open it only after your own checks)</summary>
 
-The rules your summary must carry, as version 4.0 states them: terms **30 days** (45 days was the old rule, before 1 March 2026); the Finance Manager sets limits up to **10,000**, the Owner above, and the only valid limits are those in the customer list; hold at **more than 60 days** overdue **or** more than **10 percent** over the limit; reminders at **7, 21, 35, 45 and 60** days; disputes logged within **2 working days**; credit notes up to **500** by the Credit Controller, **2,500** by the Finance Manager, the Owner above (so 1,800 is the Finance Manager's); write-offs up to **250** by the Finance Manager, the Owner above; unmatched money followed up within **5 working days**; bank-detail changes need a phone call-back on the number on file and the Finance Manager's approval. The usual mistakes are dropping "or 10 percent over the limit" and quoting an Appendix A figure as current.
+Instruction 1, the five largest payments in week 44: Westgate College Catering **2,838.61** (reference INV-4256 INV-4197), Northfield Canteen Services **1,946.95** (INV-4248), Tall Pines Lodge **1,678.28** (INV-4259), Greenway Office Cafés **1,637.58** (INV-4255), Maple Court Care Home **1,536.39** (INV-4226).
+
+The rules your summary must carry, as version 4.0 states them:
+
+- Terms **30 days** (45 days was the old rule, before 1 March 2026).
+- The Finance Manager sets limits up to **10,000**, the Owner above, and the only valid limits are those in the customer list.
+- Hold at **more than 60 days** overdue **or** more than **10 percent** over the limit.
+- Reminders at **7, 21, 35, 45 and 60** days.
+- Disputes logged within **2 working days**.
+- Credit notes up to **500** by the Credit Controller, **2,500** by the Finance Manager, the Owner above (so 1,800 is the Finance Manager's).
+- Write-offs up to **250** by the Finance Manager, the Owner above.
+- Unmatched money followed up within **5 working days**.
+- Bank-detail changes need a phone call-back on the number on file and the Finance Manager's approval.
+
+The usual mistakes are dropping "or 10 percent over the limit", quoting an Appendix A figure as current, and, on a 25-bullet page, leaving out one of the rules above (the dispute days, the 5 working days or the bank call-back). Claude's left-out list differs from run to run: judge it against the list above.
 
 </details>
 
@@ -279,9 +311,9 @@ Do this last, after the checks and your notes. Every step ends this way: you, no
 ## Submission checklist
 
 - [ ] `work/credit-policy-summary.md`, each rule marked with its section
-- [ ] `work/policy-check.md`, every row with your verdict and how you know, and the list of sections with no bullet
+- [ ] `work/policy-check.md`, every row with Claude's flag and your verdict and how you know, and the left-out rules
 - [ ] Optional: `work/chatgpt-summary.md`, with its differences checked in `policy-check.md`
-- [ ] **Checked:** every bullet compared with the policy by you, and no Appendix A rule used
+- [ ] **Checked:** every bullet compared with the policy by you, the page fixed, the five payments sorted, and no Appendix A rule used
 - [ ] Your project instructions have the new line: summaries end each line with its section and use only the rules in force
 - [ ] `NOTES.md`: the page-only test, your reply to Rosa, and how the two apps compared (if you did the optional ChatGPT part)
 - [ ] `NOTES.md`: your route and your hours in class, at home and in total (they help us correct the time estimates)

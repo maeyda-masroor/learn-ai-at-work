@@ -78,7 +78,7 @@ What a paid route would use, and the free substitute that does the same job in t
 | Doing the work with AI | Claude Pro or ChatGPT Plus | The free plans of claude.ai and ChatGPT, in ordinary chats | $0 |
 | A second opinion | A second paid plan | The other app's free plan | $0 |
 | Storing your work | GitHub paid | GitHub Free, with GitHub Desktop | $0 |
-| Scheduled, triggered and connected work | A paid plan's scheduled tasks, connectors and skills | The same instruction run by hand and labelled **simulated** | $0 |
+| Scheduled, triggered and connected work | A paid plan's scheduled tasks and connectors | The same instruction run by hand and labelled **simulated** | $0 |
 
 ### Check before you rely on it
 
@@ -140,7 +140,7 @@ These are steps 4 and 5 of the [Panaversity AI Method](panaversity-ai-method.md)
 
 1. **Scheduled, triggered and connected work** runs only by hand on free plans. Label every such run **simulated**; presenting it as live fails the step.
 2. **Usage limits.** A long job may hit the free plan's limit halfway. Break it into smaller pieces, keep `NOTES.md` current, and finish in the other app if you need to.
-3. **Fewer features.** Some features of paid plans, such as projects, connectors and skills, may be missing or limited on free plans. Check early which ones your steps need.
+3. **Fewer features.** Some features of paid plans, such as projects and connectors, may be missing or limited on free plans. Check early which ones your steps need.
 
 **What it costs in time.** Most of this would disappear with a paid plan and a top model, which is why the $0 claim is honest only when it names its price in hours:
 
@@ -235,7 +235,7 @@ What, why, and what I did instead.
 
 **Paste the exact evidence back.** Not "the numbers are wrong", but which number is wrong and where the right one comes from, for example: "The overdue total for Harbourline doesn't match `invoices.csv`. Recalculate it from the file and list the rows you used."
 
-**Do by hand what a paid plan automates, and label it.** Scheduled and triggered work, connectors and skills are *simulated* on the free route: you run the same instruction by hand and label it **simulated**. That is this workflow's fifth habit, and the bootcamp's grading already expects it. Presenting a simulated run as a live one fails the step.
+**Do by hand what a paid plan automates, and label it.** Scheduled and triggered work and connectors are *simulated* on the free route: you run the same instruction by hand and label it **simulated**. That is this workflow's fifth habit, and the bootcamp's grading already expects it. Presenting a simulated run as a live one fails the step.
 
 **The second app.** Optional. We recommend doing all the work in Claude; repeating a job in ChatGPT's free plan is extra practice and earns no extra points.
 
